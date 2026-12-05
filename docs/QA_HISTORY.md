@@ -243,3 +243,11 @@ Operational fixes from the first GitHub run (142 of 183 Workday sources failed w
   sources not reached are checked first next run.
 - Rate-limited Workday boards are no longer retried immediately on a fresh page.
 - Logs are unbuffered, with progress lines.
+- The next run proved the cause from the logged codes: Workday answered **HTTP 429** on nearly every
+  search from GitHub (9 of 87 boards reached OK), and retries made it worse. Changes:
+  - no retry on 429; a board stops at its first 429;
+  - run-wide circuit breaker: after 4 boards in a row hit 429, Workday stops for that run, and unchecked
+    boards go first next run (ordered by last successful check);
+  - Workday searches cut from 12 to 7. On a random sample of 20 boards they found 52/52 of the matching
+    UK postings the 12 found, with 36% fewer requests. That is a small sample; the full recall check
+    (`tests/workday_recall_check.py`) should be re-run.

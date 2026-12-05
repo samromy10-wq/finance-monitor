@@ -811,8 +811,9 @@ def source_key(s):
 # --------------------------------------------------------------------------- #
 # Browser adapters (Workday sits behind Cloudflare; SPAs need rendering)
 # --------------------------------------------------------------------------- #
-WD_QUERIES = ["internship", "intern", "summer", "spring week", "spring insight", "insight",
-              "placement", "industrial placement", "off cycle", "work experience", "student", "early careers"]
+# 7 searches (was 12). Workday's search is fuzzy ("intern" also returns most internships), and on a random
+# sample of 20 boards these 7 found all 52 matching UK postings the 12 found, with 36% fewer requests.
+WD_QUERIES = ["intern", "internship", "spring", "placement", "insight", "student", "off cycle"]
 WD_MAX_PAGES = 10     # per search term (20 results/page). Paging continues while a page still contains
                       # matching programmes; if the cap is hit while matches continue, the source is
                       # reported as TRUNCATED in STATUS.md instead of silently missing postings.
@@ -832,6 +833,10 @@ def parse_workday(url):
     return host, tenant, site, f"https://{host}/{site}"
 
 
+WD_STATE = {"limited_streak": 0}    # consecutive Workday boards that hit HTTP 429 this run
+WD_BREAKER_STREAK = 4               # after this many in a row, stop Workday for the rest of the run
+
+
 async def b_workday(page, firm, s):
     host, tenant, site, home = parse_workday(s["url"])
     await page.goto(home, wait_until="domcontentloaded", timeout=45000)
@@ -841,24 +846,30 @@ async def b_workday(page, firm, s):
         pass
     api = f"/wday/cxs/{tenant}/{site}/jobs"
     queries = s.get("queries", WD_QUERIES)
-    # Searches run at most 3 at a time per board, and 429/5xx are retried with backoff: firing every search at
-    # once got most Workday boards rate-limited from GitHub's shared IP ranges (142 of 183 failed on the first
-    # run). Fully sequential was safe but doubled the run time.
+    # Workday rate-limits GitHub's shared IP ranges per run (first GitHub run: 142 of 183 boards got HTTP 429;
+    # with retries it got worse, because retries spend the same allowance). So: at most 3 searches at a time,
+    # NO retry on 429 (stop the board at the first 429), one retry on 5xx, and a run-wide circuit breaker in
+    # the browser stage that stops Workday once boards keep hitting 429 - unchecked boards go first next run.
     js = """async ([api, reqs]) => {
       const one = async ([q, off]) => {
-        for (let attempt = 0; attempt < 4; attempt++) {
-          if (attempt) await new Promise(r => setTimeout(r, 1500 * 2 ** (attempt - 1) + Math.random() * 500));
+        for (let attempt = 0; attempt < 2; attempt++) {
+          if (attempt) await new Promise(r => setTimeout(r, 1500 + Math.random() * 500));
           try {
             const r = await fetch(api, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
                 body: JSON.stringify({appliedFacets:{}, limit:20, offset:off, searchText:q})});
             if (r.ok) { const d = await r.json(); d.q = q; d.off = off; return d; }
-            if ((r.status !== 429 && r.status < 500) || attempt === 3) return {error: r.status, q, off};
-          } catch (e) { if (attempt === 3) return {error: String(e).slice(0, 60), q, off}; }
+            if (r.status < 500 || attempt === 1) return {error: r.status, q, off};
+          } catch (e) { if (attempt === 1) return {error: String(e).slice(0, 60), q, off}; }
         }
       };
       const out = [];
       for (let i = 0; i < reqs.length; i += 3) {
-        out.push(...await Promise.all(reqs.slice(i, i + 3).map(one)));
+        const got = await Promise.all(reqs.slice(i, i + 3).map(one));
+        out.push(...got);
+        if (got.some(d => d.error === 429)) {          // rate-limited: don't spend more of the allowance
+          for (const [q, off] of reqs.slice(i + 3)) out.push({error: 'not sent (429)', q, off});
+          break;
+        }
         await new Promise(r => setTimeout(r, 200));
       }
       return out; }"""
@@ -913,6 +924,10 @@ async def b_workday(page, firm, s):
     codes = ", ".join(f"{k}×{v}" for k, v in sorted(err_codes.items()))
     if not truncated and errors:
         s["_partial"] = f"PARTIAL scan ({errors} of {len(queries)} searches failed: {codes})"
+    if "429" in err_codes:
+        WD_STATE["limited_streak"] += 1
+    elif not errors:
+        WD_STATE["limited_streak"] = 0
     if errors and not out:
         raise RuntimeError(f"workday api errors ({errors}: {codes})")
     if errors > len(queries) // 2:
@@ -1040,7 +1055,8 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
             page = await ctx.new_page()
             while not q.empty():
                 firm, s = q.get_nowait()
-                if time.time() - RUN_START > BROWSER_STOP_S:
+                if time.time() - RUN_START > BROWSER_STOP_S or \
+                        (s["type"] == "workday" and WD_STATE["limited_streak"] >= WD_BREAKER_STREAK):
                     not_reached.append(source_key(s))
                     continue
                 done[0] += 1
@@ -1078,8 +1094,11 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
             # keep page open for location look-ups; closed with browser
 
         await asyncio.gather(*[worker() for _ in range(concurrency)])
+        if WD_STATE["limited_streak"] >= WD_BREAKER_STREAK:
+            print(f"  Workday rate limit (HTTP 429 on {WD_BREAKER_STREAK} boards in a row): stopped Workday for this run")
         if not_reached:
-            print(f"  time budget: {len(not_reached)} browser sources not reached this run (checked first next run)")
+            print(f"  {len(not_reached)} browser sources not reached this run (time budget / rate limit); "
+                  f"they go first next run")
         global BROWSER_NOT_REACHED
         BROWSER_NOT_REACHED = not_reached
         # Resolve ambiguous Workday locations for brand-new candidates only
@@ -1088,7 +1107,7 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
         # Closure checks for Workday postings (Cloudflare blocks plain requests, so use the job API here)
         # oldest pending checks first, so a backlog can't starve particular postings
         for iid, rec in sorted(_wd_closure_checks.items(), key=lambda kv: kv[1].get("last_verified", ""))[:80]:
-            if time.time() - RUN_START > RUN_BUDGET_S - 90:
+            if time.time() - RUN_START > RUN_BUDGET_S - 90 or WD_STATE["limited_streak"] >= WD_BREAKER_STREAK:
                 break                                # left pending; picked up next run
             try:
                 m_ = re.match(r"workday:(https://[^/]+)/(?:recruiting/[^/]+/)?([^/]+)", rec["src"])
@@ -1112,8 +1131,8 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
             except Exception as e:
                 _wd_closure_results[iid] = ("error", type(e).__name__)
         for it, s in _pending_wd_resolve(results):
-            if time.time() - RUN_START > RUN_BUDGET_S - 60:
-                print("  time budget: remaining vacancy look-ups deferred to next run")
+            if time.time() - RUN_START > RUN_BUDGET_S - 60 or WD_STATE["limited_streak"] >= WD_BREAKER_STREAK:
+                print("  time budget / Workday rate limit: remaining vacancy look-ups deferred to next run")
                 break
             try:
                 host, tenant, site, home = parse_workday(s["url"])
@@ -1680,8 +1699,9 @@ def main():
     _wd_closure_checks.clear(); _wd_closure_results.clear()
     _wd_closure_checks.update({k: v for k, v in seen["items"].items() if v.get("wd_check_pending")})
     if br_jobs and not args.no_browser:
-        # least recently attempted first, so sources cut off by the time budget go first next run
-        br_jobs.sort(key=lambda j: health.get(source_key(j[1]), {}).get("last_run", ""))
+        # least recently checked successfully first, so sources cut off by the time budget or the Workday
+        # rate limit go first next run
+        br_jobs.sort(key=lambda j: health.get(source_key(j[1]), {}).get("last_ok", ""))
         t1 = time.time()
         asyncio.run(run_browser_sources(br_jobs, results, health_cb, args.browser_workers))
         print(f"browser sources: {len(br_jobs)} in {time.time()-t1:.0f}s")
