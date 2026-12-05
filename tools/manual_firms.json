@@ -1,0 +1,684 @@
+[
+ {
+  "name": "Goldman Sachs",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://higher.gs.com/results?EXPERIENCE_LEVEL=Campus&LOCATION=London|Birmingham&page=1&sort=POSTED_DATE"
+   }
+  ]
+ },
+ {
+  "name": "Evercore",
+  "sources": [
+   {
+    "type": "oleeo",
+    "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.evercore.com/careers/students-graduates/"
+   }
+  ]
+ },
+ {
+  "name": "Rothschild & Co",
+  "sources": [
+   {
+    "type": "oleeo",
+    "url": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/"
+   }
+  ]
+ },
+ {
+  "name": "Lazard",
+  "replace": false,
+  "sources": [
+   {
+    "type": "oleeo",
+    "url": "https://lazard-careers.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/"
+   }
+  ]
+ },
+ {
+  "name": "Optiver",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "optiverus"
+   }
+  ]
+ },
+ {
+  "name": "Hudson River Trading",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "wehrtyou"
+   }
+  ]
+ },
+ {
+  "name": "Squarepoint Capital",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "squarepointcapital"
+   }
+  ]
+ },
+ {
+  "name": "Qube Research & Technologies",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "quberesearchandtechnologies"
+   }
+  ]
+ },
+ {
+  "name": "Tower Research Capital",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "towerresearchcapital"
+   }
+  ]
+ },
+ {
+  "name": "Virtu Financial",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "virtu"
+   }
+  ]
+ },
+ {
+  "name": "Graviton Research Capital",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "gravitonresearchcapital"
+   }
+  ]
+ },
+ {
+  "name": "Winton",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "winton"
+   }
+  ]
+ },
+ {
+  "name": "Mako Trading",
+  "replace": false,
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "mako"
+   }
+  ]
+ },
+ {
+  "name": "ExodusPoint",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "exoduspoint"
+   }
+  ]
+ },
+ {
+  "name": "HPS Investment Partners",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "hpsinvestmentpartners"
+   }
+  ]
+ },
+ {
+  "name": "General Atlantic",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "generalatlantic"
+   }
+  ]
+ },
+ {
+  "name": "Vitol",
+  "sources": [
+   {
+    "type": "smartrecruiters",
+    "company": "vitol"
+   }
+  ]
+ },
+ {
+  "name": "TPG",
+  "sources": [
+   {
+    "type": "greenhouse",
+    "token": "tpgcareers"
+   }
+  ]
+ },
+ {
+  "name": "Cinven",
+  "sources": [
+   {
+    "type": "pinpoint",
+    "sub": "cinven"
+   }
+  ]
+ },
+ {
+  "name": "Bain Capital",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://baincapital.wd1.myworkdayjobs.com/External_Public"
+   }
+  ]
+ },
+ {
+  "name": "LSEG",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
+   }
+  ]
+ },
+ {
+  "name": "Mastercard",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+   }
+  ]
+ },
+ {
+  "name": "Lombard Odier",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers"
+   }
+  ]
+ },
+ {
+  "name": "Oaktree",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://oaktree.wd1.myworkdayjobs.com/Oaktree"
+   }
+  ]
+ },
+ {
+  "name": "Blue Owl",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://blueowl.wd1.myworkdayjobs.com/blueowl"
+   }
+  ]
+ },
+ {
+  "name": "Trafigura",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite"
+   }
+  ]
+ },
+ {
+  "name": "S&P Global",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
+   }
+  ]
+ },
+ {
+  "name": "MSCI",
+  "sources": [
+   {
+    "type": "icims",
+    "url": "https://ukcareers-msci.icims.com"
+   }
+  ]
+ },
+ {
+  "name": "AXA",
+  "sources": [
+   {
+    "type": "icims",
+    "url": "https://careers-en-axa.icims.com"
+   }
+  ]
+ },
+ {
+  "name": "Millennium Management",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://campusjobs.mlp.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Société Générale",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://careers.societegenerale.com/en/search?refinementList%5Bcountry%5D%5B0%5D=United%20Kingdom&refinementList%5BjobType%5D%5B0%5D=INTERNSHIP"
+   }
+  ]
+ },
+ {
+  "name": "Capula Investment Management",
+  "sources": [
+   {
+    "type": "workable",
+    "account": "capula-investment-management-ltd"
+   }
+  ]
+ },
+ {
+  "name": "Standard Chartered",
+  "sources": [
+   {
+    "type": "page",
+    "url": "https://jobs.standardchartered.com/search/?q=intern&locationsearch=United%20Kingdom"
+   },
+   {
+    "type": "page",
+    "url": "https://jobs.standardchartered.com/search/?q=spring&locationsearch=United%20Kingdom"
+   },
+   {
+    "type": "page",
+    "url": "https://jobs.standardchartered.com/search/?q=placement&locationsearch=United%20Kingdom"
+   }
+  ]
+ },
+ {
+  "name": "Macquarie",
+  "sources": [
+   {
+    "type": "page",
+    "url": "https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern"
+   },
+   {
+    "type": "page",
+    "url": "https://recruitment.macquarie.com/en_GB/careers/SearchJobs/spring"
+   }
+  ]
+ },
+ {
+  "name": "HSBC",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://mycareer.hsbc.com/en_GB/external/SearchJobs/?keyword=intern"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme"
+   }
+  ]
+ },
+ {
+  "name": "Deutsche Bank",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://careers.db.com/students-graduates/"
+   }
+  ]
+ },
+ {
+  "name": "UBS",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.ubs.com/global/en/careers/early-careers.html"
+   }
+  ]
+ },
+ {
+  "name": "Citadel",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.citadel.com/careers/open-opportunities/?experience-filter=internships%2Cnew-graduates&location-filter=london"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.citadel.com/careers/programs-and-events/"
+   }
+  ],
+  "replace": false
+ },
+ {
+  "name": "Citadel Securities",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.citadelsecurities.com/careers/open-opportunities/?experience-filter=internships%2Cnew-graduates&location-filter=london"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.citadelsecurities.com/careers/programs-and-events/"
+   }
+  ],
+  "replace": false
+ },
+ {
+  "name": "D.E. Shaw",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.deshaw.com/careers/choose-your-path"
+   },
+   {
+    "type": "browser",
+    "url": "https://www.deshaw.com/careers/internships"
+   }
+  ]
+ },
+ {
+  "name": "KKR",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.kkr.com/careers/student-careers"
+   }
+  ]
+ },
+ {
+  "name": "Wells Fargo",
+  "sources": [
+   {
+    "type": "workday",
+    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs"
+   }
+  ]
+ },
+ {
+  "name": "Robey Warshaw",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.robeywarshaw.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Cavendish",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.cavendish.com/careers/"
+   }
+  ]
+ },
+ {
+  "name": "CVC",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.cvc.com/careers/"
+   }
+  ]
+ },
+ {
+  "name": "Permira",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.permira.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "BC Partners",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.bcpartners.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Apax",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.apax.com/people/careers/"
+   }
+  ]
+ },
+ {
+  "name": "3i",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.3i.com/about-us/careers/"
+   }
+  ]
+ },
+ {
+  "name": "Ninety One",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://ninetyone.com/en/united-kingdom/careers"
+   }
+  ]
+ },
+ {
+  "name": "Two Sigma",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://careers.twosigma.com/careers/SearchJobs/?listFilterMode=1&jobRecordsPerPage=50&keyword=intern"
+   }
+  ]
+ },
+ {
+  "name": "Arma Partners",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.armapartners.com/careers/"
+   }
+  ]
+ },
+ {
+  "name": "Arcmont",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://arcmont.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Brookfield",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.brookfield.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Deutsche Numis",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.dbnumis.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "NatWest",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://jobs.natwestgroup.com/pages/early-careers"
+   }
+  ]
+ },
+ {
+  "name": "Aviva",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://careers.aviva.co.uk/early-careers/"
+   }
+  ]
+ },
+ {
+  "name": "Elliott",
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.elliottmgmt.com/careers/"
+   }
+  ]
+ },
+ {
+  "name": "Scotiabank",
+  "replace": false,
+  "sources": [
+   {
+    "type": "page",
+    "url": "https://jobs.scotiabank.com/search/?q=intern&locationsearch=London"
+   },
+   {
+    "type": "page",
+    "url": "https://jobs.scotiabank.com/search/?q=women&locationsearch=London"
+   },
+   {
+    "type": "page",
+    "url": "https://jobs.scotiabank.com/search/?q=insight&locationsearch=London"
+   }
+  ]
+ },
+ {
+  "name": "EY",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+   }
+  ]
+ },
+ {
+  "name": "Susquehanna International Group",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://careers.sig.com/jobs?locations=London,,United%20Kingdom"
+   }
+  ]
+ },
+ {
+  "name": "Bending Spoons",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://firstventure.bendingspoons.com/"
+   }
+  ]
+ },
+ {
+  "name": "G-Research",
+  "replace": false,
+  "sources": [
+   {
+    "type": "browser",
+    "url": "https://www.gresearch.com/events/"
+   }
+  ]
+ },
+ {
+  "name": "Collingwood",
+  "replace": false,
+  "sources": [
+   {
+    "type": "page",
+    "url": "https://collingwood.group/jobs/"
+   }
+  ]
+ },
+ {
+  "name": "Jane Street",
+  "sources": [
+   {
+    "type": "janestreet"
+   }
+  ]
+ },
+ {
+  "name": "Amazon",
+  "replace": false,
+  "sources": [
+   {
+    "type": "amazon"
+   }
+  ]
+ },
+ {
+  "name": "targetjobs (aggregator)",
+  "origin": "aggregator",
+  "careers": "https://targetjobs.co.uk",
+  "sources": [
+   {
+    "type": "targetjobs",
+    "url": "https://targetjobs.co.uk/internships/investment-banking",
+    "city": "London"
+   },
+   {
+    "type": "targetjobs",
+    "url": "https://targetjobs.co.uk/internships/finance",
+    "city": "London"
+   },
+   {
+    "type": "targetjobs",
+    "url": "https://targetjobs.co.uk/internships/london",
+    "city": "London",
+    "finance_only": true
+   },
+   {
+    "type": "targetjobs",
+    "url": "https://targetjobs.co.uk/search/jobs?search=placement&city=London",
+    "city": "London",
+    "finance_only": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,36 @@
+name: watchdog
+
+# Second line of defence: alerts if the monitor's last recorded run is stale (runs delayed, dropped,
+# failing before they can save state, or the monitor workflow disabled). It runs on GitHub too, so it
+# can't detect a GitHub-wide outage - that's what the external HEALTHCHECK_URL (healthchecks.io) is for.
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - name: Is the monitor running?
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER || 'https://ntfy.sh' }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, urllib.request
+          runs = json.load(open("state/runs.json")) if os.path.exists("state/runs.json") else []
+          last = dt.datetime.fromisoformat(runs[-1]["start"]) if runs else None
+          age = (dt.datetime.now(dt.timezone.utc) - last).total_seconds() / 60 if last else 1e9
+          print(f"last run {age:.0f} min ago")
+          if age > 50 and os.environ.get("NTFY_TOPIC"):
+              req = urllib.request.Request(f"{os.environ['NTFY_SERVER']}/{os.environ['NTFY_TOPIC']}",
+                    data=f"No monitoring run has completed for {age:.0f} minutes. Check the repository's Actions tab.".encode(),
+                    headers={"Title": "Monitor stalled", "Priority": "4", "Tags": "rotating_light"})
+              urllib.request.urlopen(req, timeout=20)
+          PY

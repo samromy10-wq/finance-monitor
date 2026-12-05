@@ -1,0 +1,574 @@
+{
+"https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3839": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://job-boards.greenhouse.io/schonfeld/jobs/8400915": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10606931/ring-asic-dv-engineer-intern": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10592089/public-policy-manager-intern-q2-2027-eu-public-policy-team": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10590080/aws-commercial-sales-internship": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10581365/data-center-technician-2027-internship-data-center-operations": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10581249/associate-solutions-architect-internship-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10577611/physical-security-specialist-intern-2027-internship-dc-security": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10576974/data-center-engineering-operations-technician-2027-internship-dceo": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10576957/data-center-infra-engineer-2027-internship-logistics-team": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10571610/process-improvement-specialist-intern-2027-eucf-learning": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10551645/operations-engineer-intern-field": {
+"liveness": "gone",
+"detail": "HTTP 404"
+},
+"https://www.amazon.jobs/en/jobs/10565367/whs-intern": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://www.amazon.jobs/en/jobs/10567694/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10567687/business-intelligence-intern-london": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10565421/business-analyst-intern-6-and-12-months-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10563867/construction-manager-intern-12-months-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10560398/retail-vendor-manager-intern-gbr": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10558931/operations-human-resources-partner-intern-3-12-months-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10557544/account-representative-intern-early-career-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10557414/program-manager-intern-12-months-fy27": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10554390/financial-analyst-intern-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10554427/process-improvement-specialist-intern-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10553318/general-marketing-manager-intern-2027": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.amazon.jobs/en/jobs/10487062/operations-logistics-internship-amazon-logistics": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/175424": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8927052002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8755768002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8700980002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/5866838002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8518854002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8589868002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8474407002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8474416002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8648474002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8626146002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8651274002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8651323002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8594416002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.janestreet.com/join-jane-street/position/8537797002/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8931713002": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.aon.com/jobs/108017?lang=en-us&previousLocale=en-US": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://job-boards.eu.greenhouse.io/baringa/jobs/5028472101": {
+"liveness": "gone",
+"detail": "redirected away to /baringa and the posting is no longer shown"
+},
+"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800615": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802421": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802065": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://london-gov.jobs2web.com/tfl/job/Endeavour-Square-Engineering-&-Technology-Year-in-Industry/1373458255/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6213029004": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://job-boards.eu.greenhouse.io/eqtpartners/jobs/5019561101": {
+"liveness": "gone",
+"detail": "redirected away to /eqtpartners and the posting is no longer shown"
+},
+"https://jobs.smartrecruiters.com/PAConsulting/744000158126010-2027-summer-internship-consulting-programme-london": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://jobs.smartrecruiters.com/PAConsulting/744000156257511-2027-industrial-placement-digital-digital-data-bristol": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://jobs.smartrecruiters.com/PAConsulting/744000155685700-2027-summer-internship-software-ai-systems-cambridge-": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://jobs.citi.com/job/london/banking-investment-banking-healthcare-placement-analyst-london-united-kingdom-2027/287/102509266800": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.bakerhughes.com/global/en/job/R170509/Intern-Product-Management-2027": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://eurazeo.csod.com/ux/ats/careersite/1/home/requisition/202?c=eurazeo": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://eurazeo.csod.com/ux/ats/careersite/1/home/requisition/188?c=eurazeo": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://www.sainoo.com/jobs/10684": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://jobs.lever.co/octoenergy/6368e255-3131-4f48-9d1b-701af3388f13": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-coverage_116693.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-international-trade-and-transaction-banking-_116699.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-global-markets-division_116697.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-risk-department_116700.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-global-investment-banking-_116696.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-distribution-asset-rotation-_116695.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-2027-summer-internship-corporate-and-leveraged-finance-_116694.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://jobs.ca-cib.com/job/job-12-month-internship-leveraged-finance-_113444.aspx": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.ca-cib.com/job/job-12-month-internship-eig-portfolio-management_116036.aspx": {
+"liveness": "gone",
+"detail": "redirected away to /accueil.aspx and the posting is no longer shown"
+},
+"https://www.cambridgeconsultants.com/jobs/cambridgeconsultantslimited/software-test-engineering-internship-2027-start/?gh_jid=4995787101": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.cambridgeconsultants.com/jobs/cambridgeconsultantslimited/software-engineering-internship-2027-start/?gh_jid=4995733101": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.cambridgeconsultants.com/jobs/cambridgeconsultantslimited/cloud-software-engineering-internship-2027-start/?gh_jid=4988184101": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://lockheedmartin.eightfold.ai/careers/job/996476748597?domain=lockheedmartin.com&hl=en-GB": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://lockheedmartin.eightfold.ai/careers/job/996477104804?domain=lockheedmartin.com&hl=en-GB": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://lockheedmartin.eightfold.ai/careers/job/996477262054?domain=lockheedmartin.com&hl=en-GB": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://lockheedmartin.eightfold.ai/careers/job/996476748598?domain=lockheedmartin.com&hl=en-GB": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-UpLIFTED-Women-In-Finance-Development-Programme-ENG/607127217/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0033430/Systems-Engineering-Industrial-Placement-Customer-Support": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0032911/Industrial-Placement-Hardware-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0032903/Industrial-Placement-Antenna-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0034207/Industrial-Placement-Test-Systems-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0032906/Industrial-Placement-Firmware-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0032905/Industrial-Placement-Microwave-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0034217/Summer-Placement-Electronics-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0034211/Summer-Placement-Test-Systems-Engineer": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.uk.leonardo.com/gb/en/job/R0033873/Summer-Placement-Photonics": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.exxonmobil.com/job/London-Placement-Global-Trading-Quantitative-Analyst-London-2027-LND/1439091600/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.stepstonegroup.com/current-opportunities/?gh_jid=8274328": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://www.balfourbeatty.com/careers/job-search/details/551340": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.balfourbeatty.com/careers/job-search/details/551339": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.balfourbeatty.com/careers/job-search/details/551341": {
+"liveness": "unverifiable",
+"detail": "HTTP 500"
+},
+"https://job-boards.greenhouse.io/virtu/jobs/8551689002": {
+"liveness": "gone",
+"detail": "redirected away to /virtu and the posting is no longer shown"
+},
+"https://jobs.smartrecruiters.com/Wiser/744000153205707-financial-sponsors-group-off-cycle-intern-2026-27-start-date-evercore": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://careers.sig.com/jobs/11203?lang=en-us": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://careers.sig.com/jobs/11573?lang=en-us": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://careers.sig.com/jobs/11203": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6638/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.smartrecruiters.com/Wiser/744000150683241-audit-placement-year-september-2027-haysmac": {
+"liveness": "gone",
+"detail": "employer page says closed"
+},
+"https://recrutement.natixis.com/en/job/intern-uk-corporate-coverage-2": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://jobs.lever.co/harrisonst/7d1a258e-fb69-42bf-8a5e-5790af9a0170": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.lever.co/harrisonst/e79af1ff-8b36-4eae-987c-57170652a8ff": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://careers.marsh.com/global/en/job/R_363208/NERA-Summer-Intern-2027-London": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/219206/": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://jobs.bendingspoons.com/positions/6a8b05b7166fa29a78da879c": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://job-boards.eu.greenhouse.io/isam/jobs/4949792101": {
+"liveness": "live",
+"detail": "HTTP 200, posting still on its page"
+},
+"https://www.jumptrading.com/hr/job?gh_jid=7976964": {
+"liveness": "unverifiable",
+"detail": "HTTP 200, posting not identifiable on page"
+},
+"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Glasgow/FPGA-Summer-Internship---Glasgow--UK_JR6163435": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Peterborough-United-Kingdom/Engineering---12-Month-Placement-Scheme_R0000395224": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Desford-United-Kingdom/Information-Technology--12-Month-Placement-Scheme-_R0000404816": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Desford-United-Kingdom/Procurement-and-Supply-Chain--12-Month-Placement-Scheme-_R0000395103-1": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Peterlee-United-Kingdom/Human-Resources--12-Month-Placement-Student-_R0000404561": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Desford-United-Kingdom/Manufacturing-Engineering--12-Month-Placement-Scheme-_R0000391795-1": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Credit-Research-Analyst--EMEA_R106805": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/London-GBR/XMLNAME-2027-MBA-Summer-Intern---Account-Manager--London--Arabic--Dutch--Nordic-Speaking-_R106809": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering--EMEA_R106800": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/job/Stevenage/Missile-Architecture---Summer-Placement-Programme-2027_R37851": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://carlyle.wd1.myworkdayjobs.com/en-US/Carlyle/job/London-United-Kingdom/Real-Estate-Intern_R-00336": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-and-Analytics-Summer-Internship-Programme-London_JR-0000129280": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Compliance-Analyst-Summer-Internship-Programme-London_JR-0000128942": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-and-Analytics-Summer-Internship-Programme-Glasgow_JR-0000129278": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Human-Resources-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129140": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://bpinternational.wd3.myworkdayjobs.com/en-GB/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface---Petroleum---Reservoir-Engineering--PERE----UK_RQ116635?q=Summer+Internship&locationCountry=29247e57dbaf46fb855b224e03170bc7": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://bpinternational.wd3.myworkdayjobs.com/en-GB/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface---Petrophysics---UK_RQ116634?q=Summer+Internship&locationCountry=29247e57dbaf46fb855b224e03170bc7": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://mtb.wd5.myworkdayjobs.com/en-US/WTExternal/job/London-United-Kingdom/GCM-Intern---UK_R91261": {
+"liveness": "gone",
+"detail": "not returned by exact-title search; job API HTTP 404"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/RealQ-Sales-Summer-Internship-2027--London_R6002": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/London/Liquidnet-Equities--Sales-and-Trading-Summer-Internship-Programme-2027--London_R6001": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Risk-Summer-Internship-2027--London_R5998": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Internal-Audit-Summer-Internship-2027--London_R5999": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Compliance-Summer-Internship-2027--London_R5997": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Global-Broking-Summer-Internship-2027--London_R5893": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://hl.wd1.myworkdayjobs.com/Lateral/job/London-UK/Financial-Sponsors-Coverage-Group-Internship---6-month-FTC_R3674": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Investment-Banking--CEE--Greece---Cyprus--Summer-Analyst--London--United-Kingdom-2027_261002673": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Banking--Investment-Banking---Corporate-Broking--Placement-Analyst--London---United-Kingdom-2027_26992815/": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 406"
+},
+"https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/Cambridge_Associates/job/London/Summer-Intern---2027_JR0000377": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://osv-cci.wd1.myworkdayjobs.com/en-US/CCICareers/job/London-UK/Principal-Investments-Intern--Fall-2027-_R1405": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 422"
+},
+"https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/Commodities-Intern_JR100609-2": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+},
+"https://jainglobal.wd5.myworkdayjobs.com/en-US/ExternalSite/job/London-United-Kingdom/Quant-Research-Intern--Summer-2027---London-_JR100620-2": {
+"liveness": "live",
+"detail": "found on the board by exact-title search"
+},
+"https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-EarlyCareers/job/XMLNAME-2027-MUFG-UK-Summer-Analyst-Programme--Credit-Sales-and-Trading_10079355-WD": {
+"liveness": "gone",
+"detail": "not returned by exact-title search; job API HTTP 404"
+},
+"https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-EarlyCareers/job/XMLNAME-2027-MUFG-UK-Summer-Analyst-Programme--Capital-Markets_10079265-WD": {
+"liveness": "gone",
+"detail": "not returned by exact-title search; job API HTTP 404"
+},
+"https://wellington.wd5.myworkdayjobs.com/en-GB/Campus/job/XMLNAME-2027-Infrastructure-Platform-Industrial-Placement-Internship-Programme--London-_R94932": {
+"liveness": "unverifiable",
+"detail": "not returned by exact-title search; job API HTTP 403"
+}
+}

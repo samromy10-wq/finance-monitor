@@ -1,0 +1,162 @@
+[
+ {
+  "title": "Current Master's, AI Engineering Internship Program - Summer 2027",
+  "firm": "Capital One",
+  "truth": false,
+  "decision": "REJECTED",
+  "reasons": [
+   "vacancy record location is outside the UK (New York, NY; McLean, VA; San Jose, CA; United States of Ame)"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 DBS Internship (Business and Support Units)",
+  "firm": "DBS",
+  "truth": false,
+  "decision": "REJECTED",
+  "reasons": [
+   "vacancy record location is outside the UK (Singapore - Central; Singapore - East; Singapore)"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "Software Engineering Industrial Placement (Bristol)",
+  "firm": "Lloyds Banking Group",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "Simulation and Modelling Engineer - Undergraduate Placement 2027",
+  "firm": "MBDA",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "Software Work Experience - Stevenage 2027",
+  "firm": "MBDA",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Intern - Software Engineer",
+  "firm": "Adobe",
+  "truth": true,
+  "decision": "REJECTED",
+  "reasons": [
+   "vacancy record location is outside the UK (San Jose; Waltham; San Francisco; Austin; Seattle; Lehi; New)"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Change Summer Internship - Leeds",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Regulatory Summer Internship - Edinburgh",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Economics Summer Internship - London",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Regulatory Summer Internship - London",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Data, Digital & Technology Summer Internship - London",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "2027 Data, Digital & Technology, Data Science Summer Internship - London",
+  "firm": "Financial Conduct Authority",
+  "truth": true,
+  "decision": "CONFIRMED",
+  "reasons": [
+   "UK location and programme confirmed"
+  ],
+  "via": "workday job API"
+ },
+ {
+  "title": "Internship - Investment Analyst – Five Arrows Growth Partners – January / March 2027",
+  "firm": "Redburn",
+  "truth": false,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+   "location not stated on the board or vacancy page"
+  ],
+  "via": "vacancy page text"
+ },
+ {
+  "title": "Leveraged Finance 2027 Summer Analyst Programme",
+  "firm": "Redburn",
+  "truth": true,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+   "location not stated on the board or vacancy page"
+  ],
+  "via": "vacancy page text"
+ },
+ {
+  "title": "Long Term ESG Internship - Global Advisory – Juillet 2027",
+  "firm": "Redburn",
+  "truth": false,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+   "location not stated on the board or vacancy page"
+  ],
+  "via": "vacancy page text"
+ },
+ {
+  "title": "No. of IPOs and Placements Covered",
+  "firm": "Aequitas Research",
+  "truth": false,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+   "careers-page text, not a confirmed individual vacancy"
+  ],
+  "via": "none"
+ }
+]

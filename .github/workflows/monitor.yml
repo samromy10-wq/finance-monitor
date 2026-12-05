@@ -1,0 +1,63 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"     # scheduled every 15 min. GitHub may delay or (rarely) drop runs at busy times:
+                                # the optional HEALTHCHECK_URL watchdog alerts you if runs stop arriving.
+  workflow_dispatch:            # "Run workflow" button for a manual check
+
+concurrency:                    # never two runs at once (they would race on state/)
+  group: monitor
+  cancel-in-progress: false
+
+permissions: {}                 # nothing by default; the job below asks only for what it needs
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write           # to commit state/, OPEN_NOW.md, STATUS.md, INVENTORY.csv
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Check job boards
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER || 'https://ntfy.sh' }}
+          INCLUDE_GRADUATE: ${{ vars.INCLUDE_GRADUATE || '0' }}
+        run: python monitor.py --browser-workers 8
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add state OPEN_NOW.md STATUS.md INVENTORY.csv || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "monitor: update state" -q
+          ok=0
+          for i in 1 2 3 4; do
+            if git pull --rebase -q && git push -q; then ok=1; break; fi
+            sleep $((i*5))
+          done
+          if [ "$ok" != 1 ]; then echo "::error::could not push state after 4 attempts"; exit 1; fi
+
+      - name: Alert on crash
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ vars.NTFY_SERVER || 'https://ntfy.sh' }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] && curl -s -H "Title: Monitor run failed" -H "Priority: 4" -H "Tags: rotating_light" \
+            -d "A monitoring run crashed. Open the repository's Actions tab for details." "$NTFY_SERVER/$NTFY_TOPIC" > /dev/null || true

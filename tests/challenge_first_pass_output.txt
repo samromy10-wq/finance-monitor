@@ -1,0 +1,30 @@
+simplytk open UK student programmes: 750; at firms in the monitor's universe: 536; outside it: 214 at 103 firms (top: AtkinsRéalis, Cambridge Consultants, Honeywell, Palantir, Mercedes AMG HPP, PwC UK)
+  ALL (in universe)              n= 536  found  284 =  53.0% [95% CI 48.8%–57.2%]  immediate alert 271 · review 3 · undecided 10 · wrongly rejected 3 · missed 249
+  individual posting             n= 396  found  254 =  64.1% [95% CI 59.3%–68.7%]  immediate alert 249 · review 3 · undecided 2 · wrongly rejected 2 · missed 140
+  programme/listing page         n= 140  found   30 =  21.4% [95% CI 15.4%–28.9%]  immediate alert 22 · review 0 · undecided 8 · wrongly rejected 1 · missed 109
+  -- individual postings only --
+    ats=Greenhouse               n=  48  found   42 =  87.5% [95% CI 75.3%–94.1%]  immediate alert 42 · review 0 · undecided 0 · wrongly rejected 0 · missed 6
+    ats=Oleeo                    n=  58  found   58 = 100.0% [95% CI 93.8%–100.0%]  immediate alert 58 · review 0 · undecided 0 · wrongly rejected 0 · missed 0
+    ats=Oracle                   n=  26  found   19 =  73.1% [95% CI 53.9%–86.3%]  immediate alert 19 · review 0 · undecided 0 · wrongly rejected 0 · missed 7
+    ats=Workday                  n= 125  found   92 =  73.6% [95% CI 65.3%–80.5%]  immediate alert 91 · review 0 · undecided 1 · wrongly rejected 2 · missed 31
+    ats=careers site / other     n= 112  found   28 =  25.0% [95% CI 17.9%–33.8%]  immediate alert 24 · review 3 · undecided 1 · wrongly rejected 0 · missed 84
+    ats=other ATS                n=  27  found   15 =  55.6% [95% CI 37.3%–72.4%]  immediate alert 15 · review 0 · undecided 0 · wrongly rejected 0 · missed 12
+    tier=fast                    n= 322  found  254 =  78.9% [95% CI 74.1%–83.0%]  immediate alert 249 · review 3 · undecided 2 · wrongly rejected 2 · missed 66
+    tier=none                    n=   1  found    0 =   0.0% [95% CI 0.0%–79.3%]  immediate alert 0 · review 0 · undecided 0 · wrongly rejected 0 · missed 1
+    tier=slow                    n=  73  found    0 =   0.0% [95% CI -0.0%–5.0%]  immediate alert 0 · review 0 · undecided 0 · wrongly rejected 0 · missed 73
+  employers NOT in dev sets      n= 241  found  105 =  43.6% [95% CI 37.5%–49.9%]  immediate alert 100 · review 2 · undecided 3 · wrongly rejected 2 · missed 134
+  ats=Greenhouse                 n=  55  found   47 =  85.5% [95% CI 73.8%–92.4%]  immediate alert 47 · review 0 · undecided 0 · wrongly rejected 1 · missed 7
+  ats=Oleeo                      n=  60  found   58 =  96.7% [95% CI 88.6%–99.1%]  immediate alert 58 · review 0 · undecided 0 · wrongly rejected 0 · missed 2
+  ats=Oracle                     n=  32  found   19 =  59.4% [95% CI 42.3%–74.5%]  immediate alert 19 · review 0 · undecided 0 · wrongly rejected 0 · missed 13
+  ats=Workday                    n= 135  found   94 =  69.6% [95% CI 61.4%–76.8%]  immediate alert 93 · review 0 · undecided 1 · wrongly rejected 2 · missed 39
+  ats=careers site / other       n= 214  found   47 =  22.0% [95% CI 16.9%–28.0%]  immediate alert 35 · review 3 · undecided 9 · wrongly rejected 0 · missed 167
+  ats=other ATS                  n=  40  found   19 =  47.5% [95% CI 32.9%–62.5%]  immediate alert 19 · review 0 · undecided 0 · wrongly rejected 0 · missed 21
+  tier=fast                      n= 393  found  276 =  70.2% [95% CI 65.5%–74.5%]  immediate alert 271 · review 3 · undecided 2 · wrongly rejected 3 · missed 114
+  tier=none                      n=   2  found    0 =   0.0% [95% CI 0.0%–65.8%]  immediate alert 0 · review 0 · undecided 0 · wrongly rejected 0 · missed 2
+  tier=slow                      n= 141  found    8 =   5.7% [95% CI 2.9%–10.8%]  immediate alert 0 · review 0 · undecided 8 · wrongly rejected 0 · missed 133
+  ptype=industrial_placement     n=  79  found   25 =  31.6% [95% CI 22.4%–42.5%]  immediate alert 24 · review 0 · undecided 1 · wrongly rejected 0 · missed 54
+  ptype=off_cycle                n=  71  found   42 =  59.2% [95% CI 47.5%–69.8%]  immediate alert 39 · review 1 · undecided 2 · wrongly rejected 1 · missed 28
+  ptype=spring_week              n=  43  found   21 =  48.8% [95% CI 34.6%–63.2%]  immediate alert 18 · review 1 · undecided 2 · wrongly rejected 0 · missed 22
+  ptype=summer_internship        n= 343  found  196 =  57.1% [95% CI 51.9%–62.3%]  immediate alert 190 · review 1 · undecided 5 · wrongly rejected 2 · missed 145
+Miss reasons: {'not on the board/page the monitor reads (unlisted, other board, or slow-tier page)': 214, "posting is on a job board the monitor doesn't read for this firm": 20, 'title not recognised by classifier': 6, 'source failing/blocked': 4, 'firm has no usable source': 2, 'location filter dropped it': 3}
+Wrongly rejected reasons: {"postgraduate-only (Master's/MBA/PhD) per vacancy text": 3}

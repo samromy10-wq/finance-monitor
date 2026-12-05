@@ -1,0 +1,25 @@
+sample n=200 | decisions {'NEEDS_REVIEW': 55, 'CONFIRMED': 124, 'REJECTED': 21} | relevant 144
+  CONFIRMED (immediate alerts) = precision n=124  relevant 117 =  94.4% [95% CI 88.8%–97.2%]
+  NEEDS_REVIEW (digest)              n= 55  relevant  26 =  47.3% [95% CI 34.7%–60.2%]
+  REJECTED (should be ~0% relevant)  n= 21  relevant   1 =   4.8% [95% CI 0.8%–22.7%]
+  confusion (immediate-alert view): TP=117 FP=7 | relevant routed to review=26 | relevant wrongly rejected=1 | TN (not relevant, not alerted)=49
+  CONFIRMED source=ashby             n=  5  relevant   5 = 100.0% [95% CI 56.6%–100.0%]
+  CONFIRMED source=browser           n=  0  relevant   0 =   0.0% [95% CI 0.0%–100.0%]
+  CONFIRMED source=gh                n= 17  relevant  16 =  94.1% [95% CI 73.0%–99.0%]
+  CONFIRMED source=oleeo             n= 16  relevant  16 = 100.0% [95% CI 80.6%–100.0%]
+  CONFIRMED source=oracle            n=  9  relevant   8 =  88.9% [95% CI 56.5%–98.0%]
+  CONFIRMED source=page              n=  4  relevant   4 = 100.0% [95% CI 51.0%–100.0%]
+  CONFIRMED source=pinpoint          n=  2  relevant   0 =   0.0% [95% CI 0.0%–65.8%]
+  CONFIRMED source=sr                n=  9  relevant   9 = 100.0% [95% CI 70.1%–100.0%]
+  CONFIRMED source=tt                n=  1  relevant   1 = 100.0% [95% CI 20.7%–100.0%]
+  CONFIRMED source=wd                n= 61  relevant  58 =  95.1% [95% CI 86.5%–98.3%]
+  CONFIRMED tier=fast                n=120  relevant 113 =  94.2% [95% CI 88.4%–97.1%]
+  CONFIRMED tier=slow                n=  4  relevant   4 = 100.0% [95% CI 51.0%–100.0%]
+   CONFIRMED relevant=False J.P. Morgan        2027 Machine Learning Center of Excellence (NLP) - Internshi | B:LONDON, United Kingdom
+   CONFIRMED relevant=False RTX                Internship Spring 2027 - Mechanical Engineering Technology,  | B:CA-NS-HALIFAX-PLANT 41 ~ 189 P
+   CONFIRMED relevant=False Lumin Wealth Manag Academy 2027 - Poole                                         | B:Poole, England, Poole
+   CONFIRMED relevant=False Capstone           Summer 2027 - Quant Internship                               | B:London
+   CONFIRMED relevant=False Lumin Wealth Manag Academy 2027 - St.Albans                                     | B:St Albans, England, St. Albans
+   CONFIRMED relevant=False Manulife           Winter Co-op 2027 - Strategy Intern (4-8 Months)             | B:CAN, Ontario, Toronto, 200 Blo
+   REJECTED  relevant=True  Coinbase           Machine Learning Engineer Intern                             | B:
+   CONFIRMED relevant=False PNC                Corporate & Institutional Banking Undergraduate Intern – Tre | B:AZ - Phoenix; AL - Birmingham;

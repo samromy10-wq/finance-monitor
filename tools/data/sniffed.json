@@ -1,0 +1,77 @@
+{
+ "AXA Investment Managers": [
+  {
+   "type": "icims",
+   "url": "https://careers-en-axa.icims.com"
+  },
+  {
+   "type": "icims",
+   "url": "https://move-en-axa.icims.com"
+  }
+ ],
+ "AXA": [
+  {
+   "type": "icims",
+   "url": "https://careers-en-axa.icims.com"
+  },
+  {
+   "type": "icims",
+   "url": "https://move-en-axa.icims.com"
+  }
+ ],
+ "Baker Hughes": [
+  {
+   "type": "workday",
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes"
+  }
+ ],
+ "Blockchain.com": [
+  {
+   "type": "greenhouse",
+   "token": "blockchain"
+  }
+ ],
+ "Blueground": [
+  {
+   "type": "workable",
+   "account": "blueground"
+  }
+ ],
+ "Canary Wharf Group": [
+  {
+   "type": "workday",
+   "url": "https://canarywharf.wd103.myworkdayjobs.com/CanaryWharf"
+  }
+ ],
+ "CPP Investments": [
+  {
+   "type": "workday",
+   "url": "https://cppib.wd10.myworkdayjobs.com/cppinvestments"
+  }
+ ],
+ "Flowdesk": [
+  {
+   "type": "greenhouse",
+   "token": "flowdesk"
+  }
+ ],
+ "GE Aerospace": [
+  {
+   "type": "workday",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"
+  }
+ ],
+ "Q5 Partners": [
+  {
+   "type": "workable",
+   "account": "q5-partners"
+  }
+ ],
+ "Severn Trent": [
+  {
+   "type": "browser",
+   "url": "https://career2.successfactors.eu/career",
+   "via": "successfactors"
+  }
+ ]
+}

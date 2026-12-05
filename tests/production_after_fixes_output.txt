@@ -1,0 +1,8 @@
+sample n=200 | decisions {'NEEDS_REVIEW': 56, 'CONFIRMED': 121, 'REJECTED': 23} | relevant 144
+  CONFIRMED (immediate alerts) = precision n=121  relevant 117 =  96.7% [95% CI 91.8%–98.7%]
+  NEEDS_REVIEW (digest)              n= 56  relevant  27 =  48.2% [95% CI 35.7%–61.0%]
+  REJECTED (should be ~0% relevant)  n= 23  relevant   0 =   0.0% [95% CI -0.0%–14.3%]
+  confusion (immediate-alert view): TP=117 FP=4 | relevant routed to review=27 | relevant wrongly rejected=0 | TN (not relevant, not alerted)=52
+  CONFIRMED source=ashby             n=  5  relevant   5 = 100.0% [95% CI 56.6%–100.0%]
+  CONFIRMED source=browser           n=  1  relevant   1 = 100.0% [95% CI 20.7%–100.0%]
+  CONFIRMED source=gh                n= 16  relevant  16 = 100.0% [95% CI 80.6%–100.0%]
