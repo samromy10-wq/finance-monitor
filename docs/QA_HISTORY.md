@@ -251,3 +251,17 @@ Operational fixes from the first GitHub run (142 of 183 Workday sources failed w
   - Workday searches cut from 12 to 7. On a random sample of 20 boards they found 52/52 of the matching
     UK postings the 12 found, with 36% fewer requests. That is a small sample; the full recall check
     (`tests/workday_recall_check.py`) should be re-run.
+- Exhaustive recall check with the 7 searches (crawls every posting on the board) found every matching
+  UK programme:
+  - Citi 5/5
+  - Barclays 12/12
+  - Houlihan Lokey Campus 8/8
+  - Piper Sandler 0/0
+- **Open problem: Workday from GitHub Actions.**
+  - Run of 05 Dec 02:45 UTC: the breaker worked (run took 2 minutes, state saved), but Workday answered
+    429 from the first board (0 of 10 boards OK).
+  - Over the three GitHub runs: 40, then 9, then 0 boards OK.
+  - From this test environment (also a datacenter IP) all 183 boards work at full speed. The limit
+    applies to GitHub's shared runner IP ranges.
+  - Workday coverage therefore needs a different host (e.g. a self-hosted runner or a small VM). Until
+    then, Workday postings show as UNVERIFIED in OPEN_NOW.md, and new Workday postings will not alert.
