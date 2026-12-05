@@ -59,6 +59,11 @@ INCLUDE_GRADUATE = os.environ.get("INCLUDE_GRADUATE", "0") == "1"
 UK_ONLY = os.environ.get("UK_ONLY", "1") == "1"
 MAX_PUSH_PER_RUN = int(os.environ.get("MAX_PUSH_PER_RUN", "40"))
 RUN_EVERY_MIN = 15            # the workflow's schedule (*/15)
+RUN_START = time.time()
+# Hard time budget for one run (the Actions job is killed at 20 min and then saves nothing). The browser
+# stage stops taking new sources after BROWSER_STOP_S; sources not reached are checked first next run.
+RUN_BUDGET_S = int(os.environ.get("RUN_BUDGET_S", "720"))
+BROWSER_STOP_S = RUN_BUDGET_S - 150
 SLOW_BUCKETS = 3              # plain careers pages are split over 3 runs -> each checked every ~45 min
 SLOW_EVERY_MIN = RUN_EVERY_MIN * SLOW_BUCKETS
 SLOW_TYPES = {"page", "browser", "workable"}
@@ -1011,6 +1016,9 @@ async def b_browser(page, firm, s):
     return extract_page_items(firm, f"browser:{url}", url, body, anchors=[tuple(a) for a in anchors])
 
 
+BROWSER_NOT_REACHED: list = []
+
+
 async def run_browser_sources(jobs, results, health_cb, concurrency=4):
     if not jobs:
         return
@@ -1025,17 +1033,29 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
         for j in jobs:
             q.put_nowait(j)
 
+        done = [0]
+        not_reached = []
+
         async def worker():
             page = await ctx.new_page()
             while not q.empty():
                 firm, s = q.get_nowait()
+                if time.time() - RUN_START > BROWSER_STOP_S:
+                    not_reached.append(source_key(s))
+                    continue
+                done[0] += 1
+                if done[0] % 50 == 0:
+                    print(f"  browser: {done[0]}/{len(jobs)} sources started, {time.time() - RUN_START:.0f}s into run")
                 key = source_key(s)
                 t0 = time.time()
                 fn = b_workday if s["type"] == "workday" else b_targetjobs if s["type"] == "targetjobs" else b_browser
                 try:
                     try:
                         items = await asyncio.wait_for(fn(page, firm, s), timeout=150)
-                    except Exception:            # one retry on a fresh page (transient network/render errors)
+                    except Exception as e1:      # one retry on a fresh page (transient network/render errors)
+                        if "workday api errors" in str(e1) or "partial failure" in str(e1) or \
+                                time.time() - RUN_START > BROWSER_STOP_S:
+                            raise                    # rate-limited: retrying straight away only makes it worse
                         try:
                             await page.close()
                         except Exception:
@@ -1058,12 +1078,18 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
             # keep page open for location look-ups; closed with browser
 
         await asyncio.gather(*[worker() for _ in range(concurrency)])
+        if not_reached:
+            print(f"  time budget: {len(not_reached)} browser sources not reached this run (checked first next run)")
+        global BROWSER_NOT_REACHED
+        BROWSER_NOT_REACHED = not_reached
         # Resolve ambiguous Workday locations for brand-new candidates only
         global _pending_wd_resolve
         loc_page = await ctx.new_page()
         # Closure checks for Workday postings (Cloudflare blocks plain requests, so use the job API here)
         # oldest pending checks first, so a backlog can't starve particular postings
         for iid, rec in sorted(_wd_closure_checks.items(), key=lambda kv: kv[1].get("last_verified", ""))[:80]:
+            if time.time() - RUN_START > RUN_BUDGET_S - 90:
+                break                                # left pending; picked up next run
             try:
                 m_ = re.match(r"workday:(https://[^/]+)/(?:recruiting/[^/]+/)?([^/]+)", rec["src"])
                 host, tenant, site, home = parse_workday(rec["src"].split(":", 1)[1])
@@ -1086,6 +1112,9 @@ async def run_browser_sources(jobs, results, health_cb, concurrency=4):
             except Exception as e:
                 _wd_closure_results[iid] = ("error", type(e).__name__)
         for it, s in _pending_wd_resolve(results):
+            if time.time() - RUN_START > RUN_BUDGET_S - 60:
+                print("  time budget: remaining vacancy look-ups deferred to next run")
+                break
             try:
                 host, tenant, site, home = parse_workday(s["url"])
                 if not loc_page.url.startswith(f"https://{host}"):
@@ -1651,6 +1680,8 @@ def main():
     _wd_closure_checks.clear(); _wd_closure_results.clear()
     _wd_closure_checks.update({k: v for k, v in seen["items"].items() if v.get("wd_check_pending")})
     if br_jobs and not args.no_browser:
+        # least recently attempted first, so sources cut off by the time budget go first next run
+        br_jobs.sort(key=lambda j: health.get(source_key(j[1]), {}).get("last_run", ""))
         t1 = time.time()
         asyncio.run(run_browser_sources(br_jobs, results, health_cb, args.browser_workers))
         print(f"browser sources: {len(br_jobs)} in {time.time()-t1:.0f}s")
@@ -1884,9 +1915,10 @@ def main():
     SNAPSHOT_FILE.write_text(json.dumps(snapshot, indent=0, sort_keys=True, ensure_ascii=False))
     HEALTH_FILE.write_text(json.dumps(health, indent=0, sort_keys=True, ensure_ascii=False))
     runs = load_json(RUNS_FILE, [])
-    n_src = len(req_jobs) + len(br_jobs)
+    n_src = len(req_jobs) + len(br_jobs) - len(BROWSER_NOT_REACHED)
     runs.append({"start": now_s, "secs": round(time.time() - T_START, 1), "sources": n_src,
-                 "failed_sources": n_src - len(ok_sources), "new": len(new_items), "slow_tier": run_slow})
+                 "failed_sources": n_src - len(ok_sources), "new": len(new_items), "slow_tier": run_slow,
+                 "not_reached": len(BROWSER_NOT_REACHED)})
     runs = runs[-3000:]
     RUNS_FILE.write_text(json.dumps(runs, separators=(",", ":")))
     reliability_alerts(seen, health, firms, n_src, len(ok_sources))

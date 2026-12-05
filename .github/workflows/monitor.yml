@@ -36,6 +36,7 @@ jobs:
           HEALTHCHECK_URL: ${{ secrets.HEALTHCHECK_URL }}
           NTFY_SERVER: ${{ vars.NTFY_SERVER || 'https://ntfy.sh' }}
           INCLUDE_GRADUATE: ${{ vars.INCLUDE_GRADUATE || '0' }}
+          PYTHONUNBUFFERED: "1"       # progress lines appear in the log as they happen
         run: python monitor.py --browser-workers 8
 
       - name: Save state

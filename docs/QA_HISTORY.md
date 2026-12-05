@@ -237,3 +237,9 @@ Operational fixes from the first GitHub run (142 of 183 Workday sources failed w
 - Error messages include the HTTP codes.
 - Workable spacing went from 2s to 5s.
 - Pre-existing regex typo fixed in the aggregator finance filter (`\\bquant\\b`, `tax\\b` never matched).
+- First run on the new code hit the 20-minute job limit with no log output (buffered stdout), so no state
+  was saved.
+- Runs now have a 12-minute budget: the browser stage stops taking new sources after 9.5 minutes, and
+  sources not reached are checked first next run.
+- Rate-limited Workday boards are no longer retried immediately on a fresh page.
+- Logs are unbuffered, with progress lines.
