@@ -2,200 +2,200 @@
 "amazon:None/": {
 "fails": 0,
 "firm": "Amazon",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "109 items",
-"secs": 1.7
+"secs": 2.5
 },
 "ashby:Keyrock": {
 "fails": 0,
 "firm": "Keyrock",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "12 items",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "13 items",
 "secs": 0.1
 },
 "ashby:Pemberton": {
 "fails": 0,
 "firm": "Pemberton Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.1
 },
 "ashby:Talos-Trading": {
 "fails": 0,
 "firm": "Talos",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "20 items",
-"secs": 0.1
+"secs": 0.0
 },
 "ashby:Vitesse": {
 "fails": 0,
 "firm": "Vitesse",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.1
 },
 "ashby:Zable": {
 "fails": 0,
 "firm": "Lendable",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "55 items",
 "secs": 0.1
 },
 "ashby:anthelioncap": {
 "fails": 0,
 "firm": "Anthelion Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.0
+"secs": 0.1
 },
 "ashby:ardea-partners": {
 "fails": 0,
 "firm": "Ardea Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.1
 },
 "ashby:ariesglobal": {
 "fails": 0,
 "firm": "Aries Global",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "19 items",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "18 items",
 "secs": 0.1
 },
 "ashby:blocktech": {
 "fails": 0,
 "firm": "BlockTech",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
 "secs": 0.1
 },
 "ashby:iwoca.co.uk": {
 "fails": 0,
 "firm": "iwoca",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "47 items",
 "secs": 0.1
 },
 "ashby:lendable": {
 "fails": 0,
 "firm": "Lendable",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "55 items",
-"secs": 0.1
+"secs": 0.4
 },
 "ashby:oaknorth": {
 "fails": 0,
 "firm": "OakNorth",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "36 items",
-"secs": 0.2
+"secs": 0.1
 },
 "ashby:old-mission-capital": {
 "fails": 0,
 "firm": "Old Mission",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "36 items",
 "secs": 0.0
 },
 "ashby:teza-technologies": {
 "fails": 0,
 "firm": "Teza Technologies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "9 items",
-"secs": 0.0
+"secs": 0.1
 },
 "bamboohr:cygcap": {
-"fails": 5,
+"fails": 6,
 "firm": "Cygnum Capital",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "HTTPError: 401 Client Error: Unauthorized for url: https://cygcap.bamboohr.com/login.php",
-"secs": 1.5
+"secs": 0.9
 },
 "bamboohr:eastdilsecured": {
 "fails": 0,
 "firm": "Eastdil Secured",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
-"secs": 0.4
+"secs": 0.5
 },
 "bamboohr:globalgate": {
 "fails": 0,
 "firm": "Global Gate",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
 "secs": 0.4
 },
 "bamboohr:ircp": {
 "fails": 0,
 "firm": "InfraRed Capital Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.9
+"secs": 0.8
 },
 "bamboohr:klinehill": {
 "fails": 0,
 "firm": "Kline Hill Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.5
+"secs": 0.4
 },
 "bamboohr:m7re": {
 "fails": 0,
 "firm": "M7 Real Estate",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.9
+"secs": 0.8
 },
 "bamboohr:panmure": {
 "fails": 0,
 "firm": "Panmure Liberum",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.8
 },
 "bamboohr:silvertide": {
 "fails": 0,
 "firm": "SilverTide",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.8
+"secs": 0.9
 },
 "bamboohr:teamargenta": {
 "fails": 0,
 "firm": "Argenta Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "39 items",
 "secs": 1.0
 },
 "bamboohr:theaccessbankukltd": {
 "fails": 0,
 "firm": "Access Bank",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
 "secs": 0.8
 },
@@ -234,130 +234,130 @@
 "browser:https://apptrkr.io/ardea-partners-summer-internship-2027": {
 "fails": 0,
 "firm": "Ardea Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 3.6
+"secs": 3.2
 },
 "browser:https://apptrkr.io/ares-management": {
 "fails": 0,
 "firm": "Ares Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 4.3
 },
 "browser:https://apptrkr.io/artemis": {
 "fails": 0,
 "firm": "Artemis Investment Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 4.1
+"secs": 3.9
 },
 "browser:https://apptrkr.io/atlas-holdings": {
 "fails": 0,
 "firm": "Atlas Holdings",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 4.2
+"secs": 3.8
 },
 "browser:https://apptrkr.io/caledonia-investments": {
 "fails": 0,
 "firm": "Caledonia Investments",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.5
+"secs": 2.5
 },
 "browser:https://apptrkr.io/campbell-lutyens": {
 "fails": 0,
 "firm": "Campbell Lutyens",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.5
+"secs": 2.7
 },
 "browser:https://apptrkr.io/dc-advisory": {
 "fails": 0,
 "firm": "DC Advisory",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 3.0
 },
 "browser:https://apptrkr.io/fenchurch-advisory": {
 "fails": 0,
 "firm": "Fenchurch Advisory",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.6
+"secs": 3.0
 },
 "browser:https://apptrkr.io/lse-aic-2027": {
 "fails": 0,
 "firm": "LSE AIC",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 3.5
+"secs": 2.7
 },
 "browser:https://apptrkr.io/lse-alternative-investments-conference": {
 "fails": 0,
 "firm": "LSE AIC",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.0
+"secs": 3.6
 },
 "browser:https://apptrkr.io/peel-hunt": {
 "fails": 0,
 "firm": "Peel Hunt",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.4
+"secs": 2.1
 },
 "browser:https://apptrkr.io/private-equity-analyst-programme-2027": {
 "fails": 0,
 "firm": "Warburg Pincus",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.6
 },
 "browser:https://apptrkr.io/qatalyst-partners": {
 "fails": 0,
 "firm": "Qatalyst Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.7
+"secs": 2.4
 },
 "browser:https://apptrkr.io/summer-internships-2027": {
 "fails": 0,
 "firm": "CD&R",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.5
+"secs": 3.4
 },
 "browser:https://apptrkr.io/temasek": {
 "fails": 0,
 "firm": "Temasek",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.3
+"secs": 2.2
 },
 "browser:https://apptrkr.io/wellcome": {
 "fails": 0,
 "firm": "Wellcome Investments",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.4
+"secs": 2.1
 },
 "browser:https://arcmont.com/careers": {
 "fails": 0,
@@ -370,10 +370,10 @@
 "browser:https://berenberg.avature.net/en_GB/talentpool": {
 "fails": 0,
 "firm": "Berenberg",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.5
+"secs": 4.0
 },
 "browser:https://blackshipcapital.com/": {
 "fails": 0,
@@ -386,42 +386,42 @@
 "browser:https://boeing.avature.net/MVP": {
 "fails": 0,
 "firm": "Boeing",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.5
+"secs": 2.4
 },
 "browser:https://boeing.avature.net/mscap": {
 "fails": 0,
 "firm": "Boeing",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.1
+"secs": 1.6
 },
 "browser:https://boeing.avature.net/skillbridge": {
 "fails": 0,
 "firm": "Boeing",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.5
+"secs": 3.0
 },
 "browser:https://bp.avature.net/earlycareerstalentcommunity": {
 "fails": 0,
 "firm": "bp",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.4
+"secs": 3.2
 },
 "browser:https://btgpactual.eu/en/careers": {
-"fails": 1,
+"fails": 2,
 "firm": "BTG Pactual",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('access denied')",
-"secs": 4.4
+"secs": 2.9
 },
 "browser:https://campusjobs.mlp.com/careers": {
 "fails": 0,
@@ -434,106 +434,106 @@
 "browser:https://career10.successfactors.com/career": {
 "fails": 0,
 "firm": "GIC",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.9
+"secs": 1.4
 },
 "browser:https://career17.sapsf.com/careers": {
 "fails": 0,
 "firm": "Scotiabank",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.9
 },
 "browser:https://career2.successfactors.eu/career": {
 "fails": 0,
 "firm": "Swiss Re",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.9
 },
 "browser:https://career2.successfactors.eu/careers": {
 "fails": 0,
 "firm": "Clarksons",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.1
+"secs": 1.2
 },
 "browser:https://career2.successfactors.eu/sfcareer/jobreqcareer": {
 "fails": 0,
 "firm": "Mileway",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.4
+"secs": 1.1
 },
 "browser:https://career2.successfactors.eu/sfcareer/jobreqcareerpvt": {
 "fails": 0,
 "firm": "Hang Seng Bank",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.1
+"secs": 1.1
 },
 "browser:https://career4.successfactors.com/career": {
 "fails": 0,
 "firm": "Hatch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 1.1
 },
 "browser:https://career5.successfactors.eu/career": {
 "fails": 0,
 "firm": "VWFS",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 0.9
 },
 "browser:https://career5.successfactors.eu/careers": {
 "fails": 0,
-"firm": "Allianz Global Investors",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"firm": "Allianz Insurance",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.5
+"secs": 1.0
 },
 "browser:https://career55.sapsf.eu/career": {
 "fails": 0,
 "firm": "Bank of Ireland",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.5
+"secs": 1.6
 },
 "browser:https://career55.sapsf.eu/careers": {
 "fails": 0,
 "firm": "Munich Re",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.2
+"secs": 1.1
 },
 "browser:https://career8.successfactors.com/career": {
 "fails": 0,
 "firm": "Moody's",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 0.8
 },
 "browser:https://career8.successfactors.com/sfcareer/jobreqcareer": {
 "fails": 0,
 "firm": "RBC Capital Markets",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 0.7
 },
 "browser:https://careers.alvarezandmarsal.com/": {
 "fails": 3,
@@ -656,10 +656,10 @@
 "browser:https://careers.societegenerale.com/en/search?refinementList%5Bcountry%5D%5B0%5D=United%20Kingdom&refinementList%5BjobType%5D%5B0%5D=INTERNSHIP": {
 "fails": 0,
 "firm": "Société Générale",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 6.2
+"secs": 6.0
 },
 "browser:https://careers.tencent.com/en-us/jobopportunity.html": {
 "fails": 0,
@@ -688,18 +688,18 @@
 "browser:https://cba.avature.net/ourtalentcommunities": {
 "fails": 0,
 "firm": "CommBank",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 4.7
+"secs": 3.7
 },
 "browser:https://cf.com/careers": {
 "fails": 0,
 "firm": "Chatham Financial",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 14.2
+"secs": 14.5
 },
 "browser:https://corporate.exxonmobil.com/locations/united-kingdom/fawley/em-fawley-people": {
 "fails": 2,
@@ -712,10 +712,10 @@
 "browser:https://deloitteuk.avature.net/UKTalentCommunity": {
 "fails": 0,
 "firm": "Deloitte",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.7
+"secs": 3.3
 },
 "browser:https://directglobal.com/careers/": {
 "fails": 2,
@@ -752,10 +752,10 @@
 "browser:https://gneiss.energy/about/careers": {
 "fails": 0,
 "firm": "Gneiss Energy",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.0
+"secs": 2.7
 },
 "browser:https://greenhill.freshminds.co.uk/": {
 "fails": 0,
@@ -784,26 +784,26 @@
 "browser:https://ibmglobal.avature.net/en_US/globalform": {
 "fails": 0,
 "firm": "IBM",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 6.6
+"secs": 5.7
 },
 "browser:https://ifs.org.uk/jobs": {
-"fails": 1,
+"fails": 2,
 "firm": "Institute of Fiscal Studies",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
 "secs": 2.3
 },
 "browser:https://jobs.globalpayments.com/en/jobs/": {
 "fails": 0,
 "firm": "Global Payments",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 4.1
+"secs": 5.4
 },
 "browser:https://jobs.midlandheartgroup.org.uk/jobs/home": {
 "fails": 0,
@@ -824,10 +824,10 @@
 "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom": {
 "fails": 0,
 "firm": "UBS",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "20 items",
-"secs": 3.8
+"secs": 4.4
 },
 "browser:https://kae-marketing-intelligence-ltd.breezy.hr/": {
 "fails": 0,
@@ -840,50 +840,50 @@
 "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs": {
 "fails": 0,
 "firm": "Koch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
-"secs": 5.8
+"secs": 4.6
 },
 "browser:https://koch.avature.net/en_US/careers/Login": {
 "fails": 0,
 "firm": "Koch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.6
+"secs": 4.4
 },
 "browser:https://koch.avature.net/en_US/careers/SearchJobs/": {
 "fails": 0,
 "firm": "Koch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.9
+"secs": 4.6
 },
 "browser:https://koch.avature.net/en_US/earlycareers": {
 "fails": 0,
 "firm": "Koch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 6.5
+"secs": 4.5
 },
 "browser:https://koch.avature.net/en_US/eventslisting": {
 "fails": 0,
 "firm": "Koch",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 5.8
+"secs": 4.6
 },
 "browser:https://mercuria.com/careers": {
 "fails": 0,
 "firm": "Mercuria",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.4
+"secs": 4.5
 },
 "browser:https://mkpadvisors.com/": {
 "fails": 5,
@@ -901,11 +901,11 @@
 "secs": 2.7
 },
 "browser:https://ninetyone.com/en/united-kingdom/careers": {
-"fails": 6,
+"fails": 7,
 "firm": "Ninety One",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.3
+"secs": 2.4
 },
 "browser:https://northhighland.com/jobs/": {
 "fails": 0,
@@ -916,12 +916,12 @@
 "secs": 6.8
 },
 "browser:https://pathwaycapital.com/careers/": {
-"fails": 1,
+"fails": 2,
 "firm": "Pathway Capital Management",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.6
+"secs": 2.7
 },
 "browser:https://pe-insights.com/careers": {
 "fails": 6,
@@ -933,23 +933,23 @@
 "browser:https://recrutement.natixis.com/en": {
 "fails": 0,
 "firm": "Natixis",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.9
+"secs": 7.2
 },
 "browser:https://ryan.com/who-we-are/careers/": {
 "fails": 0,
 "firm": "Ryan",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.3
+"secs": 3.4
 },
 "browser:https://tfl.gov.uk/corporate/careers/engineering-early-careers-schemes": {
-"fails": 6,
+"fails": 7,
 "firm": "Transport for London",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('error - transport for london')",
 "secs": 2.4
 },
@@ -972,26 +972,26 @@
 "browser:https://utbank.livevacancies.co.uk/#/": {
 "fails": 0,
 "firm": "United Trust Bank",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 3.7
 },
 "browser:https://virginmediao2.avature.net/en_US/careersmarketplace/SearchJobs/": {
 "fails": 0,
 "firm": "Virgin Media O2",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.8
+"secs": 5.6
 },
 "browser:https://westgrove.com/": {
 "fails": 0,
 "firm": "Westgrove",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.9
+"secs": 1.2
 },
 "browser:https://www.3i.com/about-us/careers/": {
 "fails": 2,
@@ -1113,11 +1113,11 @@
 "secs": 6.7
 },
 "browser:https://www.burohappold.com/careers/entry/": {
-"fails": 6,
+"fails": 7,
 "firm": "Buro Happold",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.burohappold.com/careers/entry/\nCall log:\nnavigating to \"https://www.burohappold.com/careers/entry/\", wai",
-"secs": 2.6
+"secs": 2.7
 },
 "browser:https://www.cavendish.com/careers/": {
 "fails": 0,
@@ -1136,12 +1136,12 @@
 "secs": 6.1
 },
 "browser:https://www.citadel.com/careers/open-opportunities/?experience-filter=internships%2Cnew-graduates&location-filter=london": {
-"fails": 1,
+"fails": 2,
 "firm": "Citadel",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 4.0
+"secs": 2.8
 },
 "browser:https://www.citadel.com/careers/programs-and-events/": {
 "fails": 3,
@@ -1160,12 +1160,12 @@
 "secs": 2.6
 },
 "browser:https://www.citadelsecurities.com/careers/programs-and-events/": {
-"fails": 1,
+"fails": 2,
 "firm": "Citadel Securities",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 3.9
+"secs": 2.6
 },
 "browser:https://www.cmegroup.com/careers.html": {
 "fails": 2,
@@ -1176,20 +1176,20 @@
 "secs": 2.3
 },
 "browser:https://www.crowe.com/uk/careers/early-careers": {
-"fails": 1,
+"fails": 2,
 "firm": "Crowe",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.4
+"secs": 2.6
 },
 "browser:https://www.cummins.com/en-na/careers": {
-"fails": 1,
+"fails": 2,
 "firm": "Cummins",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.5
+"secs": 2.6
 },
 "browser:https://www.cvc.com/careers/": {
 "fails": 0,
@@ -1217,10 +1217,10 @@
 "browser:https://www.deshaw.com/careers/internships": {
 "fails": 0,
 "firm": "D.E. Shaw",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
-"secs": 1.7
+"secs": 2.0
 },
 "browser:https://www.dymonasia.com/careers": {
 "fails": 0,
@@ -1247,10 +1247,10 @@
 "secs": 5.0
 },
 "browser:https://www.eon-uk-careers.com/en/early-careers.html": {
-"fails": 1,
+"fails": 2,
 "firm": "E.ON",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
 "secs": 2.5
 },
@@ -1279,11 +1279,11 @@
 "secs": 20.1
 },
 "browser:https://www.gawcapital.com/": {
-"fails": 6,
+"fails": 7,
 "firm": "Gaw Capital",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('403 forbidden')",
-"secs": 3.0
+"secs": 2.9
 },
 "browser:https://www.gleachershacklock.com/work-with-us/careers/": {
 "fails": 6,
@@ -1311,10 +1311,10 @@
 "browser:https://www.hsbc.com/careers/students-and-graduates/find-a-programme": {
 "fails": 0,
 "firm": "HSBC",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "9 items",
-"secs": 1.4
+"secs": 2.1
 },
 "browser:https://www.hymans.co.uk/careers/graduates-and-school-leavers": {
 "fails": 0,
@@ -1327,10 +1327,10 @@
 "browser:https://www.ic-impactconsulting.com/internships-placements": {
 "fails": 0,
 "firm": "Impact Consulting",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.2
+"secs": 1.9
 },
 "browser:https://www.icbcstandard.com/en/column/1438058394388152435.html": {
 "fails": 0,
@@ -1349,12 +1349,12 @@
 "secs": 2.5
 },
 "browser:https://www.juliusbaer.com/en/careers": {
-"fails": 0,
+"fails": 1,
 "firm": "Julius Baer",
 "last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
-"msg": "0 items",
-"secs": 14.5
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
+"secs": 2.9
 },
 "browser:https://www.kkr.com/careers/student-careers": {
 "fails": 0,
@@ -1367,18 +1367,18 @@
 "browser:https://www.lgtcp.com/en/careers/": {
 "fails": 0,
 "firm": "LGT Capital Partners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.9
+"secs": 3.8
 },
 "browser:https://www.mckinsey.com/careers/students": {
-"fails": 1,
+"fails": 2,
 "firm": "McKinsey & Company",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/students\nCall log:\nnavigating to \"https://www.mckinsey.com/careers/students\", waiti",
-"secs": 2.2
+"secs": 2.3
 },
 "browser:https://www.mha.co.uk/careers": {
 "fails": 2,
@@ -1389,12 +1389,12 @@
 "secs": 2.8
 },
 "browser:https://www.moat.co.uk/about-us/careers": {
-"fails": 1,
+"fails": 2,
 "firm": "Moat Homes",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.4
+"secs": 2.7
 },
 "browser:https://www.nationalgrid.com/careers": {
 "fails": 3,
@@ -1405,9 +1405,9 @@
 "secs": 2.5
 },
 "browser:https://www.nb.com/who-we-are/careers": {
-"fails": 6,
+"fails": 7,
 "firm": "Neuberger Berman",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 429 / bot protection ('vercel security checkpoint')",
 "secs": 2.5
 },
@@ -1438,10 +1438,10 @@
 "browser:https://www.pensioncorporation.com/careers": {
 "fails": 0,
 "firm": "Pension Insurance Corporation",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 10.5
+"secs": 1.3
 },
 "browser:https://www.permira.com/careers": {
 "fails": 0,
@@ -1454,25 +1454,25 @@
 "browser:https://www.pimco.co.uk/en-gb/our-firm/careers/students": {
 "fails": 0,
 "firm": "Pictet Asset Management",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.8
 },
 "browser:https://www.pwc.co.uk/careers/early-careers.html": {
 "fails": 0,
 "firm": "PwC",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
-"secs": 2.3
+"secs": 3.2
 },
 "browser:https://www.raymondjames.com/careers/students-and-recent-grads": {
-"fails": 6,
+"fails": 7,
 "firm": "Raymond James",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers/students-and-recent-grads\nCall log:\nnavigating to \"https://www.raymondjames.com",
-"secs": 2.4
+"secs": 2.3
 },
 "browser:https://www.rede-partners.com/join-us/graduate-scheme/": {
 "fails": 0,
@@ -1508,25 +1508,25 @@
 "browser:https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/": {
 "fails": 0,
 "firm": "Rothschild & Co.",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "25 items",
-"secs": 4.9
+"secs": 4.8
 },
 "browser:https://www.shaftesburycapital.com/en/careers.html": {
 "fails": 0,
 "firm": "Shawbrook",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.8
+"secs": 4.9
 },
 "browser:https://www.south-wales.police.uk/police-forces/south-wales-police/areas/careers/careers/early-careers/": {
-"fails": 6,
+"fails": 7,
 "firm": "South Wales Police",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection ('just a moment...')",
-"secs": 2.7
+"secs": 2.9
 },
 "browser:https://www.stepstonegroup.com/who-we-are/working-at-stepstone-culture/": {
 "fails": 0,
@@ -1595,360 +1595,360 @@
 "greenhouse:3redpartners": {
 "fails": 0,
 "firm": "3Red Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 0.3
+"secs": 0.2
 },
 "greenhouse:akunacapital": {
 "fails": 0,
 "firm": "Akuna Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "29 items",
-"secs": 0.3
+"secs": 0.2
 },
 "greenhouse:apollosyndicate1969": {
 "fails": 0,
 "firm": "Apollo ibott",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.1
 },
 "greenhouse:aqr": {
 "fails": 0,
 "firm": "AQR Capital Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "46 items",
 "secs": 0.1
 },
 "greenhouse:aquaticcapitalmanagement": {
 "fails": 0,
 "firm": "Aquatic Capital Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:ashfieldadvisory": {
 "fails": 0,
 "firm": "Inizio Ignite",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "17 items",
 "secs": 0.1
 },
 "greenhouse:b2c2": {
 "fails": 0,
 "firm": "B2C2",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
 "secs": 0.1
 },
 "greenhouse:baringa": {
 "fails": 0,
 "firm": "Baringa",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "100 items",
 "secs": 0.1
 },
 "greenhouse:blenheimchalcot": {
 "fails": 0,
 "firm": "Blenheim Chalcot",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
 "secs": 0.1
 },
 "greenhouse:blockchain": {
 "fails": 0,
 "firm": "Blockchain.com",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "37 items",
 "secs": 0.1
 },
 "greenhouse:bridgewatercampusrecruiting": {
 "fails": 0,
 "firm": "Bridgewater Associates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
 "secs": 0.0
 },
 "greenhouse:btig27": {
 "fails": 0,
 "firm": "BTIG",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
 "secs": 0.1
 },
 "greenhouse:capco": {
 "fails": 0,
 "firm": "Capco",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "707 items",
 "secs": 0.3
 },
 "greenhouse:capstoneinvestmentadvisors": {
 "fails": 0,
 "firm": "Capstone",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:cfoinsights": {
 "fails": 0,
 "firm": "CFO Insights",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "564 items",
 "secs": 0.2
 },
 "greenhouse:charlesriverassociates": {
 "fails": 0,
 "firm": "Charles River Associates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "95 items",
 "secs": 0.2
 },
 "greenhouse:clearstreet": {
 "fails": 0,
 "firm": "Clear Street",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "29 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:ctccampusboard": {
 "fails": 0,
 "firm": "Chicago Trading Company",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
 "secs": 0.1
 },
 "greenhouse:davinciderivatives": {
 "fails": 0,
 "firm": "Da Vinci Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "14 items",
-"secs": 0.2
+"secs": 0.1
 },
 "greenhouse:drweng": {
 "fails": 0,
 "firm": "DRW",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "148 items",
 "secs": 0.1
 },
 "greenhouse:dvtrading": {
 "fails": 0,
 "firm": "DV Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "67 items",
 "secs": 0.1
 },
 "greenhouse:engelhart": {
 "fails": 0,
 "firm": "Engelhart",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
 "secs": 0.0
 },
 "greenhouse:eqtpartners": {
 "fails": 0,
 "firm": "EQT",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "17 items",
 "secs": 0.1
 },
 "greenhouse:exoduspoint": {
 "fails": 0,
 "firm": "ExodusPoint",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.1
 },
 "greenhouse:familyoffice": {
 "fails": 0,
 "firm": "Soros Fund Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
 "secs": 0.0
 },
 "greenhouse:financialtechnologypartners": {
 "fails": 0,
 "firm": "FT Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "23 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:financialtimes33": {
 "fails": 0,
 "firm": "Financial Times",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "46 items",
 "secs": 0.1
 },
 "greenhouse:fiveringsllc": {
 "fails": 0,
 "firm": "Five Rings",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "22 items",
 "secs": 0.0
 },
 "greenhouse:flowdesk": {
 "fails": 0,
 "firm": "Flowdesk",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 0.0
 },
 "greenhouse:flowtraders": {
 "fails": 0,
 "firm": "Flow Traders",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "45 items",
 "secs": 0.1
 },
 "greenhouse:galaxydigitalservices": {
 "fails": 0,
 "firm": "Galaxy",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "52 items",
 "secs": 0.1
 },
 "greenhouse:generalatlantic": {
 "fails": 0,
 "firm": "General Atlantic",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "12 items",
 "secs": 0.0
 },
 "greenhouse:genevatrading": {
 "fails": 0,
 "firm": "Geneva Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "12 items",
 "secs": 0.0
 },
 "greenhouse:glencoreuk": {
 "fails": 0,
 "firm": "Glencore",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:gocardless": {
 "fails": 0,
 "firm": "GoCardless",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "21 items",
 "secs": 0.1
 },
 "greenhouse:grahamcapitalmanagement": {
 "fails": 0,
 "firm": "Graham Capital Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
 "secs": 0.0
 },
 "greenhouse:gravitonresearchcapital": {
 "fails": 0,
 "firm": "Graviton Research Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "22 items",
 "secs": 0.0
 },
 "greenhouse:gsacapital": {
 "fails": 0,
 "firm": "GSA Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:gsrmarkets": {
 "fails": 0,
 "firm": "GSR Markets",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:hasbro": {
 "fails": 0,
 "firm": "Hasbro",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "89 items",
 "secs": 0.1
 },
 "greenhouse:headlandstechnologiesllc": {
 "fails": 0,
 "firm": "Headlands Technologies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
 "secs": 0.0
 },
 "greenhouse:hpsinvestmentpartners": {
 "fails": 0,
 "firm": "HPS Investment Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.0
 },
 "greenhouse:imc": {
 "fails": 0,
 "firm": "IMC Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "142 items",
 "secs": 0.1
 },
 "greenhouse:inizio": {
 "fails": 0,
 "firm": "Putnam",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 0.1
 },
 "greenhouse:isam": {
 "fails": 0,
 "firm": "iSAM",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
 "secs": 0.0
 },
@@ -1963,1138 +1963,1138 @@
 "greenhouse:jumptrading": {
 "fails": 0,
 "firm": "Jump Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "80 items",
-"secs": 0.1
+"secs": 0.2
 },
 "greenhouse:liontree": {
 "fails": 0,
 "firm": "LionTree",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.1
 },
 "greenhouse:mako": {
 "fails": 0,
 "firm": "Mako Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:mangroup": {
 "fails": 0,
 "firm": "Man Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "63 items",
 "secs": 0.1
 },
 "greenhouse:mavensecuritiesholdingltd": {
 "fails": 0,
 "firm": "Maven Securities",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "31 items",
 "secs": 0.0
 },
 "greenhouse:monzo": {
 "fails": 0,
 "firm": "Monzo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "66 items",
 "secs": 0.1
 },
 "greenhouse:mw-tech-grad": {
 "fails": 0,
 "firm": "Marshall Wace",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.0
 },
 "greenhouse:mwinternshipprogram": {
 "fails": 0,
 "firm": "Marshall Wace",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
 "secs": 0.0
 },
 "greenhouse:optiverus": {
 "fails": 0,
 "firm": "Optiver",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "147 items",
-"secs": 0.1
+"secs": 0.2
 },
 "greenhouse:orchardglobal_careers": {
 "fails": 0,
 "firm": "Orchard Global",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.1
 },
 "greenhouse:pdtpartners": {
 "fails": 0,
 "firm": "PDT Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "15 items",
 "secs": 0.1
 },
 "greenhouse:pluralstrategygroup": {
 "fails": 0,
 "firm": "Plural Strategy",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.1
 },
 "greenhouse:point72": {
 "fails": 0,
 "firm": "Point72",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "206 items",
 "secs": 0.1
 },
 "greenhouse:quadraturecapital": {
 "fails": 0,
 "firm": "Quadrature",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
 "secs": 0.1
 },
 "greenhouse:quantbot-technologies": {
 "fails": 0,
 "firm": "Quantbot Technologies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:quberesearchandtechnologies": {
 "fails": 0,
 "firm": "Qube Research & Technologies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "208 items",
 "secs": 0.1
 },
 "greenhouse:radixuniversity": {
 "fails": 0,
 "firm": "Radix Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
 "secs": 0.0
 },
 "greenhouse:retailinsights": {
 "fails": 0,
 "firm": "Retail Insights",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "191 items",
 "secs": 0.1
 },
 "greenhouse:rothesaygraduates": {
 "fails": 0,
 "firm": "Rothesay",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:rothesaylife": {
 "fails": 0,
 "firm": "Rothesay",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
 "secs": 0.0
 },
 "greenhouse:schonfeld": {
 "fails": 0,
 "firm": "Schonfeld",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "66 items",
-"secs": 0.1
+"secs": 0.2
 },
 "greenhouse:secretariatadvisorsllc": {
 "fails": 0,
 "firm": "Secretariat",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "82 items",
 "secs": 0.1
 },
 "greenhouse:siriuspoint": {
 "fails": 0,
 "firm": "SiriusPoint",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "21 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:squarepointcapital": {
 "fails": 0,
 "firm": "Squarepoint Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "87 items",
 "secs": 0.1
 },
 "greenhouse:strategyandmiddleeast": {
 "fails": 0,
 "firm": "Strategy&",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:superbetretail": {
 "fails": 0,
 "firm": "Superbet",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.1
+"secs": 0.0
 },
 "greenhouse:teneo": {
 "fails": 0,
 "firm": "Teneo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "53 items",
 "secs": 0.1
 },
 "greenhouse:thirdbridge": {
 "fails": 0,
 "firm": "Third Bridge",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "153 items",
 "secs": 0.1
 },
 "greenhouse:towerresearchcapital": {
 "fails": 0,
 "firm": "Tower Research Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "90 items",
 "secs": 0.1
 },
 "greenhouse:tpgcareers": {
 "fails": 0,
 "firm": "TPG",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 0.0
+"secs": 0.1
 },
 "greenhouse:trillium": {
 "fails": 0,
 "firm": "Trillium Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 0.0
 },
 "greenhouse:tudorgroup": {
 "fails": 0,
 "firm": "Tudor Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.0
 },
 "greenhouse:veritiongroupllcinternships": {
 "fails": 0,
 "firm": "Verition Fund Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
 "secs": 0.1
 },
 "greenhouse:virtu": {
 "fails": 0,
 "firm": "Virtu Financial",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "47 items",
 "secs": 0.1
 },
 "greenhouse:wehrtyou": {
 "fails": 0,
 "firm": "Hudson River Trading",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "86 items",
 "secs": 0.1
 },
 "greenhouse:williamblair": {
 "fails": 0,
 "firm": "William Blair",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "53 items",
 "secs": 0.1
 },
 "greenhouse:winton": {
 "fails": 0,
 "firm": "Winton",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "9 items",
 "secs": 0.0
 },
 "greenhouse:xantium": {
 "fails": 0,
 "firm": "Xantium",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 0.0
 },
 "greenhouse:xtxmarketstechnologies": {
 "fails": 0,
 "firm": "XTX Markets",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
 "secs": 0.0
 },
 "greenhouse:yaleinvestmentsoffice": {
 "fails": 0,
 "firm": "Yale Investments",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
 "secs": 0.0
 },
 "icims:https://aon.icims.com": {
 "fails": 0,
 "firm": "Aon",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.6
+"secs": 6.3
 },
 "icims:https://arabiccareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.7
+"secs": 1.8
 },
 "icims:https://careers-affiniuscapital.icims.com": {
 "fails": 0,
 "firm": "Affinius Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "12 items",
-"secs": 1.2
+"secs": 1.7
 },
 "icims:https://careers-avisonyounguk.icims.com": {
 "fails": 0,
 "firm": "Avison Young",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 2.7
+"secs": 2.5
 },
 "icims:https://careers-en-axa.icims.com": {
 "fails": 0,
 "firm": "AXA",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.6
+"secs": 2.7
 },
 "icims:https://careers-hines.icims.com": {
 "fails": 0,
 "firm": "Hines",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "20 items",
 "secs": 1.5
 },
 "icims:https://careers-iqt.icims.com": {
 "fails": 0,
 "firm": "IQT",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.2
+"secs": 1.4
 },
 "icims:https://careers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 1.3
+"secs": 1.2
 },
 "icims:https://careers-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.1
+"secs": 1.0
 },
 "icims:https://careers-stifel.icims.com": {
 "fails": 0,
 "firm": "Stifel",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
-"secs": 1.3
+"secs": 1.4
 },
 "icims:https://careers-zs.icims.com": {
 "fails": 0,
 "firm": "ZS",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 1.1
 },
 "icims:https://careershk-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.4
+"secs": 1.0
 },
 "icims:https://careersindonesiapam-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.3
 },
 "icims:https://careersmalaysia-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.4
+"secs": 1.1
 },
 "icims:https://careerssingapore-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 1.3
+"secs": 1.1
 },
 "icims:https://careersthailandpam-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.2
+"secs": 1.4
 },
 "icims:https://chinesecareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.8
 },
 "icims:https://dutchcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 1.1
+"secs": 1.5
 },
 "icims:https://ecrcareers-cooperparry.icims.com": {
 "fails": 0,
 "firm": "Cooper Parry",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.8
+"secs": 2.3
 },
 "icims:https://euascareers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.4
+"secs": 1.2
 },
 "icims:https://eumecareers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.1
+"secs": 1.4
 },
 "icims:https://frcareers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.3
 },
 "icims:https://frenchcancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
-"secs": 1.8
+"secs": 1.2
 },
 "icims:https://frenchcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 1.7
 },
 "icims:https://generalconsideration-bandq.icims.com": {
 "fails": 0,
 "firm": "Kingfisher",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.2
+"secs": 2.7
 },
 "icims:https://germancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 1.5
+"secs": 1.7
 },
 "icims:https://globalcampus-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "65 items",
-"secs": 1.9
+"secs": 1.4
 },
 "icims:https://globalcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "63 items",
-"secs": 2.0
+"secs": 1.8
 },
 "icims:https://globalflcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "25 items",
 "secs": 1.8
 },
 "icims:https://greekcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.9
+"secs": 1.8
 },
 "icims:https://hebrewcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 1.4
+"secs": 1.8
 },
 "icims:https://internal-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.5
 },
 "icims:https://internalspanish-principal.icims.com": {
 "fails": 0,
 "firm": "Principal Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.4
 },
 "icims:https://italiancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.8
+"secs": 1.2
 },
 "icims:https://kingfisher2.icims.com": {
 "fails": 0,
 "firm": "Kingfisher",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 11.0
+"secs": 10.4
 },
 "icims:https://move-en-axa.icims.com": {
 "fails": 0,
 "firm": "AXA Investment Managers",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.4
+"secs": 2.5
 },
 "icims:https://pepjobs-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.6
+"secs": 2.0
 },
 "icims:https://pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 5.3
+"secs": 4.5
 },
 "icims:https://polishcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 1.7
 },
 "icims:https://portuguesecareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.8
+"secs": 1.5
 },
 "icims:https://romaniancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
-"secs": 1.5
+"secs": 1.7
 },
 "icims:https://russiancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 1.9
+"secs": 1.7
 },
 "icims:https://serbiancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.7
 },
 "icims:https://spanishcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 1.2
+"secs": 1.7
 },
 "icims:https://spenceandpartnerscareers-3173.icims.com": {
 "fails": 0,
 "firm": "Spence & Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.3
 },
 "icims:https://turkishcareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.5
 },
 "icims:https://uk-earlyassociatecareers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 1.4
 },
 "icims:https://uk-stonex.icims.com": {
 "fails": 0,
 "firm": "StoneX",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 1.5
+"secs": 1.4
 },
 "icims:https://ukcareers-lw.icims.com": {
 "fails": 0,
 "firm": "Latham & Watkins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 1.2
+"secs": 0.9
 },
 "icims:https://ukcareers-msci.icims.com": {
 "fails": 0,
 "firm": "MSCI",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 1.3
+"secs": 1.4
 },
 "icims:https://ukjobs-ajg.icims.com": {
 "fails": 0,
 "firm": "Gallagher",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "22 items",
-"secs": 1.5
+"secs": 1.4
 },
 "icims:https://ukrainiancareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.7
+"secs": 1.6
 },
 "icims:https://unitedstates-aon.icims.com": {
 "fails": 0,
 "firm": "Aon",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.7
+"secs": 1.3
 },
 "icims:https://uscampus-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 1.6
+"secs": 1.7
 },
 "icims:https://uscareers-pepsico.icims.com": {
 "fails": 0,
 "firm": "PepsiCo",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "22 items",
 "secs": 1.9
 },
 "janestreet:None/": {
 "fails": 0,
 "firm": "Jane Street",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "223 items",
-"secs": 0.6
+"secs": 0.5
 },
 "lever:harrisonst": {
 "fails": 0,
 "firm": "Harrison Street",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "9 items",
-"secs": 0.3
+"secs": 0.1
 },
 "lever:octoenergy": {
 "fails": 0,
-"firm": "Octopus Real Estate",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"firm": "Octopus Energy",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "157 items",
-"secs": 0.2
+"secs": 12.7
 },
 "lever:raine": {
 "fails": 0,
 "firm": "Raine Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.4
+"secs": 0.1
 },
 "lever:wintermute-trading": {
 "fails": 0,
 "firm": "Wintermute",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "20 items",
-"secs": 0.1
+"secs": 0.2
 },
 "lever:xtb": {
 "fails": 0,
 "firm": "XTB online investing",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "40 items",
-"secs": 0.9
+"secs": 1.0
 },
 "lever:zopa": {
 "fails": 0,
 "firm": "Zopa",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "32 items",
-"secs": 3.1
+"secs": 0.0
 },
 "oleeo:https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Bank of America",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "28 items",
 "secs": 6.0
 },
 "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "BlackRock",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "9 items",
-"secs": 5.3
+"secs": 6.1
 },
 "oleeo:https://evercore.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Evercore",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "55 items",
-"secs": 5.2
+"secs": 6.6
 },
 "oleeo:https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Fidelity International",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "20 items",
-"secs": 3.3
+"secs": 2.6
 },
 "oleeo:https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Jefferies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "50 items",
-"secs": 1.0
+"secs": 0.7
 },
 "oleeo:https://lazard-careers.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Lazard",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.9
+"secs": 3.2
 },
 "oleeo:https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-2/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "L.E.K. Consulting",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "17 items",
-"secs": 3.0
+"secs": 1.9
 },
 "oleeo:https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Moelis & Co",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "15 items",
-"secs": 0.6
+"secs": 0.7
 },
 "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Morgan Stanley",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "58 items",
-"secs": 1.1
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "57 items",
+"secs": 2.3
 },
 "oleeo:https://newton.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Newton",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 2.5
+"secs": 2.4
 },
 "oleeo:https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Nomura",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 0.6
+"secs": 1.0
 },
 "oleeo:https://pegasusgroupcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/3/adv/": {
 "fails": 0,
 "firm": "Pegasus Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 2.3
+"secs": 1.7
 },
 "oleeo:https://pwpcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Perella Weinberg Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 3.4
+"secs": 2.9
 },
 "oleeo:https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/": {
 "fails": 0,
 "firm": "Rothschild & Co.",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
-"secs": 0.7
+"secs": 0.6
 },
 "oleeo:https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Rothschild & Co.",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
-"secs": 2.3
+"secs": 1.1
 },
 "oleeo:https://rsm-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/": {
 "fails": 0,
 "firm": "RSM UK",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "50 items",
-"secs": 1.5
+"secs": 1.2
 },
 "oleeo:https://shrsc.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-5/candidate/jobboard/vacancy/1/adv/": {
 "fails": 0,
 "firm": "Leicestershire Police",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "77 items",
-"secs": 3.0
+"secs": 2.4
 },
 "oleeo:https://shrsc.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-5/candidate/jobboard/vacancy/12/adv/": {
 "fails": 0,
 "firm": "Leicestershire Police",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "77 items",
-"secs": 4.2
+"secs": 2.5
 },
 "oracle:dnn.fa.em2.oraclecloud.com/Nationwide": {
 "fails": 0,
 "firm": "Nationwide",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "139 items",
-"secs": 4.0
+"secs": 3.7
 },
 "oracle:ebet.fa.em3.oraclecloud.com/MK": {
 "fails": 0,
 "firm": "Compare The Market",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "27 items",
-"secs": 1.5
+"secs": 1.6
 },
 "oracle:eedu.fa.em3.oraclecloud.com/CX_1003": {
 "fails": 0,
 "firm": "WTW",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "68 items",
-"secs": 1.9
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "66 items",
+"secs": 2.2
 },
 "oracle:efet.fa.us2.oraclecloud.com/CX_1009": {
 "fails": 0,
 "firm": "Hilton",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "200 items",
-"secs": 3.8
+"secs": 3.7
 },
 "oracle:eicg.fa.em2.oraclecloud.com/MorrisonsJobs": {
 "fails": 0,
 "firm": "Morrisons",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "647 items",
-"secs": 11.7
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "643 items",
+"secs": 12.1
 },
 "oracle:ejzg.fa.us6.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Travelport",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 1.2
+"secs": 1.5
 },
 "oracle:ekbq.fa.em2.oraclecloud.com/CX_2": {
 "fails": 0,
 "firm": "Schroders",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "24 items",
-"secs": 1.7
+"secs": 1.4
 },
 "oracle:ekeq.fa.em2.oraclecloud.com/CX_3001": {
 "fails": 0,
 "firm": "Next plc",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "617 items",
-"secs": 9.9
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "599 items",
+"secs": 9.7
 },
 "oracle:eofe.fa.us2.oraclecloud.com/BNY": {
 "fails": 0,
 "firm": "Walter Scott",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "154 items",
-"secs": 2.8
+"secs": 2.9
 },
 "oracle:fa-enor-saasfaprod1.fa.ocs.oraclecloud.com/CX": {
 "fails": 0,
 "firm": "Phoenix Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
-"secs": 1.4
+"secs": 1.6
 },
 "oracle:fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Cummins",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "51 items",
-"secs": 1.9
+"secs": 2.3
 },
 "oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Citco",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "TRUNCATED search (Oracle keyword window full: intern) - 539 items",
-"secs": 22.9
+"secs": 24.3
 },
 "oracle:fa-evup-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Barnett Waddingham",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 1.9
+"secs": 1.7
 },
 "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001": {
 "fails": 0,
 "firm": "Chubb",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "TRUNCATED search (Oracle keyword window full: intern) - 638 items",
-"secs": 22.6
+"secs": 21.8
 },
 "oracle:fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Verisk",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "22 items",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "23 items",
 "secs": 1.4
 },
 "oracle:hcxs.fa.us2.oraclecloud.com/CX_1": {
 "fails": 0,
 "firm": "Kroll",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "23 items",
-"secs": 1.8
+"secs": 1.2
 },
 "oracle:hdow.fa.us6.oraclecloud.com/CX_1003": {
 "fails": 0,
 "firm": "Cantor Fitzgerald",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
-"secs": 1.5
+"secs": 1.4
 },
 "oracle:hdpc.fa.us2.oraclecloud.com/CampusHiring": {
 "fails": 0,
 "firm": "Goldman Sachs",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "120 items",
-"secs": 3.5
+"secs": 3.4
 },
 "oracle:iaziqy.fa.ocs.oraclecloud.com/UberCareers": {
 "fails": 0,
 "firm": "Uber",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "TRUNCATED search (Oracle keyword window full: intern, insight) - 647 items",
-"secs": 17.4
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "TRUNCATED search (Oracle keyword window full: intern, insight) - 646 items",
+"secs": 17.8
 },
 "oracle:icbpjb.fa.ocs.oraclecloud.com/LazardProfessionalCareers": {
 "fails": 0,
 "firm": "Lazard Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.7
 },
 "oracle:icbpjb.fa.ocs.oraclecloud.com/LazardStudentCareers": {
 "fails": 0,
 "firm": "Lazard Asset Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.7
 },
 "oracle:jpmc.fa.oraclecloud.com/CX_1001": {
 "fails": 0,
 "firm": "J.P. Morgan",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "524 items",
-"secs": 6.3
+"secs": 6.6
 },
 "page:https://adas.co.uk/": {
 "fails": 2,
@@ -3123,10 +3123,10 @@
 "page:https://alba-ip.com/en/careers/": {
 "fails": 0,
 "firm": "Alba Infra Partners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.1
+"secs": 1.4
 },
 "page:https://alchemmy.com/careers-2/#positions": {
 "fails": 2,
@@ -3147,10 +3147,10 @@
 "page:https://altairltd.co.uk/service/recruitment/": {
 "fails": 0,
 "firm": "Altair Ltd",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.9
+"secs": 1.0
 },
 "page:https://altanawealth.com/careers/": {
 "fails": 0,
@@ -3179,18 +3179,18 @@
 "page:https://app.screenloop.com/careers/titanbay/": {
 "fails": 0,
 "firm": "Titanbay",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 0.9
 },
 "page:https://aprllp.com/working-for-apr/": {
-"fails": 1,
+"fails": 2,
 "firm": "APR Actuarial Solutions",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "HTTPError: 520 Server Error: <none> for url: https://aprllp.com/working-for-apr/",
-"secs": 0.4
+"secs": 0.6
 },
 "page:https://arkapandco.com/": {
 "fails": 0,
@@ -3203,26 +3203,26 @@
 "page:https://arklefinance.co.uk/careers/": {
 "fails": 0,
 "firm": "Arkle Finance",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.8
 },
 "page:https://astonmartincareers.com/": {
 "fails": 0,
 "firm": "Aston Martin",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://audit.scot/about-us/work-with-us": {
 "fails": 0,
 "firm": "Audit Scotland",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 1.0
 },
 "page:https://augustaco.com/careers/": {
 "fails": 0,
@@ -3251,16 +3251,16 @@
 "page:https://bcbf.intouniversity.org/": {
 "fails": 0,
 "firm": "IntoUniversity",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.5
+"secs": 0.9
 },
 "page:https://blackfinch.com/careers/": {
 "fails": 0,
 "firm": "Blackfinch Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.4
 },
@@ -3283,10 +3283,10 @@
 "page:https://careers.abbvie.com/en/": {
 "fails": 0,
 "firm": "Abbvie",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 0.9
 },
 "page:https://careers.aerfin.com/jobs": {
 "fails": 0,
@@ -3299,10 +3299,10 @@
 "page:https://careers.alterdomus.com/en/search-jobs": {
 "fails": 0,
 "firm": "Alter Domus",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.2
 },
 "page:https://careers.arbuthnotlatham.co.uk/working-for-us/early-careers.aspx": {
 "fails": 0,
@@ -3315,10 +3315,10 @@
 "page:https://careers.arnoldclark.com/": {
 "fails": 0,
 "firm": "Arnold Clark",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 1.2
 },
 "page:https://careers.astrazeneca.com/search-jobs": {
 "fails": 0,
@@ -3331,18 +3331,18 @@
 "page:https://careers.bcg.com/global/en/early-careers": {
 "fails": 0,
 "firm": "BCG",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 1.4
 },
 "page:https://careers.bdo.co.uk/early-careers": {
 "fails": 0,
 "firm": "BDO Global",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 0.5
+"secs": 0.4
 },
 "page:https://careers.benefactgroup.com/": {
 "fails": 0,
@@ -3363,16 +3363,16 @@
 "page:https://careers.bnpparibas.co.uk/": {
 "fails": 0,
 "firm": "BNP Paribas",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 1.1
 },
 "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates": {
 "fails": 0,
 "firm": "Caterpillar",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.2
 },
@@ -3427,10 +3427,10 @@
 "page:https://careers.goodmanjones.com/": {
 "fails": 0,
 "firm": "Goodman Jones",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://careers.harbourenergy.com/": {
 "fails": 0,
@@ -3475,18 +3475,18 @@
 "page:https://careers.laingorourke.com/early-careers": {
 "fails": 0,
 "firm": "Laing O'Rourke",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.5
 },
 "page:https://careers.lcp.com/early-careers": {
 "fails": 0,
 "firm": "LCP",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.6
+"secs": 0.7
 },
 "page:https://careers.legalandgeneral.com/": {
 "fails": 0,
@@ -3499,18 +3499,18 @@
 "page:https://careers.lockton.com/gb/en/early-careers": {
 "fails": 0,
 "firm": "Lockton",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.3
 },
 "page:https://careers.loreal.com/en/internship-apprenticeship": {
 "fails": 0,
 "firm": "L'Oréal",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
-"secs": 1.0
+"secs": 0.2
 },
 "page:https://careers.mclaren.com/": {
 "fails": 0,
@@ -3539,8 +3539,8 @@
 "page:https://careers.rsmuk.com/careers": {
 "fails": 0,
 "firm": "RSM",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
@@ -3563,10 +3563,10 @@
 "page:https://careers.spreadex.com/": {
 "fails": 0,
 "firm": "Spreadex",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.3
+"secs": 0.1
 },
 "page:https://careers.sse.com/early-careers": {
 "fails": 0,
@@ -3587,8 +3587,8 @@
 "page:https://careers.uk.leonardo.com/gb/en/early-careers": {
 "fails": 0,
 "firm": "Leonardo",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.9
 },
@@ -3603,26 +3603,26 @@
 "page:https://careers.veeva.com/job-search-results/?remote=false": {
 "fails": 0,
 "firm": "Veeva",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.2
 },
 "page:https://carlsquare.com/the-company/": {
 "fails": 0,
 "firm": "Carlsquare",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.4
+"secs": 1.7
 },
 "page:https://castleforge.com/careers/": {
 "fails": 0,
 "firm": "Castleforge",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.5
 },
 "page:https://cil.com/careers/students-and-graduates": {
 "fails": 0,
@@ -3635,8 +3635,8 @@
 "page:https://collingwood.group/": {
 "fails": 0,
 "firm": "Collingwood",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.3
 },
@@ -3651,10 +3651,10 @@
 "page:https://collinsongrant.com/about-us/careers/": {
 "fails": 0,
 "firm": "Collinson Grant",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 1.2
 },
 "page:https://copper.co/en-ch/company/careers": {
 "fails": 0,
@@ -3691,10 +3691,10 @@
 "page:https://demo.stratumgroup.co.uk/career/": {
 "fails": 0,
 "firm": "Strathum Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.6
+"secs": 1.4
 },
 "page:https://dncapital.hire.trakstar.com/": {
 "fails": 0,
@@ -3729,12 +3729,12 @@
 "secs": 0.4
 },
 "page:https://equitix.com/about/careers/": {
-"fails": 1,
+"fails": 2,
 "firm": "Equitix",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-"secs": 9.6
+"secs": 8.2
 },
 "page:https://fidepartners.com/careers/": {
 "fails": 0,
@@ -3763,10 +3763,10 @@
 "page:https://genre.csod.com/ux/ats/careersite/1/home": {
 "fails": 0,
 "firm": "Gen Re",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 0.8
 },
 "page:https://goldbullionpartners.co.uk/": {
 "fails": 0,
@@ -3779,8 +3779,8 @@
 "page:https://gpfs.com/careers": {
 "fails": 0,
 "firm": "GPFS",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.6
 },
@@ -3803,8 +3803,8 @@
 "page:https://heptagon-capital.com/": {
 "fails": 0,
 "firm": "Heptagon Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.3
 },
@@ -3859,10 +3859,10 @@
 "page:https://jobs.experian.com/jobs": {
 "fails": 0,
 "firm": "Experian",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 1.1
 },
 "page:https://jobs.gartner.com/early-careers/": {
 "fails": 0,
@@ -3875,10 +3875,10 @@
 "page:https://jobs.gohire.io/kappa-lab-ltd-8jxmdnnt/": {
 "fails": 0,
 "firm": "Kappa Lab",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://jobs.handelsbanken.co.uk/": {
 "fails": 0,
@@ -3899,8 +3899,8 @@
 "page:https://jobs.kier.co.uk/jobs/search": {
 "fails": 0,
 "firm": "Kier",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.7
 },
@@ -3915,10 +3915,10 @@
 "page:https://jobs.royalcaribbeangroup.com/": {
 "fails": 0,
 "firm": "Royal Caribbean Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.8
 },
 "page:https://jobs.sap.com/en/students-and-graduates/students/": {
 "fails": 0,
@@ -3955,10 +3955,10 @@
 "page:https://jobs.standardchartered.com/search/?q=intern&locationsearch=United%20Kingdom": {
 "fails": 0,
 "firm": "Standard Chartered",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://jobs.standardchartered.com/search/?q=placement&locationsearch=United%20Kingdom": {
 "fails": 0,
@@ -3971,10 +3971,10 @@
 "page:https://jobs.standardchartered.com/search/?q=spring&locationsearch=United%20Kingdom": {
 "fails": 0,
 "firm": "Standard Chartered",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.6
 },
 "page:https://jobs.tjx.com/global/en/earlycareer": {
 "fails": 0,
@@ -4035,10 +4035,10 @@
 "page:https://loizouco.com/careers": {
 "fails": 0,
 "firm": "Loizou & Co",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.6
+"secs": 1.8
 },
 "page:https://longspur.com/careers/": {
 "fails": 0,
@@ -4067,10 +4067,10 @@
 "page:https://mavenswood.freshteam.com/jobs": {
 "fails": 0,
 "firm": "MavensWood Investments",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.2
+"secs": 0.3
 },
 "page:https://monument-re-insurance.jobs.personio.de/?language=en": {
 "fails": 0,
@@ -4091,8 +4091,8 @@
 "page:https://octopus-capital.com/": {
 "fails": 0,
 "firm": "Octopus Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.1
 },
@@ -4147,10 +4147,10 @@
 "page:https://pmsi-consulting.com/careers/": {
 "fails": 0,
 "firm": "PMSI",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.7
 },
 "page:https://raven-trading.com/careers": {
 "fails": 0,
@@ -4163,18 +4163,18 @@
 "page:https://recruiting.managementsolutions.com/Ofertas.aspx": {
 "fails": 0,
 "firm": "Management Solutions",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.2
+"secs": 1.4
 },
 "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern": {
 "fails": 0,
 "firm": "Macquarie",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 2.8
+"secs": 2.6
 },
 "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/spring": {
 "fails": 0,
@@ -4203,40 +4203,40 @@
 "page:https://solarel.energy/": {
 "fails": 0,
 "firm": "Solarel",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.5
 },
 "page:https://sona-am.com/": {
 "fails": 0,
 "firm": "Sona Asset Management",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://stca.co.uk/careers/": {
 "fails": 0,
 "firm": "Seymour Taylor",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 2.8
 },
 "page:https://tarmaccareers.com/early-careers/": {
 "fails": 0,
 "firm": "Tarmac",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 1.4
 },
 "page:https://techcreditpartners.com/careers": {
 "fails": 0,
 "firm": "TechCredit Partners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.3
 },
@@ -4259,10 +4259,10 @@
 "page:https://tideinsurance.com/": {
 "fails": 0,
 "firm": "Tide Insurance",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.5
 },
 "page:https://tpp-careers.com/": {
 "fails": 0,
@@ -4275,18 +4275,18 @@
 "page:https://treasuryspring.com/careers": {
 "fails": 0,
 "firm": "TreasurySpring",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.1
 },
 "page:https://velasoftwaregroup.com/jobs/": {
 "fails": 0,
 "firm": "Vela Software",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.9
+"secs": 0.7
 },
 "page:https://watkinjonesplc.com/careers": {
 "fails": 0,
@@ -4323,26 +4323,26 @@
 "page:https://westcotts.uk/careers/": {
 "fails": 0,
 "firm": "Westcotts",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 3.0
+"secs": 3.6
 },
 "page:https://workforheadfordgroup.com/": {
-"fails": 1,
+"fails": 2,
 "firm": "Headford Group",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-"secs": 8.0
+"secs": 9.2
 },
 "page:https://wsj.jobs/jobs/": {
 "fails": 0,
 "firm": "The Wall Street Journal",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.4
 },
 "page:https://www.7im.co.uk/careers": {
 "fails": 0,
@@ -4355,10 +4355,10 @@
 "page:https://www.abnamro.com/en/careers": {
 "fails": 0,
 "firm": "ABN AMRO",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 1.1
 },
 "page:https://www.access-capital-partners.com/en/careers": {
 "fails": 0,
@@ -4387,10 +4387,10 @@
 "page:https://www.admiraljobs.co.uk/jobs": {
 "fails": 0,
 "firm": "Admiral Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 1.2
 },
 "page:https://www.aequitasresearch.com/": {
 "fails": 0,
@@ -4403,26 +4403,26 @@
 "page:https://www.alixpartners.com/careers/": {
 "fails": 0,
 "firm": "AlixPartners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
 "page:https://www.almacgroup.com/careers": {
 "fails": 0,
 "firm": "Almac Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
 "page:https://www.alvinecapital.com/": {
 "fails": 0,
 "firm": "Alvine Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.4
 },
 "page:https://www.amazon.jobs/content/en-gb/career-programs/university": {
 "fails": 0,
@@ -4459,16 +4459,16 @@
 "page:https://www.aqumon.com/en/about/career/": {
 "fails": 0,
 "firm": "Aqumon",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "15 items",
-"secs": 0.8
+"secs": 1.0
 },
 "page:https://www.aspect.com/company/careers": {
 "fails": 0,
 "firm": "Aspect",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
@@ -4555,10 +4555,10 @@
 "page:https://www.bordertocoast.org.uk/current-vacancies/": {
 "fails": 0,
 "firm": "Border to Coast",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 1.3
 },
 "page:https://www.britannia.com/careers/": {
 "fails": 0,
@@ -4571,26 +4571,26 @@
 "page:https://www.britinsurance.com/careers-at-brit-insurance": {
 "fails": 0,
 "firm": "Brit Insurance",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.3
 },
 "page:https://www.british-business-bank.co.uk/about/careers": {
 "fails": 0,
 "firm": "British Business Bank",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.2
 },
 "page:https://www.britishland.com/careers/early-careers/": {
 "fails": 0,
 "firm": "British Land",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 0.7
 },
 "page:https://www.btguk.com/careers": {
 "fails": 0,
@@ -4611,10 +4611,10 @@
 "page:https://www.cabotprop.com/careers/": {
 "fails": 0,
 "firm": "Cabot Properties",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.3
+"secs": 0.6
 },
 "page:https://www.cafonline.org/about-us/careers": {
 "fails": 0,
@@ -4635,18 +4635,18 @@
 "page:https://www.camecon.com/careers": {
 "fails": 0,
 "firm": "Cambridge Econometrics",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.6
 },
 "page:https://www.canaccordgenuity.com/global-careers/": {
 "fails": 0,
 "firm": "Canaccord Genuity",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.3
 },
 "page:https://www.canopius.com/careers-with-canopius/early-careers/": {
 "fails": 0,
@@ -4659,10 +4659,10 @@
 "page:https://www.capgemini.com/gb-en/careers/career-paths/graduates-and-apprenticeships/": {
 "fails": 0,
 "firm": "Capgemini",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.8
+"secs": 1.2
 },
 "page:https://www.centerviewpartners.com/": {
 "fails": 0,
@@ -4731,10 +4731,10 @@
 "page:https://www.commerzbank.de/group/careers/students/": {
 "fails": 0,
 "firm": "Commerzbank",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 4.4
+"secs": 2.0
 },
 "page:https://www.compoundequitygroup.com/": {
 "fails": 0,
@@ -4755,10 +4755,10 @@
 "page:https://www.cpl.com/specialisms/life-sciences": {
 "fails": 0,
 "firm": "Cpl Life Sciences",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.6
 },
 "page:https://www.cushmanwakefield.com/en/united-kingdom/careers": {
 "fails": 0,
@@ -4835,24 +4835,24 @@
 "page:https://www.elixirr.com/en-gb/careers/early-careers/": {
 "fails": 0,
 "firm": "Elixirr",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.1
+"secs": 1.2
 },
 "page:https://www.epicip.com/": {
 "fails": 0,
 "firm": "EPIC Investment Partners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.8
 },
 "page:https://www.equiteq.com/": {
 "fails": 0,
 "firm": "Equiteq",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
@@ -4875,16 +4875,16 @@
 "page:https://www.ey.com/en_gl/careers/parthenon": {
 "fails": 0,
 "firm": "EY-Parthenon",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.3
+"secs": 0.5
 },
 "page:https://www.fdmgroup.com/candidates/practices/": {
 "fails": 0,
 "firm": "FDM Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.3
 },
@@ -4963,18 +4963,18 @@
 "page:https://www.gpbullhound.com/careers/": {
 "fails": 0,
 "firm": "GP Bullhound",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.6
+"secs": 0.8
 },
 "page:https://www.hamiltongroup.com/careers/": {
 "fails": 0,
 "firm": "Hamilton Insurance Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 0.9
 },
 "page:https://www.hazlewoods.co.uk/careers/apprenticeships-and-early-careers/": {
 "fails": 0,
@@ -5027,10 +5027,10 @@
 "page:https://www.ithacaenergy.com/careers": {
 "fails": 0,
 "firm": "Ithaca Energy",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.8
 },
 "page:https://www.janushenderson.com/corporate/careers/": {
 "fails": 0,
@@ -5067,10 +5067,10 @@
 "page:https://www.kia.com/uk/about/career/job-opportunities/": {
 "fails": 0,
 "firm": "KIA",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.6
 },
 "page:https://www.kornferry.com/careers": {
 "fails": 0,
@@ -5099,26 +5099,26 @@
 "page:https://www.levl.ch/": {
 "fails": 0,
 "firm": "Levl",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.3
 },
 "page:https://www.lighthouse.capital/careers": {
 "fails": 0,
 "firm": "Lighthouse Collective Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.9
+"secs": 1.7
 },
 "page:https://www.lincolninternational.com/careers-and-culture/careers/": {
 "fails": 0,
 "firm": "Lincoln International",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.3
 },
 "page:https://www.liquidnet.com/careers": {
 "fails": 0,
@@ -5203,10 +5203,10 @@
 "page:https://www.mediobanca.com/en/work-with-us/open-positions.html": {
 "fails": 0,
 "firm": "Mediobanca",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 2.4
 },
 "page:https://www.mercerhole.co.uk/careers/": {
 "fails": 2,
@@ -5219,8 +5219,8 @@
 "page:https://www.mizuhogroup.com/emea/careers": {
 "fails": 0,
 "firm": "Mizuho",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.1
 },
@@ -5259,10 +5259,10 @@
 "page:https://www.nbc.ca/personal/advice/career.html": {
 "fails": 0,
 "firm": "National Bank of Canada",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.3
+"secs": 0.7
 },
 "page:https://www.nbim.no/en/about-us/career/": {
 "fails": 0,
@@ -5283,10 +5283,10 @@
 "page:https://www.novatus.com/careers": {
 "fails": 0,
 "firm": "Novatus Global",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.1
 },
 "page:https://www.nxwave.com/careers": {
 "fails": 0,
@@ -5299,18 +5299,18 @@
 "page:https://www.oaklin.com/early-careers": {
 "fails": 0,
 "firm": "Oaklin",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 0.5
 },
 "page:https://www.occstrategy.com/en/careers/careers-at-occ/": {
 "fails": 0,
 "firm": "OC&C",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 2.4
 },
 "page:https://www.olympus.co.uk/company/en/careers/young-talents/": {
 "fails": 0,
@@ -5323,10 +5323,10 @@
 "page:https://www.omterra.com/global/en/home/careers/early-career-programs.html?sitc=wwsei10002": {
 "fails": 0,
 "firm": "Siemens Energy",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.3
 },
 "page:https://www.onerway.com/gb": {
 "fails": 0,
@@ -5353,9 +5353,9 @@
 "secs": 1.6
 },
 "page:https://www.paragonbankinggroup.co.uk/careers/overview": {
-"fails": 6,
+"fails": 7,
 "firm": "Paragon Banking Group",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "BlockedError: HTTP 403 / bot protection",
 "secs": 0.1
 },
@@ -5370,10 +5370,10 @@
 "page:https://www.perchgroup.co.uk/careers/": {
 "fails": 0,
 "firm": "Perch Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.9
+"secs": 1.0
 },
 "page:https://www.pkf-l.com/careers/": {
 "fails": 0,
@@ -5392,20 +5392,20 @@
 "secs": 0.4
 },
 "page:https://www.qube-rt.com/careers/": {
-"fails": 1,
+"fails": 2,
 "firm": "Qube RT",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-"secs": 8.5
+"secs": 9.3
 },
 "page:https://www.relx.com/careers": {
 "fails": 0,
 "firm": "RELX",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 1.0
+"secs": 0.5
 },
 "page:https://www.rokoscapital.com/#careers": {
 "fails": 0,
@@ -5426,10 +5426,10 @@
 "page:https://www.saffery.com/careers/early-careers/": {
 "fails": 0,
 "firm": "Saffery",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.9
+"secs": 1.1
 },
 "page:https://www.scania.com/uk-finance/en/home/career.html": {
 "fails": 0,
@@ -5490,10 +5490,10 @@
 "page:https://www.softcat.com/careers": {
 "fails": 0,
 "firm": "Softcat",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.7
 },
 "page:https://www.srlv.co.uk/careers/": {
 "fails": 0,
@@ -5514,10 +5514,10 @@
 "page:https://www.stephens.com/careers/students-and-graduates": {
 "fails": 0,
 "firm": "Stephens",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 0.4
+"secs": 0.5
 },
 "page:https://www.stjadvisors.com/careers": {
 "fails": 0,
@@ -5538,18 +5538,18 @@
 "page:https://www.sweco.co.uk/careers/graduates/": {
 "fails": 0,
 "firm": "Sweco",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.8
 },
 "page:https://www.t.capital/#careers": {
 "fails": 0,
 "firm": "T.Capital",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.8
+"secs": 0.9
 },
 "page:https://www.tesco.com/careers/en-GB": {
 "fails": 0,
@@ -5562,10 +5562,10 @@
 "page:https://www.thedotgroup.com/": {
 "fails": 0,
 "firm": "The Dot Group",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.1
 },
 "page:https://www.thesignalgroup.com/careers": {
 "fails": 0,
@@ -5586,16 +5586,16 @@
 "page:https://www.tower-peak.com/careers": {
 "fails": 0,
 "firm": "Tower Peak Partners",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.4
+"secs": 0.6
 },
 "page:https://www.tradeweb.com/who-we-are/careers/": {
 "fails": 0,
 "firm": "Tradeweb",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.3
 },
@@ -5666,8 +5666,8 @@
 "page:https://www.vixio.com/careers": {
 "fails": 0,
 "firm": "Vixio",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.1
 },
@@ -5698,8 +5698,8 @@
 "page:https://www.wincent.com/careers": {
 "fails": 0,
 "firm": "Wincent",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.4
 },
@@ -5714,18 +5714,18 @@
 "page:https://www.workatjust.co.uk/": {
 "fails": 0,
 "firm": "Just",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.7
+"secs": 0.9
 },
 "page:https://www.wpcarey.com/about-us/working-at-wpc": {
 "fails": 0,
 "firm": "W. P. Carey",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.3
+"secs": 0.4
 },
 "page:https://www.xeinadin.com/careers/": {
 "fails": 0,
@@ -5770,512 +5770,512 @@
 "pinpoint:aab": {
 "fails": 0,
 "firm": "AAB Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "46 items",
-"secs": 1.4
+"secs": 1.3
 },
 "pinpoint:accenture": {
 "fails": 0,
 "firm": "Accenture",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "18 items",
 "secs": 1.2
 },
 "pinpoint:actica": {
 "fails": 0,
 "firm": "Actica Consulting",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
 "secs": 1.0
 },
 "pinpoint:armstrongwatson": {
 "fails": 0,
 "firm": "Armstrong Watson",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "72 items",
-"secs": 1.5
+"secs": 1.6
 },
 "pinpoint:astorg": {
 "fails": 0,
 "firm": "Astorg",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.6
 },
 "pinpoint:cartesian": {
 "fails": 0,
 "firm": "Cartesian",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.6
 },
 "pinpoint:cfc": {
 "fails": 0,
 "firm": "CFC",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "78 items",
-"secs": 1.4
+"secs": 1.6
 },
 "pinpoint:cinven": {
 "fails": 0,
 "firm": "Cinven",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.6
 },
 "pinpoint:clarifyb2b": {
 "fails": 0,
 "firm": "Clarify",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.6
 },
 "pinpoint:convexin": {
 "fails": 0,
 "firm": "Convex Insurance",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.7
 },
 "pinpoint:lancashire-group": {
 "fails": 0,
 "firm": "Lancashire Insurance Group",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.7
 },
 "pinpoint:luminwealth": {
 "fails": 0,
 "firm": "Lumin Wealth Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
 "secs": 0.7
 },
 "pinpoint:menzies": {
 "fails": 0,
 "firm": "Menzies",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "84 items",
-"secs": 1.5
+"secs": 1.6
 },
 "pinpoint:mnimarkets": {
 "fails": 0,
 "firm": "MNI",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.6
+"secs": 0.7
 },
 "pinpoint:mooreks": {
 "fails": 0,
 "firm": "Moore Kingston Smith",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "15 items",
-"secs": 0.9
+"secs": 1.1
 },
 "pinpoint:petroineos": {
 "fails": 0,
 "firm": "Petroineos",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
-"secs": 1.1
+"secs": 0.9
 },
 "pinpoint:sumer": {
 "fails": 0,
 "firm": "HW Fisher",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "96 items",
-"secs": 1.5
+"secs": 1.4
 },
 "pinpoint:workwithus": {
 "fails": 0,
 "firm": "Expedition Growth Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
 "secs": 0.8
 },
 "pinpoint:youlend": {
 "fails": 0,
 "firm": "YouLend",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "35 items",
 "secs": 1.2
 },
 "recruitee:advancy": {
 "fails": 0,
 "firm": "Advancy",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "18 items",
 "secs": 0.3
 },
 "recruitee:ikpartners": {
 "fails": 0,
 "firm": "IK Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 0.2
+"secs": 0.3
 },
 "recruitee:paipartners": {
 "fails": 0,
 "firm": "PAI Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.5
 },
 "recruitee:silverpeakllp": {
 "fails": 0,
 "firm": "Silverpeak",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.2
+"secs": 0.3
 },
 "smartrecruiters:AECOM2": {
 "fails": 0,
 "firm": "AECOM",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2100 items",
-"secs": 5.3
+"secs": 5.6
 },
 "smartrecruiters:AJBell1": {
 "fails": 0,
 "firm": "AJ Bell",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "32 items",
-"secs": 0.3
+"secs": 0.4
 },
 "smartrecruiters:AnalysysMason1": {
 "fails": 0,
 "firm": "Analysys Mason",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "43 items",
 "secs": 0.2
 },
 "smartrecruiters:EvelynPartners": {
 "fails": 0,
 "firm": "Evelyn Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "19 items",
 "secs": 0.2
 },
 "smartrecruiters:FRPAdvisory": {
 "fails": 0,
 "firm": "FRP Advisory",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "46 items",
 "secs": 0.3
 },
 "smartrecruiters:IAGGBS1": {
 "fails": 0,
 "firm": "British Airways",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
 "smartrecruiters:InfiniteQuant": {
 "fails": 0,
 "firm": "InfiniteQuant",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.2
+"secs": 0.3
 },
 "smartrecruiters:PAConsulting": {
 "fails": 0,
 "firm": "PA Consulting",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "187 items",
 "secs": 0.5
 },
 "smartrecruiters:Revaia": {
 "fails": 0,
 "firm": "Revaia",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
 "secs": 0.2
 },
 "smartrecruiters:RocketInternet": {
 "fails": 0,
 "firm": "Global Founders Capital",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
-"secs": 0.2
+"secs": 0.3
 },
 "smartrecruiters:RolandBerger": {
 "fails": 0,
 "firm": "Roland Berger",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "208 items",
 "secs": 0.8
 },
 "smartrecruiters:SWGroup": {
 "fails": 0,
 "firm": "S&W",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "81 items",
 "secs": 0.3
 },
 "smartrecruiters:Sia": {
 "fails": 0,
 "firm": "Kaiser Associates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "526 items",
 "secs": 1.5
 },
 "smartrecruiters:Sportradar": {
 "fails": 0,
 "firm": "Sportrader",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "107 items",
 "secs": 0.5
 },
 "smartrecruiters:TTP1": {
 "fails": 0,
 "firm": "TTP",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "49 items",
 "secs": 0.3
 },
 "smartrecruiters:TurnerTownsend": {
 "fails": 0,
 "firm": "Turner & Townsend",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2100 items",
-"secs": 4.9
+"secs": 5.5
 },
 "smartrecruiters:Wiser": {
 "fails": 0,
 "firm": "HaysMac",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
 "secs": 0.2
 },
 "smartrecruiters:colliersinternationalemea": {
 "fails": 0,
 "firm": "Colliers",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "99 items",
 "secs": 0.2
 },
 "smartrecruiters:my-applications": {
 "fails": 0,
 "firm": "NBCUniversal",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
 "smartrecruiters:ni": {
 "fails": 0,
 "firm": "Kaiser Associates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.2
 },
 "smartrecruiters:vitol": {
 "fails": 0,
 "firm": "Vitol",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "32 items",
 "secs": 0.2
 },
 "targetjobs:https://targetjobs.co.uk/internships/finance": {
 "fails": 0,
 "firm": "targetjobs (aggregator)",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
-"secs": 7.6
+"secs": 6.1
 },
 "targetjobs:https://targetjobs.co.uk/internships/investment-banking": {
 "fails": 0,
 "firm": "targetjobs (aggregator)",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "70 items",
-"secs": 11.3
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "69 items",
+"secs": 9.6
 },
 "targetjobs:https://targetjobs.co.uk/internships/london": {
 "fails": 0,
 "firm": "targetjobs (aggregator)",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "211 items",
-"secs": 30.1
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "210 items",
+"secs": 28.8
 },
 "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London": {
 "fails": 0,
 "firm": "targetjobs (aggregator)",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "113 items",
-"secs": 24.8
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "112 items",
+"secs": 22.3
 },
 "teamtailor:https://4cassociates.teamtailor.com": {
 "fails": 0,
 "firm": "4C Associates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "11 items",
 "secs": 0.7
 },
 "teamtailor:https://antininfrastructurepartners-1655458195.teamtailor.com": {
 "fails": 0,
 "firm": "Antin Infrastructure Partners",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 0.5
+"secs": 0.7
 },
 "teamtailor:https://arachasinsurance.teamtailor.com": {
 "fails": 0,
 "firm": "Everywhen",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "4 items",
 "secs": 0.6
 },
 "teamtailor:https://dexters.teamtailor.com": {
 "fails": 0,
 "firm": "Dexters",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "13 items",
-"secs": 0.6
+"secs": 0.8
 },
 "teamtailor:https://k3capitalgroup-1747925234-kbs-corporate.teamtailor.com": {
 "fails": 0,
 "firm": "KR8 Advisory",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 0.5
+"secs": 0.7
 },
 "teamtailor:https://orvia-demo.teamtailor.com": {
 "fails": 0,
 "firm": "Everywhen",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "5 items",
-"secs": 0.5
+"secs": 0.6
 },
 "teamtailor:https://oxera.teamtailor.com": {
 "fails": 0,
 "firm": "Oxera",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
 "secs": 0.5
 },
 "teamtailor:https://paretosecurities.teamtailor.com": {
 "fails": 0,
 "firm": "Pareto Securities",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
 "secs": 0.5
 },
 "teamtailor:https://pkfsmithcooper.teamtailor.com": {
 "fails": 0,
 "firm": "PKF Smith Cooper",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "21 items",
 "secs": 0.6
 },
 "teamtailor:https://proxima.teamtailor.com": {
 "fails": 0,
 "firm": "Proxima",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "46 items",
 "secs": 0.7
 },
 "teamtailor:https://savillsgraduates.teamtailor.com": {
 "fails": 0,
 "firm": "Savills",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.6
 },
 "teamtailor:https://skyboundwealthmanagement.teamtailor.com": {
 "fails": 0,
 "firm": "Skybound Wealth Management",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "16 items",
 "secs": 0.6
 },
 "teamtailor:https://smartestenergy.teamtailor.com": {
 "fails": 0,
 "firm": "SmartestEnergy",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "39 items",
-"secs": 0.6
+"secs": 0.7
 },
 "teamtailor:https://theardonaghgroup.teamtailor.com": {
 "fails": 0,
 "firm": "Everywhen",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "3 items",
-"secs": 0.5
+"secs": 0.6
 },
 "teamtailor:https://thecityuk.teamtailor.com": {
 "fails": 0,
 "firm": "TheCityUK",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 0.5
+"secs": 0.6
 },
 "teamtailor:https://thecrownestate.teamtailor.com": {
 "fails": 0,
 "firm": "Leo-Crown Estates",
-"last_ok": "2026-12-05T18:52:28+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "7 items",
 "secs": 0.6
 },
@@ -6306,16 +6306,16 @@
 "workable:capula-investment-management-ltd": {
 "fails": 0,
 "firm": "Capula Investment Management",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 5.2
 },
 "workable:carnallfarrar": {
 "fails": 0,
 "firm": "Carnall Farrar",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
 "secs": 10.3
 },
@@ -6338,10 +6338,10 @@
 "workable:davy": {
 "fails": 0,
 "firm": "Davy",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "10 items",
-"secs": 13.7
+"secs": 13.5
 },
 "workable:hayfin-capital-management": {
 "fails": 0,
@@ -6362,18 +6362,18 @@
 "workable:javelin-global-commodities": {
 "fails": 0,
 "firm": "Javelin Global Commodities",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "6 items",
-"secs": 14.2
+"secs": 13.7
 },
 "workable:mustard-systems": {
 "fails": 0,
 "firm": "Mustard Systems",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "1 items",
-"secs": 12.6
+"secs": 11.6
 },
 "workable:onyx-capital-group": {
 "fails": 0,
@@ -6402,18 +6402,18 @@
 "workable:rystad-energy": {
 "fails": 0,
 "firm": "Rystad Energy",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "8 items",
-"secs": 11.3
+"secs": 7.1
 },
 "workable:synthesisim": {
 "fails": 0,
 "firm": "Synthesis",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "0 items",
-"secs": 14.5
+"secs": 10.5
 },
 "workable:uncapped": {
 "fails": 0,
@@ -6426,10 +6426,10 @@
 "workable:weatherbys-bank": {
 "fails": 0,
 "firm": "Weatherbys Private Bank",
-"last_ok": "2026-12-05T02:45:26+00:00",
-"last_run": "2026-12-05T02:45:26+00:00",
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "2 items",
-"secs": 18.0
+"secs": 14.1
 },
 "workable:woozle-research": {
 "fails": 0,
@@ -6448,36 +6448,36 @@
 "secs": 9.9
 },
 "workday:https://abglobal.wd1.myworkdayjobs.com/abcampuscareers": {
-"fails": 5,
+"fails": 0,
 "firm": "AllianceBernstein",
-"last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 5.3
+"last_ok": "2026-12-06T00:48:29+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "PARTIAL scan (1 of 7 searches failed: 429×1) - 6 items",
+"secs": 4.4
 },
 "workday:https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers": {
-"fails": 5,
+"fails": 6,
 "firm": "AllianceBernstein",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 3.3
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 20 items)",
+"secs": 4.4
 },
 "workday:https://abrdn.wd3.myworkdayjobs.com/AberdeenEarlyCareer": {
-"fails": 5,
+"fails": 6,
 "firm": "Aberdeen Group",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 4.0
+"secs": 3.0
 },
 "workday:https://abrdn.wd3.myworkdayjobs.com/abrdn": {
-"fails": 5,
+"fails": 6,
 "firm": "Aberdeen Group",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 3.1
+"secs": 4.7
 },
 "workday:https://acrisure.wd1.myworkdayjobs.com/Acrisure": {
 "fails": 1,
@@ -6488,20 +6488,20 @@
 "secs": 51.6
 },
 "workday:https://adobe.wd5.myworkdayjobs.com/external_experienced": {
-"fails": 5,
+"fails": 6,
 "firm": "Adobe",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 38 items)",
-"secs": 2.9
+"secs": 4.5
 },
 "workday:https://aia.wd3.myworkdayjobs.com/External": {
-"fails": 5,
+"fails": 6,
 "firm": "AIA",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 2.8
+"secs": 5.0
 },
 "workday:https://aig.wd1.myworkdayjobs.com/early_careers": {
 "fails": 1,
@@ -6520,12 +6520,12 @@
 "secs": 34.1
 },
 "workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers": {
-"fails": 5,
+"fails": 6,
 "firm": "Allstate",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 2.1
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 37 items)",
+"secs": 4.2
 },
 "workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise": {
 "fails": 2,
@@ -6544,28 +6544,28 @@
 "secs": 31.0
 },
 "workday:https://antaresunderwriting.wd3.myworkdayjobs.com/Antares": {
-"fails": 5,
+"fails": 6,
 "firm": "Antares",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 5.8
+"secs": 5.1
 },
 "workday:https://archgroup.wd1.myworkdayjobs.com/Careers": {
-"fails": 5,
+"fails": 6,
 "firm": "Arch Insurance International",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
-"msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 1.8
+"last_run": "2026-12-06T00:48:29+00:00",
+"msg": "RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 32 items)",
+"secs": 4.1
 },
 "workday:https://ardian.wd103.myworkdayjobs.com/ArdianCareers": {
-"fails": 5,
+"fails": 6,
 "firm": "Ardian",
 "last_ok": "2026-12-01T16:45:47+00:00",
-"last_run": "2026-12-05T18:52:28+00:00",
+"last_run": "2026-12-06T00:48:29+00:00",
 "msg": "RuntimeError: workday api errors (7: 429×3, not sent (429)×4)",
-"secs": 3.3
+"secs": 3.6
 },
 "workday:https://aresmgmt.wd1.myworkdayjobs.com/External": {
 "fails": 3,
