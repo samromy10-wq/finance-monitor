@@ -1,6 +1,6 @@
 # Monitor status
 
-_Last run 09 Dec 2026 15:34 UTC._
+_Last run 10 Dec 2026 05:57 UTC._
 
 ## Coverage (computed from INVENTORY.csv)
 
@@ -11,52 +11,52 @@ _Last run 09 Dec 2026 15:34 UTC._
 
 ## Run performance (last 7 days)
 
-- Runs: 15 · duration P50 131s · P95 382s · P99 645s
-- Gap between runs (min): P50 468 · P95 776 · max 777
-- Source success rate: 85.9%
+- Runs: 16 · duration P50 131s · P95 382s · P99 645s
+- Gap between runs (min): P50 514 · P95 777 · max 863
+- Source success rate: 86.0%
 
 ## Failing sources
 
 | Firm | Source | Consecutive fails | Last OK | Last error |
 |---|---|---|---|---|
-| Ardian | `workday:https://ardian.wd103.myworkdayjobs.com/ArdianCareers` | 15 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Arch Insurance International | `workday:https://archgroup.wd1.myworkdayjobs.com/Careers` | 15 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Allstate | `workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers` | 15 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 39 items) |
-| AIA | `workday:https://aia.wd3.myworkdayjobs.com/External` | 15 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Adobe | `workday:https://adobe.wd5.myworkdayjobs.com/external_experienced` | 15 | 2026-12-01 16:45 | RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 39 items) |
-| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/abrdn` | 15 | 2026-12-01 16:45 | RuntimeError: workday partial failure (4 errors: 429×3, not sent (429)×1; 16 items) |
-| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/AberdeenEarlyCareer` | 15 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| AllianceBernstein | `workday:https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareer` | 15 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 20 items) |
-| Cygnum Capital | `bamboohr:cygcap` | 15 | 2026-12-01 16:45 | HTTPError: 401 Client Error: Unauthorized for url: https://cygcap.bamboohr.com/login.php |
-| Ares Management | `workday:https://aresmgmt.wd1.myworkdayjobs.com/External` | 12 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Ardian | `workday:https://ardian.wd103.myworkdayjobs.com/ArdianCareers` | 16 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 28 items) |
+| Arch Insurance International | `workday:https://archgroup.wd1.myworkdayjobs.com/Careers` | 16 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 31 items) |
+| Allstate | `workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers` | 16 | 2026-12-01 16:45 | RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 39 items) |
+| AIA | `workday:https://aia.wd3.myworkdayjobs.com/External` | 16 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Adobe | `workday:https://adobe.wd5.myworkdayjobs.com/external_experienced` | 16 | 2026-12-01 16:45 | RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 38 items) |
+| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/abrdn` | 16 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/AberdeenEarlyCareer` | 16 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| AllianceBernstein | `workday:https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareer` | 16 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 20 items) |
+| Cygnum Capital | `bamboohr:cygcap` | 16 | 2026-12-01 16:45 | HTTPError: 401 Client Error: Unauthorized for url: https://cygcap.bamboohr.com/login.php |
+| Ares Management | `workday:https://aresmgmt.wd1.myworkdayjobs.com/External` | 13 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
 | Raymond James | `browser:https://www.raymondjames.com/careers/students-and-recent-grads` | 10 |  | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers/st |
 | Buro Happold | `browser:https://www.burohappold.com/careers/entry/` | 10 |  | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.burohappold.com/careers/ent |
 | Robey Warshaw | `browser:https://www.robeywarshaw.com/careers` | 9 |  | Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.robeywarshaw.com/careers
 Call |
 | Gleacher Shacklock | `browser:https://www.gleachershacklock.com/work-with-us/careers/` | 9 |  | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.gleachershacklock.com/work- |
-| Deutsche Numis | `browser:https://www.dbnumis.com/careers` | 8 |  | Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.dbnumis.com/careers
+| Deutsche Numis | `browser:https://www.dbnumis.com/careers` | 9 |  | Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.dbnumis.com/careers
 Cal |
-| MKI Global Partners | `browser:https://mkpadvisors.com/` | 8 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mkpadvisors.com/
+| MKI Global Partners | `browser:https://mkpadvisors.com/` | 9 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mkpadvisors.com/
 Call log:
 navigat |
-| Liberty Global | `browser:https://careers.libertyglobal.com/gb/en/home` | 8 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.libertyglobal.com/gb/en/ho |
+| Liberty Global | `browser:https://careers.libertyglobal.com/gb/en/home` | 9 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.libertyglobal.com/gb/en/ho |
 | AVEVA | `workday:https://aveva.wd3.myworkdayjobs.com/AVEVA_careers` | 7 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Mercer & Hole | `page:https://www.mercerhole.co.uk/careers/` | 6 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| Tenzing | `page:https://tenzing.pe/careers/` | 6 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| Alchemmy | `page:https://alchemmy.com/careers-2/#positions` | 6 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| Waters Corporation | `browser:https://www.waters.com/nextgen/gb/en/about-waters/careers.html` | 6 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.waters.com/nextgen/gb/en/ab |
+| CME Group | `browser:https://www.cmegroup.com/careers.html` | 6 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cmegroup.com/careers.html
+C |
 | Qube RT | `page:https://www.qube-rt.com/careers/` | 5 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Mercer & Hole | `page:https://www.mercerhole.co.uk/careers/` | 5 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | deVere Group | `page:https://www.devere-group.com/careers/` | 5 | 2026-12-01 16:39 | HTTPError: 520 Server Error: <none> for url: https://www.devere-group.com/careers/ |
 | Headford Group | `page:https://workforheadfordgroup.com/` | 5 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Tenzing | `page:https://tenzing.pe/careers/` | 5 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | Odicci | `page:https://odicci.com/` | 5 | 2026-12-01 16:39 | HTTPError: 520 Server Error: <none> for url: https://odicci.com/ |
 | Equitix | `page:https://equitix.com/about/careers/` | 5 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | DSW Ventures | `page:https://dswcareers.co.uk/join-us/` | 5 | 2026-12-01 16:39 | HTTPError: 520 Server Error: <none> for url: https://dswcareers.co.uk/join-us/ |
 | APR Actuarial Solutions | `page:https://aprllp.com/working-for-apr/` | 5 | 2026-12-01 16:45 | HTTPError: 520 Server Error: <none> for url: https://aprllp.com/working-for-apr/ |
 | Allia C&C | `page:https://alliacc.com/` | 5 | 2026-12-01 16:39 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Alchemmy | `page:https://alchemmy.com/careers-2/#positions` | 5 | 2026-12-01 16:23 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | ADAS | `page:https://adas.co.uk/` | 5 | 2026-12-01 16:39 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Waters Corporation | `browser:https://www.waters.com/nextgen/gb/en/about-waters/careers.html` | 5 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.waters.com/nextgen/gb/en/ab |
 | McKinsey & Company | `browser:https://www.mckinsey.com/careers/students` | 5 | 2026-12-01 16:45 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/studen |
-| CME Group | `browser:https://www.cmegroup.com/careers.html` | 5 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cmegroup.com/careers.html
-C |
 | HSBC | `browser:https://mycareer.hsbc.com/en_GB/external/SearchJobs/?keyword=i` | 5 | 2026-12-01 16:39 | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mycareer.hsbc.com/en_GB/external/S |
 | BRG | `workday:https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Sit` | 4 | 2026-12-01 16:45 | RuntimeError: workday api errors (12: 429×12) |
 | Oliver Wyman | `workday:https://mmc.wd1.myworkdayjobs.com/MMC` | 4 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
@@ -110,6 +110,8 @@ C |
 | AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Grad_Careers` | 2 | 2026-12-01 16:45 | RuntimeError: workday api errors (12: 429×12) |
 | AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Apprentice_Careers` | 2 | 2026-12-01 16:45 | RuntimeError: workday partial failure (11 errors: 429×11; 8 items) |
 | Columbia Threadneedle Investments | `workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise` | 2 | 2026-12-01 16:45 | RuntimeError: workday partial failure (10 errors: 429×10; 20 items) |
+| Everywhen | `teamtailor:https://arachasinsurance.teamtailor.com` | 2 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://arachasinsurance.teamtailor.com/jo |
+| Lendable | `ashby:lendable` | 2 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-bo |
 | Wood Mackenzie | `workday:https://woodmac.wd3.myworkdayjobs.com/woodmaccareers` | 1 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
 | Wellington Management | `workday:https://wellington.wd5.myworkdayjobs.com/Campus` | 1 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
 | Wellcome Investments | `workday:https://wellcome.wd3.myworkdayjobs.com/Wellcome` | 1 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
@@ -200,8 +202,6 @@ C |
 | Allied World | `workday:https://awac.wd108.myworkdayjobs.com/AlliedWorld_Careers` | 1 | 2026-12-05 01:20 | RuntimeError: workday partial failure (10 errors: 429×10; 20 items) |
 | AIG | `workday:https://aig.wd1.myworkdayjobs.com/early_careers` | 1 | 2026-12-05 01:20 | RuntimeError: workday api errors (12: 429×12) |
 | Acrisure | `workday:https://acrisure.wd1.myworkdayjobs.com/Acrisure` | 1 | 2026-12-05 01:20 | RuntimeError: workday api errors (12: 429×12) |
-| Everywhen | `teamtailor:https://arachasinsurance.teamtailor.com` | 1 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://arachasinsurance.teamtailor.com/jo |
-| Lendable | `ashby:lendable` | 1 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-bo |
 
 ## Blocked by the site's bot protection (NOT monitored - check these firms manually)
 
@@ -211,6 +211,7 @@ C |
 - Aviva: `browser:https://careers.aviva.co.uk/early-careers/`
 - Aviva Investors: `browser:https://careers.aviva.co.uk/students-graduates/`
 - BTG Pactual: `browser:https://btgpactual.eu/en/careers`
+- Babcock International: `browser:https://www.babcockinternational.com/careers/`
 - Bastion Trading: `page:https://bastiontrading.com/careers`
 - Beazley: `page:https://www.beazley.com/en-US/who-we-are/work-us/`
 - Bloomberg: `browser:https://www.bloomberg.com/company/early-careers/`
@@ -227,7 +228,6 @@ C |
 - EFG International: `browser:https://www.efginternational.com/us/about/careers.html`
 - ExxonMobil: `browser:https://corporate.exxonmobil.com/locations/united-kingdom/fawley/em-fawley-people`
 - Frazer-Nash Consultancy: `browser:https://careers.fnc.co.uk/uk/en/early-careers`
-- GLG: `browser:https://glginsights.com/careers/`
 - Gaw Capital: `browser:https://www.gawcapital.com/`
 - HMRC: `page:https://www.civil-service-careers.gov.uk/departments/working-for-hm-revenue-and-custo`
 - Institute of Fiscal Studies: `browser:https://ifs.org.uk/jobs`
