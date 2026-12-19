@@ -1200,7 +1200,19 @@
 }
 ],
 "browser:https://koch.avature.net/en_US/careers/Login": [],
-"browser:https://koch.avature.net/en_US/careers/SearchJobs/": [],
+"browser:https://koch.avature.net/en_US/careers/SearchJobs/": [
+{
+"cat": "summer",
+"firm": "Koch",
+"id": "browser:https://koch.avature.net/en_US/careers/SearchJobs/:277ab7feb0c3",
+"location": "",
+"posted": "",
+"src": "browser:https://koch.avature.net/en_US/careers/SearchJobs/",
+"title": "Intern, Quality (MXV)",
+"uk": "unknown",
+"url": "https://koch.avature.net/en_US/careers/JobDetail/Intern-Quality/197984"
+}
+],
 "browser:https://koch.avature.net/en_US/earlycareers": [],
 "browser:https://koch.avature.net/en_US/eventslisting": [
 {
@@ -1246,10 +1258,20 @@
 "browser:https://ryan.com/who-we-are/careers/": [],
 "browser:https://ukcareers.hdi.global/": [
 {
+"_detail": {
+"error": true,
+"individual": false,
+"via": "lookup failed (SSLError)"
+},
 "cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"careers-page text, not a confirmed individual vacancy"
+],
 "firm": "HDI Global",
 "id": "browser:https://ukcareers.hdi.global/:a20b29520c46",
 "location": "",
+"page_url": "https://ukcareers.hdi.global/",
 "posted": "",
 "src": "browser:https://ukcareers.hdi.global/",
 "title": "Actuarial Internship Permanent - London Reference: HDI00749 Explore Position",
@@ -1257,10 +1279,20 @@
 "url": "https://ukcareers.hdi.global/Careers_Portal/JobDetail?postingtargetID=18397"
 },
 {
+"_detail": {
+"error": true,
+"individual": false,
+"via": "lookup failed (SSLError)"
+},
 "cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"careers-page text, not a confirmed individual vacancy"
+],
 "firm": "HDI Global",
 "id": "browser:https://ukcareers.hdi.global/:7914ed7fa6f3",
 "location": "",
+"page_url": "https://ukcareers.hdi.global/",
 "posted": "",
 "src": "browser:https://ukcareers.hdi.global/",
 "title": "Actuarial Internship",
@@ -3516,7 +3548,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Client & Product Summer Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12222-2027-Client-and-Product-Summer-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12222-2027-Client-and-Product-Summer-Internship-Program-EMEA/en-GB"
 },
 {
 "cat": "offcycle",
@@ -3527,7 +3559,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Off-cycle Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12228-2027-Off-cycle-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12228-2027-Off-cycle-Internship-Program-EMEA/en-GB"
 },
 {
 "cat": "placement",
@@ -3538,7 +3570,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Placement Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12229-2027-Placement-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12229-2027-Placement-Program-EMEA/en-GB"
 },
 {
 "cat": "summer",
@@ -3549,7 +3581,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Summer Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12232-2027-Summer-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12232-2027-Summer-Internship-Program-EMEA/en-GB"
 }
 ],
 "oleeo:https://evercore.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/": [],
@@ -3704,7 +3736,173 @@
 }
 ],
 "oleeo:https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [],
-"oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/": [],
+"oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/": [
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22455",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship – Channel Marketing (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22455-2027-Investment-Management-Off-cycle-Internship-Channel-Marketing-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22447",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship - Product Development (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22447-2027-Investment-Management-Off-cycle-Internship-Product-Development-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22414",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship - Office of the COO (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22414-2027-Investment-Management-Off-cycle-Internship-Office-of-the-COO-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22413",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship - Sustainability and Client Engagement (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22413-2027-Investment-Management-Off-cycle-Internship-Sustainability-and-Client-Engagement-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22377",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship - Sales & Distribution (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22377-2027-Investment-Management-Off-cycle-Internship-Sales-Distribution-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22345",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship - Liquidity (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22345-2027-Investment-Management-Off-cycle-Internship-Liquidity-London/en-GB"
+},
+{
+"cat": "offcycle",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22340",
+"location": "London",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Investment Management Off-cycle Internship – Emerging Markets Debt (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB"
+},
+{
+"cat": "event",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22477",
+"location": "Here are the details: Date: 12th January 2027 Time: 4pm - 5pm Platform: Zoom 12 January 2027, 04:00:00pm GMT",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Insight into Finance Apprenticeships at Morgan Stanley (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22477-2027-Insight-into-Finance-Apprenticeships-at-Morgan-Stanley-London/en-GB"
+},
+{
+"cat": "event",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22457",
+"location": "Here are the details: Date: 13th January 2027 Time: 4.00pm - 5.00pm Platform: Zoom 13 January 2027, 04:00:00pm GMT",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "Insight into Operations Apprenticeships at Morgan Stanley (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22457-Insight-into-Operations-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
+},
+{
+"cat": "event",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22743",
+"location": "Here are the details: Date: Thursday, 21 January 2027 Time: 16:00 - 17:00 (GMT) Platform: Zoom Full details will be prov",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Insight into Technology Apprenticeships at Morgan Stanley (London)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22743-2027-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-London/en-GB"
+},
+{
+"cat": "event",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22461",
+"location": "Here are the details: Date: Thursday, 21 January 2027 Time: 16:00 - 17:00 (GMT) Platform: Zoom Full details will be prov",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "Insight into Technology Apprenticeships at Morgan Stanley (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22461-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
+},
+{
+"cat": "event",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22433",
+"location": "Here are the details: Date: 25th January 2027 Time: 4pm - 5pm Platform: Zoom 25 January 2027, 04:00:00pm GMT",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Insight into Accounting Apprenticeships at Morgan Stanley (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22433-2027-Insight-into-Accounting-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
+},
+{
+"cat": "spring",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22398",
+"location": "Location: Morgan Stanley Office Date: Tuesday 6th April 2027 Time: 15:00-17:00 6 April 2027, 03:00:00pm BST",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Spring Insight: Operations (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB"
+},
+{
+"cat": "spring",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22388",
+"location": "Location: Morgan Stanley Office Date: Wednesday 7th April 2027 Time: 15:00-17:00 7 April 2027, 03:00:00pm BST",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Spring Insight: Careers Across Finance, Risk & Business Services (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB"
+},
+{
+"cat": "spring",
+"firm": "Morgan Stanley",
+"id": "oleeo:morganstanley.tal.net:22453",
+"location": "Date - Thursday 8th April 2027 Further details to be provided upon invitation. 8 April 2027, 02:00:00pm BST",
+"posted": "",
+"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
+"title": "2027 Technology Spring Insight (Glasgow)",
+"uk": "uk",
+"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22453-2027-Technology-Spring-Insight-Glasgow/en-GB"
+}
+],
 "oleeo:https://newton.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [],
 "oleeo:https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [
 {
@@ -4851,14 +5049,25 @@
 "page:https://careers.arnoldclark.com/": [],
 "page:https://careers.astrazeneca.com/search-jobs": [
 {
+"_detail": {
+"individual": true,
+"location": "Gaithersburg, Maryland, United States of America",
+"text": "We are looking for Master’s level students studying bioinformatics, bioengineering, or a related field for a 12-week internship role at our site in Gaithersburg, MD from May 24, 2027 to August 13, 2027.    Position Description:     Conduct a comprehensive review of published computational methods, bioinformatics algorithms, and AI/ML approaches relevant to LVV sequence integrity.    Compare computational tools based on prediction capabilities, biological relevance, accuracy, interpretability, and ease of implementation.    Evaluate opportunities to integrate AI/ML tools into AWS-supported computational workflows for LVV sequence risk assessment.    Document findings, summarize technical limitations, and recommend opportunities for future workflow development and experimental validation.     Position Requirements:     Master’s level students studying bioinformatics, bioengineering, or a related field.    Experience with bioinformatics tools for DNA/RNA sequence analysis, sequence alignment, or motif identification required.    Knowledge of molecular biology, DNA/RNA sequences, and virus life cycle required.    Experience with Python or R programming and AWS cloud computing required.    Enthusiasm for collaboration, cross-functional projects, public speaking, and presentation design.    Candidates must have an expected graduation date after August 2027.    US Work Authorization is required at time of application.    This role will not be granting CPT support.    Ability to report onsite to Gaithersburg, MD site 3 days per week. This role will not provide relocation assistance.    Compensation: $41.50 hourly   #EarlyTalent     Date Posted  18-Dec-2026    Closing Date  14-Jan-2027 Our mission is to build an inclusive environment where equal employment opportunities are available to all applicants and employees. In furtherance of that mission, we welcome and consider applications from all qualified candidates, regardless of their protected characteristics. If you have a disability or special need that requires accommodation, please complete the corresponding section in the application form.",
+"via": "schema.org JobPosting"
+},
 "cat": "summer",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Gaithersburg, Maryland, United States of America)"
+],
 "firm": "AstraZeneca",
 "id": "page:https://careers.astrazeneca.com/search-jobs:3446f7d90eeb",
 "location": "",
+"page_url": "https://careers.astrazeneca.com/search-jobs",
 "posted": "",
 "src": "page:https://careers.astrazeneca.com/search-jobs",
 "title": "Analytical Bioinformatic Intern",
-"uk": "unknown",
+"uk": "non-uk",
 "url": "https://careers.astrazeneca.com/job/gaithersburg/analytical-bioinformatic-intern/7684/104779989936"
 }
 ],
@@ -7160,13 +7369,13 @@
 {
 "cat": "summer",
 "firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255955",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255957",
 "location": "London",
 "posted": "",
 "src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 Analytics & Sales Internship - Spanish Speakers",
+"title": "2027 Analytics & Sales Internship - Italian Speakers",
 "uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-analytics-sales-internship-spanish-speakers-255955",
+"url": "https://targetjobs.co.uk/jobs/2027-analytics-sales-internship-italian-speakers-255957",
 "via_aggregator": "targetjobs"
 },
 {
@@ -7231,18 +7440,6 @@
 },
 {
 "cat": "summer",
-"firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255957",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 Analytics & Sales Internship - Italian Speakers",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-analytics-sales-internship-italian-speakers-255957",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
 "firm": "WTW",
 "id": "targetjobs:https://targetjobs.co.uk/internships/london:264707",
 "location": "London",
@@ -7251,6 +7448,18 @@
 "title": "2027 Employee Experience Internship Consulting Programme, London",
 "uk": "uk",
 "url": "https://targetjobs.co.uk/jobs/2027-employee-experience-internship-consulting-programme-london-264707",
+"via_aggregator": "targetjobs"
+},
+{
+"cat": "summer",
+"firm": "Bloomberg",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255955",
+"location": "London",
+"posted": "",
+"src": "targetjobs:https://targetjobs.co.uk/internships/london",
+"title": "2027 Analytics & Sales Internship - Spanish Speakers",
+"uk": "uk",
+"url": "https://targetjobs.co.uk/jobs/2027-analytics-sales-internship-spanish-speakers-255955",
 "via_aggregator": "targetjobs"
 },
 {
