@@ -1202,10 +1202,21 @@
 "browser:https://koch.avature.net/en_US/careers/Login": [],
 "browser:https://koch.avature.net/en_US/careers/SearchJobs/": [
 {
+"_detail": {
+"individual": true,
+"location": "",
+"text": "Intern, Quality (MXV) - - 197984 - Koch Skip to content Koch Home Page Search jobs Login Candidate Profile Employee Login Login Candidate Profile Employee Login Home Search Jobs Life at Koch Companies Career Opportunities How We Hire Early Careers Recruiting Events Candidate Portal Join our Talent Community Employee Login Learn More About Koch Latest Koch News Current language Deutsch English - US Español - ES Français - France Polski 中文 - 简体 日本語 한국어 < Back to Search Results Intern, Quality (MXV) Location(s) Hanoi, Hanoi Company Molex Career Field Quality Job Number 197984 Apply now Share Email Facebook X LinkedIn Mô tả công việc Hỗ trợ các công việc hằng ngày của bộ phận IQC/SQE như kiểm tra nguyên vật liệu đầu vào, ghi nhận kết quả kiểm tra và cập nhật dữ liệu chất lượng. Hỗ trợ theo dõi các vấn đề chất lượng, thu thập thông tin và tham gia phân tích nguyên nhân gốc rễ (Root Cause Analysis). Cập nhật các tài liệu chất lượng, hồ sơ kiểm tra và báo cáo định kỳ. Tham gia các hoạt động cải tiến nhằm nâng cao hiệu quả kiểm tra và giảm thiểu các lỗi chất lượng lặp lại. Tìm hiểu và áp dụng các công cụ chất lượng cơ bản vào công việc thực tế. Phối hợp với các bộ phận liên quan để đảm bảo yêu cầu chất lượng sản phẩm. Yêu cầu ứng viên Sinh viên năm cuối hoặc mới tốt nghiệp các ngành: Cơ khí, Điện - Điện tử, Tự động hóa, Kỹ thuật Công nghiệp, Quản lý Chất lượng hoặc các ngành liên quan. Có kiến thức cơ bản về kiểm soát chất lượng và chú ý đến chi tiết. Biết đọc bản vẽ kỹ thuật, tiêu chuẩn kỹ thuật hoặc tiêu chuẩn kiểm tra là một lợi thế. Sử dụng tốt Microsoft Office (Excel, Word, PowerPoint). Kỹ năng giao tiếp và làm việc nhóm tốt. Có khả năng làm việc độc lập và tuân thủ hướng dẫn từ cấp trên. Ham học hỏi, cẩn thận, trách nhiệm và có tinh thần cầu tiến. Có thể tham gia thực tập toàn thời gian trong suốt thời gian chương trình Apply now Share Email Facebook X LinkedIn Koch Search Jobs Life at Koch How We Hire Early Careers Recruiting Events © 2026 Koch IP Holdings, LLC. All Rights Reserved Privacy Policy Terms of Use Legal Notices Discrimination & Harrassment Policy Code Of Conduct Whistleblowing California Supply Vendors Cookie Settings Help",
+"via": "vacancy page text"
+},
 "cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"location not stated on the board or vacancy page"
+],
 "firm": "Koch",
 "id": "browser:https://koch.avature.net/en_US/careers/SearchJobs/:277ab7feb0c3",
 "location": "",
+"page_url": "https://koch.avature.net/en_US/careers/SearchJobs/",
 "posted": "",
 "src": "browser:https://koch.avature.net/en_US/careers/SearchJobs/",
 "title": "Intern, Quality (MXV)",
@@ -1300,7 +1311,74 @@
 "url": "https://ukcareers.hdi.global/"
 }
 ],
-"browser:https://ukstudents.ey.com/?openRoles=1&paged=1": [],
+"browser:https://ukstudents.ey.com/?openRoles=1&paged=1": [
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:9d803d582628",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Actuarial Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:83fd9d05602e",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "AI Tax Technology Transformation Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:47b991fb757f",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Analytics & AI – Deal Analytics Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "placement",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:a18925cc4835",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Industrial Placement – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "placement",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:039779e58e22",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Industrial Placement – Northern Ireland – July 2027 intake",
+"uk": "uk",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:3def2daa6a9e",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+}
+],
 "browser:https://utbank.livevacancies.co.uk/#/": [],
 "browser:https://virginmediao2.avature.net/en_US/careersmarketplace/SearchJobs/": [],
 "browser:https://westgrove.com/": [],
@@ -5264,7 +5342,30 @@
 "page:https://careers.sse.com/early-careers": [],
 "page:https://careers.torqcommodities.com/jobs/Careers": [],
 "page:https://careers.uk.leonardo.com/gb/en/early-careers": [],
-"page:https://careers.ukaea.uk/early-careers/": [],
+"page:https://careers.ukaea.uk/early-careers/": [
+{
+"cat": "placement",
+"firm": "UK Atomic Energy Authority",
+"id": "page:https://careers.ukaea.uk/early-careers/:e891f16271d6",
+"location": "",
+"posted": "",
+"src": "page:https://careers.ukaea.uk/early-careers/",
+"title": "undergraduate and masters placement",
+"uk": "unknown",
+"url": "https://careers.ukaea.uk/early-careers/ukaea-placements-and-work-experience/"
+},
+{
+"cat": "summer",
+"firm": "UK Atomic Energy Authority",
+"id": "page:https://careers.ukaea.uk/early-careers/:cc6ff32ba294",
+"location": "",
+"posted": "",
+"src": "page:https://careers.ukaea.uk/early-careers/",
+"title": "Apply for a FOSTER Summer Internship",
+"uk": "unknown",
+"url": "https://careers.ukaea.uk/early-careers/foster-summer-internship/"
+}
+],
 "page:https://careers.veeva.com/job-search-results/?remote=false": [],
 "page:https://carlsquare.com/the-company/": [],
 "page:https://castleforge.com/careers/": [],
@@ -7369,6 +7470,18 @@
 {
 "cat": "summer",
 "firm": "Bloomberg",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
+"location": "London",
+"posted": "",
+"src": "targetjobs:https://targetjobs.co.uk/internships/london",
+"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
+"uk": "uk",
+"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
+"via_aggregator": "targetjobs"
+},
+{
+"cat": "summer",
+"firm": "Bloomberg",
 "id": "targetjobs:https://targetjobs.co.uk/internships/london:255957",
 "location": "London",
 "posted": "",
@@ -7496,18 +7609,6 @@
 "title": "Machine Learning Engineer Intern",
 "uk": "uk",
 "url": "https://targetjobs.co.uk/jobs/machine-learning-engineer-intern-249715",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
 "via_aggregator": "targetjobs"
 },
 {
