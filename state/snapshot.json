@@ -879,7 +879,7 @@
 "location": "",
 "posted": "",
 "src": "browser:https://careers.societegenerale.com/en/search?refinementList%5Bcountry%5D%5B0%5D=United%20Kingdom&refinementList%5BjobType%5D%5B0%5D=INTERNSHIP",
-"title": "International internship program (V.I.E)",
+"title": "International Internship Program (V.I.E)",
 "uk": "unknown",
 "url": "https://careers.societegenerale.com/en/vie"
 }
@@ -1032,10 +1032,21 @@
 ],
 "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom": [
 {
+"_detail": {
+"individual": true,
+"location": "",
+"text": "Business Management internship (6 months) | UBS Job Board for Graduates Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously. We are not using any statistic cookies. http://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=353009 Skip to main content Loading We're sorry, this link is no longer valid. Close Your session has expired due to inactivity. Close the session expired notification 0\"> {{bellNumber}} notifications and messages 0\" class=\"screenReaderText\">{{bellNumber}} new notifications or messages 0\" ng-show=\"workFlow != 'apply' && !applyPreLoad && workFlow!='ReferralDetails' && workFlow!='candidateZone' && workFlow != 'createNewAccount'\"> 0 \" tabindex=\"0\" role=\"menu\" aria-label=\"carousel\"> 1\"> ❮ ❯ 1 && welcomeState()\"> {{welcomeTitle.replace('[FIRSTNAME]',( !(ProfileDetails.PreferredName == '' || ProfileDetails.PreferredName == null) ? ProfileDetails.PreferredName : (ProfileDetails.FirstName!=null?ProfileDetails.FirstName:\"\"))).replace('[LASTNAME]',(ProfileDetails.LastName!=null?ProfileDetails.LastName:\"\"))}} {{nonLoggedInWelcomeTitle}} Welcome 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> Jobs Map 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer baseColorPalette\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{ dynamicStrings.Lbl_RefineSearch.replace('[jobcount]', JobListCount) }} 0\" class=\"sort\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Jump to selected job details 0 && !bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> {{oQ.Value}} --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Close Return to selected search result Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Recommended Jobs for You Featured Job Allows Referral View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Quick Apply Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs Featured Job Allows Referral Business Management internship (6 months) | UBS Job Board for Graduates Quick Apply Close 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> 0 && tgSettings.IsSRCFlow=='no')\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} and matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{dynamicStrings.Lbl_RefineSearch.replace('[jobcount]',JobListCount)}} 0\" class=\"sort searchFilters\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading 0 && ! bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Back You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Featured Job Allows Referral Previous Job There are no previous jobs in this list. Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Featured Job Allows Referral Featured Job Allows Referral Business Management internship (6 months) Luxembourg Business management, administration and support Global Wealth Management Job Reference # 345423BR City Luxembourg Your role Are you a motivated self‑starter with a strong interest in financial services and business management? Do you thrive in a collaborative environment and enjoy working across teams to deliver high‑quality outcomes? We’re looking for someone to: • Support the Asset Servicing Business Management team in the preparation of management materials, business reviews and strategic presentations. • Assist in coordinating cross‑functional initiatives across Operations, Front, Legal, Tax and Risk, including tracking of actions, documentation of decisions. • Contribute to Asset Servicing business analysis activities and process documentation, helping to structure information and ensure data accuracy. • Provide day‑to‑day support on ad‑hoc projects and initiatives within Asset Servicing, including process improvements, stakeholder communication, and maintenance of key business documentation and frameworks. Start date: January 2027 Duration: 6 months School or university internship agreement is mandatory, and internship must be integral part of the studies Your team You’ll be working in the business management team in Luxembourg with a focus on Asset Servicing and Wealth Management. We provide a huge variety of services to ensure that the business performs effectively whilst keeping alignment with our strategic priorities. You'll be working closely with the Chief of Staff and her team, as well as with the Market Heads. Your expertise • Currently pursuing, or in the final stage of completing, a Bachelor’s or Master’s degree in Finance, Economics or a related field • Service‑oriented mindset with strong communication skills and attention to detail • Professional attitude with a collaborative and reliable approach to work • Strong analytical skills with a solid affinity for numbers • Very good knowledge of Microsoft Office applications, including MS Excel, MS PowerPoint and Power BI • You’re curious to explore how AI can improve how we build, deliver, and optimize workflows. You do this with sound judgment – validating outputs and aligning with policies, risk standards, and ethical use. About us UBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe. We know that great work is never done alone. That’s why we place collaboration at the heart of everything we do. Because together, we’re more than ourselves. Want to find out more? Visit ubs.com/careers . Join us At UBS, we know that it's our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We’re dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That’s why collaboration is at the heart of everything we do. Because together, we’re more than ourselves. We’re committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us. Contact Details UBS Business Solutions SA UBS Recruiting Disclaimer / Policy Statements UBS is an Equal Opportunity Employer. We respect and seek to empower each individual and support the diverse cultures, perspectives, skills and experiences within our workforce. When applying for this role, please note that additional background checks may be carried out and an original of your criminal record may be requested. Business Management internship (6 months) | UBS Job Board for Graduates View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs The job posting you are looking for has expired or the position has already been filled. If you are interested in one of our other opportunities, please visit our career site. We are experiencing an issue with our job search. Please try again later. Featured Job Allows Referral Next Job There are no next jobs in this list. Quick Apply Quick Apply Close Back We're sorry ... We only allow one application for this job and you have already applied to: {{ErrorMessageJobTitle}} Application limit reached. {{LimitExceededMessage}} {{ErrorMessageJobTitle}} Scroll to top",
+"via": "vacancy page text"
+},
 "cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"location not stated on the board or vacancy page"
+],
 "firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:79ca711ab1a4",
 "location": "",
+"page_url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "posted": "",
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "Business Management internship (6 months)",
@@ -1043,10 +1054,20 @@
 "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=353009"
 },
 {
+"_detail": {
+"error": true,
+"individual": false,
+"via": "page HTTP 403"
+},
 "cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"careers-page text, not a confirmed individual vacancy"
+],
 "firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:6dcabdb31053",
 "location": "",
+"page_url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "posted": "",
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "Share Business Management internship (6 months)",
@@ -1534,10 +1555,21 @@
 "url": "https://apply.careers.hsbc.com/emergingtalent/job/New-York-HSBC-Infrastructure-Finance-and-Sustainability-Internship-NY-10001/1378904457/?feedId=434057&utm_source=CareerSite&utm_campaign=EmergingTalent"
 },
 {
+"_detail": {
+"individual": true,
+"location": "",
+"text": "HSBC Student Work Placement Internship Job Details | HSBC Global Services Limited We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies. Modify Cookie Preferences Reject All Cookies Accept All Cookies Skip to main content Language English (United Kingdom) Español (México) Français (France) 简体中文 (中国大陆) My Profile | Employee Login Language English (United Kingdom) Español (México) Français (France) 简体中文 (中国大陆) My Profile | Employee Login Job Search Careers at HSBC Early Careers Careers Contacts Explore Careers My Profile | Employee Login Apply now » HSBC Student Work Placement Internship Location: Singapore, SG, 018983 Programme Type: Work Experience Start Date and Duration: Mon May 10, 2027; 12 Weeks Opening Date: Mon Nov 30, 2026 Closing Date: Sun Feb 28, 2027 Area of Interest: Business Analysis and Consulting Business Area: Multiple Business Areas Short Description: Turn what you study into real impact with a 12-week HSBC placement in Singapore About the business area Our International Wealth and Premier Banking (IWPB) business serves over 40 million customers globally, ranging from retail customers to ultra-high net worth individuals and their families. We help them to take care of their day-to-day finances and manage, protect and grow their wealth. Corporate and Institutional Banking helps some of the world’s largest companies grow and succeed by offering investment and financial solutions. Working across markets, sectors and borders, you’ll help deliver the insight, connectivity and support that enable clients to navigate change and unlock new opportunities. Group Infrastructure helps keep HSBC running smoothly behind the scenes, connecting the teams, systems and services that support the bank every day. It’s where big-picture thinking meets real business impact, helping create the foundations that let millions of customers and colleagues stay connected. Who you are You’re an undergraduate student who’s enthusiastic, curious and ready to learn in a professional environment. You don’t need to study finance to belong here — we welcome students from any degree background. You could be a great fit if you enjoy working with others, communicating clearly and building relationships as you go. You ask questions, stay open to feedback and want to grow your skills through practical experience, not just theory. If you’re keen to get involved, contribute to real work and explore where your strengths could take you at HSBC, this placement could be a strong fit. What you'll do Across 12 weeks, you’ll work on real HSBC projects and contribute to day-to-day team activity in a live banking environment. You’ll apply what you’ve learned academically to practical work, build confidence in the workplace and develop skills such as teamwork, communication, organisation and stakeholder interaction. Depending on your team, you could support projects, help coordinate tasks, contribute ideas and take on responsibilities that add value to the business. You’ll work with experienced professionals, learn how HSBC operates day to day, and gain a clearer sense of how your strengths could fit in financial services. What you'll learn Over 12 weeks, you’ll build the professional and personal skills that help turn academic learning into workplace confidence. You’ll strengthen your ability to contribute in a real banking environment, take on meaningful responsibilities and apply what you study in ways that create value for HSBC. Along the way, you’ll develop broader skills such as teamwork, communication, organisation and stakeholder awareness, while gaining a clearer understanding of how different business areas operate. The placement is designed to help you explore financial services in a practical, supported way—whether you’re early in your studies or already thinking about what comes next. By the end, you’ll have stronger confidence, sharper workplace skills and more clarity on your future direction. Where you'll work You could work across several business areas in Singapore, depending on your interests and where your placement is matched. Opportunities exist in International Wealth and Premier Banking, including Global Asset Management, Private Banking; in Corporate and Institutional Banking, including Banking and Global Payment Solutions; and in Group Infrastructure, including the Chief Information Office, Chief Operating Office, Finance, Risk and Compliance, and Central Management Services. It’s a collaborative professional environment where you can explore different teams, build your network and get a broad view of how HSBC operates. Eligibility Criteria To be eligible, applicants must: Be available to work full time for 12 weeks from May 2027 Be expected to graduate in December 2027 or later . Have obtained, or expected to achieve, a GPA of at least 4.0 / 5.0 or 3.2 / 4.0 (as appears on your official university transcript or degree certificate), or overseas equivalent to this Be fluent in English. Be legally permitted to work in Singapore for the full duration of the programme without requiring HSBC visa sponsorship We only accept one application per recruitment cycle so please take time to explore our opportunities before applying as we may not be able to transfer your application to other vacancies. Applications will be reviewed on a rolling basis and we may close this vacancy earlier than the advertised closing date if we receive a high volume of applications. Please apply as soon as possible to be considered. Apply now » Find similar jobs: Accessibility Cookie Consent Manager Privacy Statement Online Security Terms and Conditions Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. × Cookie Consent Manager When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer. Required Cookies These cookies are required to use this website and can't be turned off. Required Cookies Show More Details Required Cookies Provider Description Enabled SAP as service provider We use the following session cookies, which are all required to enable the website to function: \"route\" is used for session stickiness \"careerSiteCompanyId\" is used to send the request to the correct data centre \"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor \"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another Cookies from provider SAPasserviceprovider are required and cannot be turned off Confirm My Choices Reject All Cookies Accept All Cookies",
+"via": "vacancy page text"
+},
 "cat": "placement",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"location not stated on the board or vacancy page"
+],
 "firm": "HSBC",
 "id": "browser:https://www.hsbc.com/careers/students-and-graduates/find-a-programme:65161ae19bfe",
 "location": "",
+"page_url": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
 "posted": "",
 "src": "browser:https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
 "title": "HSBC Student Work Placement Internship (opens in new window)",
@@ -3484,7 +3516,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Client & Product Summer Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12222-2027-Client-and-Product-Summer-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12222-2027-Client-and-Product-Summer-Internship-Program-EMEA/en-GB"
 },
 {
 "cat": "offcycle",
@@ -3495,7 +3527,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Off-cycle Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12228-2027-Off-cycle-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12228-2027-Off-cycle-Internship-Program-EMEA/en-GB"
 },
 {
 "cat": "placement",
@@ -3506,7 +3538,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Placement Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12229-2027-Placement-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12229-2027-Placement-Program-EMEA/en-GB"
 },
 {
 "cat": "summer",
@@ -3517,7 +3549,7 @@
 "src": "oleeo:https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/jobboard/vacancy/1/adv/",
 "title": "Summer Internship Program",
 "uk": "unknown",
-"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-6/candidate/so/pm/1/pl/1/opp/12232-2027-Summer-Internship-Program-EMEA/en-GB"
+"url": "https://blackrock.tal.net/vx/lang-en-GB/mobile-0/brand-3/candidate/so/pm/1/pl/1/opp/12232-2027-Summer-Internship-Program-EMEA/en-GB"
 }
 ],
 "oleeo:https://evercore.tal.net/vx/lang-en-GB/mobile-0/candidate/jobboard/vacancy/1/adv/": [],
@@ -3672,173 +3704,7 @@
 }
 ],
 "oleeo:https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [],
-"oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/": [
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22455",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship – Channel Marketing (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22455-2027-Investment-Management-Off-cycle-Internship-Channel-Marketing-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22447",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship - Product Development (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22447-2027-Investment-Management-Off-cycle-Internship-Product-Development-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22414",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship - Office of the COO (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22414-2027-Investment-Management-Off-cycle-Internship-Office-of-the-COO-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22413",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship - Sustainability and Client Engagement (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22413-2027-Investment-Management-Off-cycle-Internship-Sustainability-and-Client-Engagement-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22377",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship - Sales & Distribution (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22377-2027-Investment-Management-Off-cycle-Internship-Sales-Distribution-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22345",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship - Liquidity (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22345-2027-Investment-Management-Off-cycle-Internship-Liquidity-London/en-GB"
-},
-{
-"cat": "offcycle",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22340",
-"location": "London",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Investment Management Off-cycle Internship – Emerging Markets Debt (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22340-2027-Investment-Management-Off-cycle-Internship-Emerging-Markets-Debt-London/en-GB"
-},
-{
-"cat": "event",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22477",
-"location": "Here are the details: Date: 12th January 2027 Time: 4pm - 5pm Platform: Zoom 12 January 2027, 04:00:00pm GMT",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Insight into Finance Apprenticeships at Morgan Stanley (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22477-2027-Insight-into-Finance-Apprenticeships-at-Morgan-Stanley-London/en-GB"
-},
-{
-"cat": "event",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22457",
-"location": "Here are the details: Date: 13th January 2027 Time: 4.00pm - 5.00pm Platform: Zoom 13 January 2027, 04:00:00pm GMT",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "Insight into Operations Apprenticeships at Morgan Stanley (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22457-Insight-into-Operations-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
-},
-{
-"cat": "event",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22743",
-"location": "Here are the details: Date: Thursday, 21 January 2027 Time: 16:00 - 17:00 (GMT) Platform: Zoom Full details will be prov",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Insight into Technology Apprenticeships at Morgan Stanley (London)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22743-2027-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-London/en-GB"
-},
-{
-"cat": "event",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22461",
-"location": "Here are the details: Date: Thursday, 21 January 2027 Time: 16:00 - 17:00 (GMT) Platform: Zoom Full details will be prov",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "Insight into Technology Apprenticeships at Morgan Stanley (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22461-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
-},
-{
-"cat": "event",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22433",
-"location": "Here are the details: Date: 25th January 2027 Time: 4pm - 5pm Platform: Zoom 25 January 2027, 04:00:00pm GMT",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Insight into Accounting Apprenticeships at Morgan Stanley (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22433-2027-Insight-into-Accounting-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB"
-},
-{
-"cat": "spring",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22398",
-"location": "Location: Morgan Stanley Office Date: Tuesday 6th April 2027 Time: 15:00-17:00 6 April 2027, 03:00:00pm BST",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Spring Insight: Operations (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB"
-},
-{
-"cat": "spring",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22388",
-"location": "Location: Morgan Stanley Office Date: Wednesday 7th April 2027 Time: 15:00-17:00 7 April 2027, 03:00:00pm BST",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Spring Insight: Careers Across Finance, Risk & Business Services (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB"
-},
-{
-"cat": "spring",
-"firm": "Morgan Stanley",
-"id": "oleeo:morganstanley.tal.net:22453",
-"location": "Date - Thursday 8th April 2027 Further details to be provided upon invitation. 8 April 2027, 02:00:00pm BST",
-"posted": "",
-"src": "oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/",
-"title": "2027 Technology Spring Insight (Glasgow)",
-"uk": "uk",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22453-2027-Technology-Spring-Insight-Glasgow/en-GB"
-}
-],
+"oleeo:https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/jobboard/vacancy/1/adv/": [],
 "oleeo:https://newton.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [],
 "oleeo:https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/": [
 {
@@ -5059,21 +4925,10 @@
 "page:https://careers.bnpparibas.co.uk/": [],
 "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates": [
 {
-"_detail": {
-"individual": true,
-"location": "",
-"text": "Caterpillar Indonesia Batam - Internship Program 2027, Batam, Kepulauan Riau, Indonesia | Caterpillar Careers Do you consent to cookies? Cookie Settings Skip to main content Home Jobs About About Caterpillar Dealer Jobs Career Areas Business Services Communications Engineering Enterprise Cross-Functional Environmental, Health & Safety Finance Human Resources Legal & Compliance Manufacturing Marketing Operations Procurement Product Support Sales Strategy Supply Chain & Logistics Technology, Digital, and Data Students & Graduates Professional Development Programs Interns and Graduates Life at Caterpillar Career blogs Meet team Caterpillar Total rewards Login Join Talent Community 0 Saved Jobs EN Deutsch English español français magyar italiano 日本語 한국어 Nederlands polski português 中文 Students and Graduates Caterpillar Indonesia Batam - Internship Program 2027 Location Batam , Kepulauan Riau , Indonesia Date Posted Friday, December 18, 2026 Apply By Thursday, December 31, 2026 Contract Type Full time Job Type Intern - Temporary Requisition ID R0000408991 Description Career Area: Students and Graduates Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it. Build Your Career. Build a Better Future. Caterpillar is always searching for the next generation of talent to add to our dynamic team. By taking advantage of our internships, you can put your ambition, skills, and energy to good use with on-the-job experience and real-world projects. Collaborate with your peers to generate innovative ideas and technologies that will continue to help Caterpillar build a better world — and change your future for the better. As an intern, you’ll have the opportunity to develop and refine your skills, gain deeper insight into the industry, and build your professional network. This experience offers a valuable learning journey, helping you explore potential career paths—and possibly even transition into a full-time role. Who We’re Looking For Education : Applicants should be current or final-year students pursuing a Diploma or Bachelor’s degree in any disciplines. Academic Performance : Minimum GPA of 3.00/4.00. Skills : Hands-on problem solvers Good communicators who can articulate complex ideas Go-getters willing to get involved and take the initiative Innovators with a passion for new ideas and continuous improvement Language : Proficiency in Bahasa Indonesia and English. Availability : Candidates should be able to commit to a full-time internship for a duration of 6 months. Terms and Conditions Duration: 6 months (starting February 2027) Location: PT Caterpillar Indonesia Batam Internship Hours: Monday to Thursday 7.00 AM – 3.45 PM & Friday 7.00 AM to 4.30 PM Conduct : Interns are expected to uphold Caterpillar’s Code of Conduct and comply with all applicable safety policies and procedures. What You’ll Gain At Caterpillar Indonesia Batam, our internship program is more than just a learning opportunity—it’s a launchpad for your future. Interns receive a competitive monthly allowance, daily shuttle service, and lunch to support their day-to-day experience. But the real value lies in the exposure to Caterpillar’s world-class operations, where you’ll be guided by experienced mentors and gain access to our internal learning resources to sharpen your skills. You’ll also build meaningful connections through networking opportunities with professionals and fellow interns, all while contributing to impactful projects. At the end of your journey, you’ll walk away with a certificate of completion, performance feedback, and the confidence that comes from being part of a global leader in building a better world. This position requires working onsite five days a week. Visa Sponsorship is not available for this position. Posting Dates: December 18, 2026 - December 31, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply Not ready to apply? Join our Talent Community . Apply Now Save Saved Open sharing options Share Similar Jobs 2027 Summer Corporate Intern - Environmental, Health and Safety Save Saved Peoria, Illinois, United States of America 2027 Summer Corporate Intern- Supply Chain Save Saved Alpharetta, Georgia, United States of America / Griffin, Georgia, United States of America / Decatur, Illinois, United States of America / Decatur, Illinois, United States of America / East Peoria, Illinois, United States of America / Morton, Illinois, United States of America / Mossville, Illinois, United States of America / Peoria, Illinois, United States of America / Irving, Texas, United States of America / Lebanon, Indiana, United States of America / Seguin, Texas, United States of America Payroll Coordinator Save Saved Batam, Kepulauan Riau, Indonesia STAY CONNECTED Keep up with the latest jobs and Caterpillar news. JOIN TALENT COMMUNITY Privacy Policy Sitemap Frequently Asked Questions Company Information Do Not Sell or Share My Personal Information Manage Preferences © 2026 Caterpillar. All rights reserved.",
-"via": "vacancy page text"
-},
 "cat": "summer",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"location not stated on the board or vacancy page"
-],
 "firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:b94ffbb7f2ae",
 "location": "",
-"page_url": "https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "posted": "",
 "src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "title": "Caterpillar Indonesia Batam - Internship Program 2027",
@@ -5146,37 +5001,48 @@
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
+"cat": "summer",
+"firm": "L'Oréal",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:e14f54277c1e",
+"location": "",
+"posted": "",
+"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
+"title": "Treasury Intern — Corporate Finance — L’Oréal Ukraine",
+"uk": "unknown",
+"url": "https://careers.loreal.com/en/job/kyiv/treasury-intern-corporate-finance-l-oreal-ukraine/3456/47427430336"
+},
+{
+"cat": "summer",
+"firm": "L'Oréal",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:705a9362518a",
+"location": "",
+"posted": "",
+"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
+"title": "Marketing Intern — La Roche-Posay — L’Oréal Dermatological Beauty",
+"uk": "unknown",
+"url": "https://careers.loreal.com/en/job/kyiv/marketing-intern-la-roche-posay-l-oreal-dermatological-beauty/3456/47427430144"
+},
+{
+"_detail": {
+"individual": true,
+"location": "Paris, Île-de-France, France",
+"text": "6-MONTH INTERNSHIP - Starting July 2027 – COMMUNICATION CORPORATE – Master's ½ - €1700/month        Life is too short for a boring career!   At  L’Oréal Groupe , work doesn't mute you, it amplifies you. We believe your career should give you the same thrill, drive and fulfillment as your personal interests. Here, creativity drives innovation and ideas become impact. Grow across brands, markets, and divisions, and take your career in any direction you choose. With the global scale of L’Oréal, your growth knows no boundaries.      Why join L’Oréal?    88%  of our interns are proud to work at L’Oréal.   87%  recommend L’Oréal for an internship.  (Internal Satisfaction Survey – June 2026)       Ready for an experience that makes a difference?        Your missions    The Corporate Affairs & Engagement (CA&E) teams are the guarantors of the L'Oréal group's image in a variety of ways.   So, ready to live the L’Oréal experience?   The missions you may be required to assigned   Institutional Communication:  you will be at the heart of L'Oréal's influence strategy. You will participate in the definition and deployment of our global corporate communications, touching on key issues such as CSR, public affairs and crisis management. Your role? Contribute to protecting and enhancing the Group's reputation, by creating impactful content in collaboration with our international teams and by actively participating in the implementation of our communication actions.    Internal Communication (online - offline):  become a key player in employee engagement! You'll take part in creating and coordinating our internal communications plan, devising innovative actions to inform, inspire and unite our teams worldwide. Your role? Monitor the development of our communication tools, measure their impact thanks to precise KPIs and contribute to enhancing our employees' experience.       Your profile    You are a Master's student, currently on a gap year or completing your end-of-studies internship  You are fluent in English or French (if required)  You have strong skills in project management, content production, event organization, and you are comfortable with the Office Suite (especially Excel and PowerPoint).  You possess strong analytical and synthesis skills, are creative and resourceful, excellent in communication (briefing, relationship building, presentation), organized, meticulous, proactive, responsive, and autonomous.        AI Charter: Our Pact       At L’Oréal, innovation has been in our DNA for over 110 years. Today, AI accelerates this innovation—through skin biotech, the development of connected devices, or creation tools like   CreAItech  . As we invent the future of beauty, we see Artificial Intelligence as a powerful co-pilot, with the firm belief that technology must always serve people. Aware of the impacts of AI, L’Oréal carefully assesses the social, environmental, and societal impact of its AI systems and works to mitigate any potential or actual harm. This requirement is part of our broader conviction that economic and environmental performance are inseparable. If you would like to learn more about our use of AI,      click here     .        Your benefits    Remuneration: €1,700 per month  Transportation: 75% of public transport costs covered  Remote working: 1 day of remote working per week  PaidLeave: 1 day per month       The L’Oréal Groupe Perks    Access to the L’Oréal Learning Platform to develop your skills  Staff sales at preferential rates  Friends & Family sales  Depending on the campus: gym, concierge services, etc       The Recruitment Process    Recruiter interview - 30 min: To introduce yourself and discuss the position & the L'Or é al Group  Meeting with your potential future manager - 45 min: To discuss the missions of the role               L'Oréal Group      Join L'Oréal, the world leader in beauty,   present   in over 150 countries with a portfolio of 37 international brands across four divisions: Consumer Products, Professional Products, Dermatological Beauty, and Luxury.      At L'Oréal, we create beauty that moves, inspires, and unites. Our mission is to invent the future of beauty by combining the best of technology, science, and natural inspiration, and to offer everyone inclusive, responsible, and forward-looking beauty.      And because equal opportunities and diversity are strong values within the Group, as a beauty leader, we consider every application.      Whatever your gender identity, sexual orientation, visible and/or invisible disability(  ies  ), social or cultural origins, health status, age, religion, or any other element that makes you unique, our teams will carefully review your profile.",
+"via": "schema.org JobPosting"
+},
 "cat": "offcycle",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Paris, Île-de-France, France)"
+],
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:252bf3585d7a",
 "location": "",
+"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
 "title": "6-MONTH INTERNSHIP - Starting July 2027 – COMMUNICATION CORPORATE – Master's ½ - €1700/month",
-"uk": "unknown",
+"uk": "non-uk",
 "url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-communication-corporate-master-s-1700-month/3456/47872557568"
-},
-{
-"cat": "offcycle",
-"firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:f19a96f333f3",
-"location": "",
-"posted": "",
-"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "6-MONTH INTERNSHIP - Starting July 2027 – Trade Marketing – Master's ½ - €1700/month",
-"uk": "unknown",
-"url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-trade-marketing-master-s-1700-month/3456/47872557376"
-},
-{
-"cat": "offcycle",
-"firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:42cdca8b093d",
-"location": "",
-"posted": "",
-"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "6-MONTH INTERNSHIP - Starting July 2027 – Marketing – L'Oréal Dermatological Beauty – Master's ½ - €1700/month",
-"uk": "unknown",
-"url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-marketing-l-oreal-dermatological-beauty-master-s-1700-month/3456/47872557312"
 }
 ],
 "page:https://careers.mclaren.com/": [],
@@ -7282,13 +7148,13 @@
 {
 "cat": "summer",
 "firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255959",
 "location": "London",
 "posted": "",
 "src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
+"title": "2027 London Summer Internship - Analytics & Sales - Arabic Speakers",
 "uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
+"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-arabic-speakers-255959",
 "via_aggregator": "targetjobs"
 },
 {
@@ -7425,6 +7291,18 @@
 },
 {
 "cat": "summer",
+"firm": "Bloomberg",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
+"location": "London",
+"posted": "",
+"src": "targetjobs:https://targetjobs.co.uk/internships/london",
+"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
+"uk": "uk",
+"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
+"via_aggregator": "targetjobs"
+},
+{
+"cat": "summer",
 "firm": "Lloyds Banking Group",
 "id": "targetjobs:https://targetjobs.co.uk/internships/london:256105",
 "location": "London",
@@ -7445,18 +7323,6 @@
 "title": "Software Engineering Internship",
 "uk": "uk",
 "url": "https://targetjobs.co.uk/jobs/software-engineering-internship-245067",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255959",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 London Summer Internship - Analytics & Sales - Arabic Speakers",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-arabic-speakers-255959",
 "via_aggregator": "targetjobs"
 },
 {
