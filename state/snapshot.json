@@ -762,19 +762,7 @@
 "browser:https://alphafmc.com/careers-global-awm/graduates/": [],
 "browser:https://app.trading212.com/": [],
 "browser:https://apply.pkf-francisclark.co.uk/jobs/home/": [],
-"browser:https://apptrkr.io/ardea-partners-summer-internship-2027": [
-{
-"cat": "summer",
-"firm": "Ardea Partners",
-"id": "browser:https://apptrkr.io/ardea-partners-summer-internship-2027:588ca41980f6",
-"location": "",
-"posted": "",
-"src": "browser:https://apptrkr.io/ardea-partners-summer-internship-2027",
-"title": "Campus Opportunities - Ardea Partners - Summer Internship 2027",
-"uk": "unknown",
-"url": "https://apptrkr.io/ardea-partners-summer-internship-2027"
-}
-],
+"browser:https://apptrkr.io/ardea-partners-summer-internship-2027": [],
 "browser:https://apptrkr.io/ares-management": [],
 "browser:https://apptrkr.io/artemis": [],
 "browser:https://apptrkr.io/atlas-holdings": [],
@@ -1153,7 +1141,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Process Engineering Internship",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-Stany-Zjednoczone-Process-Engineering-Internship/199423"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-Process-Engineering-Internship/199423"
 },
 {
 "cat": "placement",
@@ -1164,7 +1152,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Fall 2027 Engineering Co-Op (Crossett, AR)",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-Stany-Zjednoczone-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
 },
 {
 "cat": "placement",
@@ -1175,7 +1163,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Spring 2027 - Software Engineer Co-Op",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Kansas-Stany-Zjednoczone-Spring-2027-Software-Engineer-Co-Op/199129"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Kansas-Spring-2027-Software-Engineer-Co-Op/199129"
 }
 ],
 "browser:https://koch.avature.net/en_US/careers/Login": [],
@@ -5138,6 +5126,28 @@
 "page:https://careers.bnpparibas.co.uk/": [],
 "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates": [
 {
+"cat": "placement",
+"firm": "Caterpillar",
+"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:cacc09dc7408",
+"location": "",
+"posted": "",
+"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
+"title": "Controls & Software Systems Engineering - 12 Month Industrial Placement Scheme",
+"uk": "unknown",
+"url": "https://careers.caterpillar.com/en/jobs/r0000395252/controls-software-systems-engineering-12-month-industrial-placement-scheme/"
+},
+{
+"cat": "placement",
+"firm": "Caterpillar",
+"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:e022b0c7fe66",
+"location": "",
+"posted": "",
+"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
+"title": "Human Resources - 12 Month Placement Student",
+"uk": "unknown",
+"url": "https://careers.caterpillar.com/en/jobs/r0000395300/human-resources-12-month-placement-student/"
+},
+{
 "cat": "summer",
 "firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:b94ffbb7f2ae",
@@ -5147,17 +5157,6 @@
 "title": "Caterpillar Indonesia Batam - Internship Program 2027",
 "uk": "unknown",
 "url": "https://careers.caterpillar.com/en/jobs/r0000408991/caterpillar-indonesia-batam-internship-program-2027/"
-},
-{
-"cat": "summer",
-"firm": "Caterpillar",
-"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:06d017b92a34",
-"location": "",
-"posted": "",
-"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
-"title": "Quality Intern",
-"uk": "unknown",
-"url": "https://careers.caterpillar.com/en/jobs/r0000409485/quality-intern/"
 }
 ],
 "page:https://careers.cboe.com/us/en/": [],
@@ -5226,50 +5225,6 @@
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
-"_detail": {
-"individual": true,
-"location": "Kyiv, Kyiv City, Ukraine",
-"text": "Hello, we’re L’Oréal!     We’re not just building brands; we’re shaping how the world experiences beauty (and it takes a lot of cool jobs to do it). Intrigued? Keep reading – this might be the opportunity you’ve been searching for.    As a  Treasury Intern , you’ll be part of our multidivisional corporate finance team at L’Oréal Ukraine in Kyiv, reporting directly to the Senior Treasury Analyst. Supporting cash and treasury operations across all L’Oréal divisions in Ukraine, you’ll gain hands-on exposure to core cash management processes and directly contribute to the company’s financial stability and growth.  This role offers a unique opportunity to build real-world treasury expertise inside a global Beauty Tech leader.            Your key responsibilities will include:     Cash Flow Monitoring: Tracking daily cash inflows and outflows to support accurate liquidity visibility and smooth cash management.  Daily Treasury Operations: Preparing payment documents, supporting day-to-day treasury and banking operations, and collecting documentation for internal and external audits.  Closing & Reporting: Assisting in financial consolidation and monthly closing within P&L and Cash Flow Management processes.  Planning & Budgeting: Supporting P&L and Cash Flow budgeting and forecasting cycles.          You’re a great match if you:     Are pursuing or have completed a Bachelor’s degree (preferably in Finance, Economics, Accounting, or a related field).  Have an Upper-Intermediate level of English.  Have strong skills in Microsoft Office, especially Excel.  Possess sharp analytical thinking, high accuracy with numbers, and strong attention to detail.  Are a proactive team player with solid problem-solving abilities.          What’s In It For You     Join the leading Beauty Tech Company worldwide with  official employment for 6–12 months on a full-time contract  including salary and possible career promotion.  Embrace a dynamic environment where you can surpass your potential through  real responsibilities from day 1 within your internship missions and projects .  Develop with unlimited access to learning platforms and development courses: Coursera, LinkedIn Learning, and Busuu.  Thrive in a collaborative space, realizing your ideas with professional Mentors and while collaborating with industry experts to elevate your professional expertise.  You will get:  exclusive discounts at L’Oréal's internal product store and partner beauty salons , technical equipment, and additional vacation support during challenging times.  Experience a  hybrid work schedule based in Kyiv , combining flexible remote days with regular on-site work at our office with a shelter (Business Center “Magnett”).        Who We Are     L’Oréal, the world’s #1 beauty company present in over 150 markets. For over a century, we have been transforming; fueled by data, tech, innovation, and science. Together, we tackle big challenges while making sure we stay committed to making the world a more inclusive and a better place for everyone & our planet.     We’re committed to guaranteeing inclusive recruitment processes and to advocating for hiring and promoting each candidate in an ethical and equitable way. The Group strictly prohibits discrimination against any applicant for employment because of the individual’s gender identity or expression, sexual orientation, visible and/or invisible disabilities, socio-economic and/or multicultural origins, health conditions, age, religion, or any other characteristics protected by law. Wondering how AI is integrated in our L'Oréal recruitment process? Find practical information and advice in our AI Charter. Ready to apply?  careers.loreal.com  is the official trusted website.             Want to discover more about L'Oréal Careers? Get the insider tips from L'Oréal recruiters on TikTok @LorealGroupe!",
-"via": "schema.org JobPosting"
-},
-"cat": "summer",
-"decision": "REJECTED",
-"decision_reasons": [
-"vacancy record location is outside the UK (Kyiv, Kyiv City, Ukraine)"
-],
-"firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:e14f54277c1e",
-"location": "",
-"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
-"posted": "",
-"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "Treasury Intern — Corporate Finance — L’Oréal Ukraine",
-"uk": "non-uk",
-"url": "https://careers.loreal.com/en/job/kyiv/treasury-intern-corporate-finance-l-oreal-ukraine/3456/47427430336"
-},
-{
-"_detail": {
-"individual": true,
-"location": "Kyiv, Kyiv City, Ukraine",
-"text": "Hello, we’re  L’Oréal !    We’re not just building brands—we’re shaping how the world experiences beauty and skin health (and it takes sharp minds and builders to do it). Intrigued? Keep reading—this might be the launchpad you’ve been searching for.    You will join the  La Roche-Posay  marketing team within the L’Oréal Dermatological Beauty Division in Kyiv. As a Marketing Intern, you will be at the core of brand building—working directly with the Group Brand Manager on one of the flagship franchises  of the #1 dermatologist-recommended skincare brand worldwide . This role gives you fast, hands-on exposure to turning brand strategy into reality through campaign execution, medicalization, and day-to-day marketing operations in a high-impact Beauty environment.        What You’ll Own & Drive      Franchise & Tactical Execution:  Support the execution of marketing plans for the La Roche-Posay lines—building and adapting banner assets, digital touchpoints, and promotional tools across e-commerce and pharmacy channels (focused on performance and conversion, not ATL media buying).   Medicalization & Dermatological Credibility:  Assist in bringing our medical-first positioning to life—helping adapt scientific, dermatologist-backed messaging and materials that bridge clinical expertise and consumer trust.   Marketing Operations & Excellence:  Own the operational backbone of brand initiatives—managing creative adaptations, briefs, legal and medical approval workflows, timelines, and vendor/agency coordination so campaigns ship smoothly and on time.   Direct Exposure to Brand Leadership:  Work directly with the Group Brand Manager alongside local Medical, Trade Marketing, and Digital teams—gaining first-hand insight into strategic decision-making and cross-functional brand building.   Performance Tracking & Insights:  Monitor brand performance, gather competitive benchmarks, and help turn data into clear takeaways and summaries for monthly business reviews.       This Job Is For You If You…    Are a  final-year university student or recent graduate  in Marketing, Business, Economics, or a related field, eager to build real marketing muscle in a fast-moving environment.  Have a high bias for action and operational rigor:  you love turning plans into shipped assets,  spotting bottlenecks early, and keeping complex moving parts organized.  Are  analytical and structured : comfortable working with data and Excel, synthesizing insights, and presenting clear recommendations  (English — Upper-Intermediate or higher) .  Are genuinely curious about dermatological skincare, medicalized beauty, and digital/tactical marketing—and care about how science translates into clear, compelling communication.  Bring attention to detail, strong multitasking skills, and ideally previous internship or student-project experience in marketing or commercial operations (a plus!).          What’s In It For You      Join the leading Beauty Tech Company  worldwide with official employment for  6–12 months  on a full-time contract including salary and possible career promotion.  Embrace a dynamic environment where you can surpass your potential through  real responsibilities from day 1  within your internship missions and projects.  Develop with unlimited access to learning platforms and development courses: Coursera, LinkedIn Learning, and Busuu.  Thrive in a collaborative space, realizing your ideas with professional Mentors and while collaborating with industry experts to elevate your professional expertise.  You will get:  exclusive discounts at L’Oréal's internal product store and partner beauty salons,  technical equipment, and additional vacation support during challenging times.  Experience a  hybrid work schedule based in Kyiv , combining flexible remote days with regular on-site work at our office with a shelter (Business Center “Magnett”).        Who We Are     L’Oréal, the world’s #1 beauty company present in over 150 markets. For over a century, we have been transforming; fueled by data, tech, innovation, and science. Together, we tackle big challenges while making sure we stay committed to making the world a more inclusive and a better place for everyone & our planet.     We’re committed to guaranteeing inclusive recruitment processes and to advocating for hiring and promoting each candidate in an ethical and equitable way. The Group strictly prohibits discrimination against any applicant for employment because of the individual’s gender identity or expression, sexual orientation, visible and/or invisible disabilities, socio-economic and/or multicultural origins, health conditions, age, religion, or any other characteristics protected by law. Wondering how AI is integrated in our L'Oréal recruitment process? Find practical information and advice in our AI Charter. Ready to apply?  careers.loreal.com  is the official trusted website.             Want to discover more about L'Oréal Careers? Get the insider tips from L'Oréal recruiters on TikTok @LorealGroupe!",
-"via": "schema.org JobPosting"
-},
-"cat": "summer",
-"decision": "REJECTED",
-"decision_reasons": [
-"vacancy record location is outside the UK (Kyiv, Kyiv City, Ukraine)"
-],
-"firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:705a9362518a",
-"location": "",
-"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
-"posted": "",
-"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "Marketing Intern — La Roche-Posay — L’Oréal Dermatological Beauty",
-"uk": "non-uk",
-"url": "https://careers.loreal.com/en/job/kyiv/marketing-intern-la-roche-posay-l-oreal-dermatological-beauty/3456/47427430144"
-},
-{
 "cat": "offcycle",
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:252bf3585d7a",
@@ -5281,15 +5236,26 @@
 "url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-communication-corporate-master-s-1700-month/3456/47872557568"
 },
 {
-"cat": "offcycle",
+"cat": "summer",
 "firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:f19a96f333f3",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:e14f54277c1e",
 "location": "",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "6-MONTH INTERNSHIP - Starting July 2027 – Trade Marketing – Master's ½ - €1700/month",
+"title": "Treasury Intern — Corporate Finance — L’Oréal Ukraine",
 "uk": "unknown",
-"url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-trade-marketing-master-s-1700-month/3456/47872557376"
+"url": "https://careers.loreal.com/en/job/kyiv/treasury-intern-corporate-finance-l-oreal-ukraine/3456/47427430336"
+},
+{
+"cat": "summer",
+"firm": "L'Oréal",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:705a9362518a",
+"location": "",
+"posted": "",
+"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
+"title": "Marketing Intern — La Roche-Posay — L’Oréal Dermatological Beauty",
+"uk": "unknown",
+"url": "https://careers.loreal.com/en/job/kyiv/marketing-intern-la-roche-posay-l-oreal-dermatological-beauty/3456/47427430144"
 }
 ],
 "page:https://careers.mclaren.com/": [],
@@ -7394,13 +7360,25 @@
 {
 "cat": "summer",
 "firm": "Bloomberg",
-"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255955",
 "location": "London",
 "posted": "",
 "src": "targetjobs:https://targetjobs.co.uk/internships/london",
-"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
+"title": "2027 Analytics & Sales Internship - Spanish Speakers",
 "uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
+"url": "https://targetjobs.co.uk/jobs/2027-analytics-sales-internship-spanish-speakers-255955",
+"via_aggregator": "targetjobs"
+},
+{
+"cat": "summer",
+"firm": "Bloomberg",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255959",
+"location": "London",
+"posted": "",
+"src": "targetjobs:https://targetjobs.co.uk/internships/london",
+"title": "2027 London Summer Internship - Analytics & Sales - Arabic Speakers",
+"uk": "uk",
+"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-arabic-speakers-255959",
 "via_aggregator": "targetjobs"
 },
 {
@@ -7473,6 +7451,18 @@
 "title": "Risk & Compliance Internship (London)",
 "uk": "uk",
 "url": "https://targetjobs.co.uk/jobs/risk-compliance-internship-london-258647",
+"via_aggregator": "targetjobs"
+},
+{
+"cat": "summer",
+"firm": "Bloomberg",
+"id": "targetjobs:https://targetjobs.co.uk/internships/london:255953",
+"location": "London",
+"posted": "",
+"src": "targetjobs:https://targetjobs.co.uk/internships/london",
+"title": "2027 London Summer Internship - Analytics & Sales - French Speakers",
+"uk": "uk",
+"url": "https://targetjobs.co.uk/jobs/2027-london-summer-internship-analytics-sales-french-speakers-255953",
 "via_aggregator": "targetjobs"
 },
 {
