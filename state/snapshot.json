@@ -1312,7 +1312,74 @@
 "url": "https://ukcareers.hdi.global/"
 }
 ],
-"browser:https://ukstudents.ey.com/?openRoles=1&paged=1": [],
+"browser:https://ukstudents.ey.com/?openRoles=1&paged=1": [
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:9d803d582628",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Actuarial Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:83fd9d05602e",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "AI Tax Technology Transformation Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:47b991fb757f",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Analytics & AI – Deal Analytics Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "placement",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:a18925cc4835",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Industrial Placement – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "placement",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:039779e58e22",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Industrial Placement – Northern Ireland – July 2027 intake",
+"uk": "uk",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+},
+{
+"cat": "summer",
+"firm": "EY",
+"id": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1:3def2daa6a9e",
+"location": "",
+"posted": "",
+"src": "browser:https://ukstudents.ey.com/?openRoles=1&paged=1",
+"title": "Audit Summer Internship – July 2027 intake",
+"uk": "unknown",
+"url": "https://ukstudents.ey.com/?openRoles=1&paged=1"
+}
+],
 "browser:https://utbank.livevacancies.co.uk/#/": [],
 "browser:https://virginmediao2.avature.net/en_US/careersmarketplace/SearchJobs/": [],
 "browser:https://westgrove.com/": [],
@@ -2414,19 +2481,7 @@
 "greenhouse:exoduspoint": [],
 "greenhouse:familyoffice": [],
 "greenhouse:financialtechnologypartners": [],
-"greenhouse:financialtimes33": [
-{
-"cat": "summer",
-"firm": "Financial Times",
-"id": "gh:financialtimes33:5083242101",
-"location": "United Kingdom",
-"posted": "2026-12-21T08:52:08-05:00",
-"src": "greenhouse:financialtimes33",
-"title": "FT Operations Intern (6 month, starting January 2027)",
-"uk": "uk",
-"url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101"
-}
-],
+"greenhouse:financialtimes33": [],
 "greenhouse:fiveringsllc": [
 {
 "cat": "spring",
@@ -5363,7 +5418,30 @@
 "page:https://careers.sse.com/early-careers": [],
 "page:https://careers.torqcommodities.com/jobs/Careers": [],
 "page:https://careers.uk.leonardo.com/gb/en/early-careers": [],
-"page:https://careers.ukaea.uk/early-careers/": [],
+"page:https://careers.ukaea.uk/early-careers/": [
+{
+"cat": "placement",
+"firm": "UK Atomic Energy Authority",
+"id": "page:https://careers.ukaea.uk/early-careers/:e891f16271d6",
+"location": "",
+"posted": "",
+"src": "page:https://careers.ukaea.uk/early-careers/",
+"title": "undergraduate and masters placement",
+"uk": "unknown",
+"url": "https://careers.ukaea.uk/early-careers/ukaea-placements-and-work-experience/"
+},
+{
+"cat": "summer",
+"firm": "UK Atomic Energy Authority",
+"id": "page:https://careers.ukaea.uk/early-careers/:cc6ff32ba294",
+"location": "",
+"posted": "",
+"src": "page:https://careers.ukaea.uk/early-careers/",
+"title": "Apply for a FOSTER Summer Internship",
+"uk": "unknown",
+"url": "https://careers.ukaea.uk/early-careers/foster-summer-internship/"
+}
+],
 "page:https://careers.veeva.com/job-search-results/?remote=false": [],
 "page:https://carlsquare.com/the-company/": [],
 "page:https://castleforge.com/careers/": [],
