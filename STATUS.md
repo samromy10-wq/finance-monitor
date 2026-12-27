@@ -1,17 +1,17 @@
 # Monitor status
 
-_Last run 26 Dec 2026 22:48 UTC._
+_Last run 27 Dec 2026 02:18 UTC._
 
 ## Coverage (computed from INVENTORY.csv)
 
 - **934 firms**, **1024 sources**
 - Firms by fastest tier: fast (15 min): **452**, no source: **18**, slow (45 min): **464**
 - Sources by type: page 335, workday 190, browser 134, greenhouse 86, icims 56, successfactors 27, oracle 25, pinpoint 21, smartrecruiters 21, workable 21, oleeo 20, teamtailor 16, apptrkr 16, avature 15, ashby 14, bamboohr 10, lever 7, recruitee 4, targetjobs 4, amazon 1, janestreet 1
-- Sources failing now: **237** · blocked by bot protection: **43** · searches truncated: **4**
+- Sources failing now: **237** · blocked by bot protection: **45** · searches truncated: **4**
 
 ## Run performance (last 7 days)
 
-- Runs: 31 · duration P50 172s · P95 225s · P99 277s
+- Runs: 30 · duration P50 172s · P95 225s · P99 277s
 - Gap between runs (min): P50 312 · P95 443 · max 560
 - Source success rate: 77.2%
 
@@ -19,102 +19,102 @@ _Last run 26 Dec 2026 22:48 UTC._
 
 | Firm | Source | Consecutive fails | Last OK | Last error |
 |---|---|---|---|---|
-| AXA Investment Managers | `icims:https://careers-en-axa.icims.com` | 86 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-en-axa.icims.com', port=443): Max retri |
-| Ardian | `workday:https://ardian.wd103.myworkdayjobs.com/ArdianCareers` | 72 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Arch Insurance International | `workday:https://archgroup.wd1.myworkdayjobs.com/Careers` | 72 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 26 items) |
-| Allstate | `workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers` | 72 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| AIA | `workday:https://aia.wd3.myworkdayjobs.com/External` | 72 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Adobe | `workday:https://adobe.wd5.myworkdayjobs.com/external_experienced` | 72 | 2026-12-01 16:45 | RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 35 items) |
-| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/AberdeenEarlyCareer` | 72 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Cygnum Capital | `bamboohr:cygcap` | 72 | 2026-12-01 16:45 | HTTPError: 401 Client Error: Unauthorized for url: https://cygcap.bamboohr.com/login.php |
-| Ares Management | `workday:https://aresmgmt.wd1.myworkdayjobs.com/External` | 69 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 23 items) |
-| AVEVA | `workday:https://aveva.wd3.myworkdayjobs.com/AVEVA_careers` | 61 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| Everywhen | `teamtailor:https://arachasinsurance.teamtailor.com` | 58 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://arachasinsurance.teamtailor.com/jo |
-| Lendable | `ashby:lendable` | 58 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-bo |
-| AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Apprentice_Careers` | 54 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Grad_Careers` | 44 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
-| PepsiCo | `icims:https://uscareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uscareers-pepsico.icims.com', port=443): Max re |
-| PepsiCo | `icims:https://uscampus-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uscampus-pepsico.icims.com', port=443): Max ret |
-| Aon | `icims:https://unitedstates-aon.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='unitedstates-aon.icims.com', port=443): Max ret |
-| PepsiCo | `icims:https://ukrainiancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukrainiancareers-pepsico.icims.com', port=443): |
-| Gallagher | `icims:https://ukjobs-ajg.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukjobs-ajg.icims.com', port=443): Max retries e |
-| MSCI | `icims:https://ukcareers-msci.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukcareers-msci.icims.com', port=443): Max retri |
-| Latham & Watkins | `icims:https://ukcareers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukcareers-lw.icims.com', port=443): Max retries |
-| StoneX | `icims:https://uk-stonex.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uk-stonex.icims.com', port=443): Max retries ex |
-| Latham & Watkins | `icims:https://uk-earlyassociatecareers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uk-earlyassociatecareers-lw.icims.com', port=44 |
-| PepsiCo | `icims:https://turkishcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='turkishcareers-pepsico.icims.com', port=443): M |
-| Spence & Partners | `icims:https://spenceandpartnerscareers-3173.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='spenceandpartnerscareers-3173.icims.com', port= |
-| PepsiCo | `icims:https://spanishcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='spanishcareers-pepsico.icims.com', port=443): M |
-| PepsiCo | `icims:https://serbiancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='serbiancareers-pepsico.icims.com', port=443): M |
-| PepsiCo | `icims:https://russiancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='russiancareers-pepsico.icims.com', port=443): M |
-| PepsiCo | `icims:https://romaniancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='romaniancareers-pepsico.icims.com', port=443):  |
-| PepsiCo | `icims:https://portuguesecareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='portuguesecareers-pepsico.icims.com', port=443) |
-| PepsiCo | `icims:https://polishcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='polishcareers-pepsico.icims.com', port=443): Ma |
-| PepsiCo | `icims:https://pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='pepsico.icims.com', port=443): Max retries exce |
-| PepsiCo | `icims:https://pepjobs-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='pepjobs-pepsico.icims.com', port=443): Max retr |
-| AXA Investment Managers | `icims:https://move-en-axa.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='move-en-axa.icims.com', port=443): Max retries  |
-| Kingfisher | `icims:https://kingfisher2.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='kingfisher2.icims.com', port=443): Max retries  |
-| PepsiCo | `icims:https://italiancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='italiancareers-pepsico.icims.com', port=443): M |
-| Principal Asset Management | `icims:https://internalspanish-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='internalspanish-principal.icims.com', port=443) |
-| Principal Asset Management | `icims:https://internal-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='internal-principal.icims.com', port=443): Max r |
-| PepsiCo | `icims:https://hebrewcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='hebrewcareers-pepsico.icims.com', port=443): Ma |
-| PepsiCo | `icims:https://greekcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='greekcareers-pepsico.icims.com', port=443): Max |
-| PepsiCo | `icims:https://globalflcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalflcareers-pepsico.icims.com', port=443):  |
-| PepsiCo | `icims:https://globalcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalcareers-pepsico.icims.com', port=443): Ma |
-| PepsiCo | `icims:https://globalcampus-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalcampus-pepsico.icims.com', port=443): Max |
-| PepsiCo | `icims:https://germancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='germancareers-pepsico.icims.com', port=443): Ma |
-| Kingfisher | `icims:https://generalconsideration-bandq.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='generalconsideration-bandq.icims.com', port=443 |
-| PepsiCo | `icims:https://frenchcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frenchcareers-pepsico.icims.com', port=443): Ma |
-| PepsiCo | `icims:https://frenchcancareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frenchcancareers-pepsico.icims.com', port=443): |
-| Latham & Watkins | `icims:https://frcareers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frcareers-lw.icims.com', port=443): Max retries |
-| Latham & Watkins | `icims:https://eumecareers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='eumecareers-lw.icims.com', port=443): Max retri |
-| Latham & Watkins | `icims:https://euascareers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='euascareers-lw.icims.com', port=443): Max retri |
-| Cooper Parry | `icims:https://ecrcareers-cooperparry.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ecrcareers-cooperparry.icims.com', port=443): M |
-| PepsiCo | `icims:https://dutchcareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='dutchcareers-pepsico.icims.com', port=443): Max |
-| PepsiCo | `icims:https://chinesecareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='chinesecareers-pepsico.icims.com', port=443): M |
-| Principal Asset Management | `icims:https://careersthailandpam-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersthailandpam-principal.icims.com', port=4 |
-| Principal Asset Management | `icims:https://careerssingapore-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careerssingapore-principal.icims.com', port=443 |
-| Principal Asset Management | `icims:https://careersmalaysia-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersmalaysia-principal.icims.com', port=443) |
-| Principal Asset Management | `icims:https://careersindonesiapam-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersindonesiapam-principal.icims.com', port= |
-| Principal Asset Management | `icims:https://careershk-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careershk-principal.icims.com', port=443): Max  |
-| ZS | `icims:https://careers-zs.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-zs.icims.com', port=443): Max retries e |
-| Stifel | `icims:https://careers-stifel.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retri |
-| Principal Asset Management | `icims:https://careers-principal.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-principal.icims.com', port=443): Max re |
-| Latham & Watkins | `icims:https://careers-lw.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-lw.icims.com', port=443): Max retries e |
-| IQT | `icims:https://careers-iqt.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-iqt.icims.com', port=443): Max retries  |
-| Hines | `icims:https://careers-hines.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-hines.icims.com', port=443): Max retrie |
-| Avison Young | `icims:https://careers-avisonyounguk.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-avisonyounguk.icims.com', port=443): Ma |
-| Affinius Capital | `icims:https://careers-affiniuscapital.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-affiniuscapital.icims.com', port=443):  |
-| PepsiCo | `icims:https://arabiccareers-pepsico.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='arabiccareers-pepsico.icims.com', port=443): Ma |
-| Aon | `icims:https://aon.icims.com` | 43 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='aon.icims.com', port=443): Max retries exceeded |
-| Ayvens | `workday:https://ayvens.wd3.myworkdayjobs.com/AyvensCareers` | 30 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| AXA | `icims:https://careers-en-axa.icims.com` | 88 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-en-axa.icims.com', port=443): Max retri |
+| Ardian | `workday:https://ardian.wd103.myworkdayjobs.com/ArdianCareers` | 73 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Arch Insurance International | `workday:https://archgroup.wd1.myworkdayjobs.com/Careers` | 73 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 26 items) |
+| Allstate | `workday:https://allstate.wd5.myworkdayjobs.com/allstate_careers` | 73 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 39 items) |
+| AIA | `workday:https://aia.wd3.myworkdayjobs.com/External` | 73 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Adobe | `workday:https://adobe.wd5.myworkdayjobs.com/external_experienced` | 73 | 2026-12-01 16:45 | RuntimeError: workday partial failure (6 errors: 429×5, not sent (429)×1; 35 items) |
+| Aberdeen Group | `workday:https://abrdn.wd3.myworkdayjobs.com/AberdeenEarlyCareer` | 73 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Cygnum Capital | `bamboohr:cygcap` | 73 | 2026-12-01 16:45 | HTTPError: 401 Client Error: Unauthorized for url: https://cygcap.bamboohr.com/login.php |
+| Ares Management | `workday:https://aresmgmt.wd1.myworkdayjobs.com/External` | 70 | 2026-12-01 16:45 | RuntimeError: workday partial failure (5 errors: 429×4, not sent (429)×1; 23 items) |
+| AVEVA | `workday:https://aveva.wd3.myworkdayjobs.com/AVEVA_careers` | 62 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| Everywhen | `teamtailor:https://arachasinsurance.teamtailor.com` | 59 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://arachasinsurance.teamtailor.com/jo |
+| Lendable | `ashby:lendable` | 59 | 2026-12-09 02:38 | HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-bo |
+| AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Apprentice_Careers` | 55 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| AWE | `workday:https://awepeople.wd3.myworkdayjobs.com/Grad_Careers` | 45 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
+| PepsiCo | `icims:https://uscareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uscareers-pepsico.icims.com', port=443): Max re |
+| PepsiCo | `icims:https://uscampus-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uscampus-pepsico.icims.com', port=443): Max ret |
+| Aon | `icims:https://unitedstates-aon.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='unitedstates-aon.icims.com', port=443): Max ret |
+| PepsiCo | `icims:https://ukrainiancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukrainiancareers-pepsico.icims.com', port=443): |
+| Gallagher | `icims:https://ukjobs-ajg.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukjobs-ajg.icims.com', port=443): Max retries e |
+| MSCI | `icims:https://ukcareers-msci.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukcareers-msci.icims.com', port=443): Max retri |
+| Latham & Watkins | `icims:https://ukcareers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ukcareers-lw.icims.com', port=443): Max retries |
+| StoneX | `icims:https://uk-stonex.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uk-stonex.icims.com', port=443): Max retries ex |
+| Latham & Watkins | `icims:https://uk-earlyassociatecareers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='uk-earlyassociatecareers-lw.icims.com', port=44 |
+| PepsiCo | `icims:https://turkishcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='turkishcareers-pepsico.icims.com', port=443): M |
+| Spence & Partners | `icims:https://spenceandpartnerscareers-3173.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='spenceandpartnerscareers-3173.icims.com', port= |
+| PepsiCo | `icims:https://spanishcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='spanishcareers-pepsico.icims.com', port=443): M |
+| PepsiCo | `icims:https://serbiancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='serbiancareers-pepsico.icims.com', port=443): M |
+| PepsiCo | `icims:https://russiancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='russiancareers-pepsico.icims.com', port=443): M |
+| PepsiCo | `icims:https://romaniancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='romaniancareers-pepsico.icims.com', port=443):  |
+| PepsiCo | `icims:https://portuguesecareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='portuguesecareers-pepsico.icims.com', port=443) |
+| PepsiCo | `icims:https://polishcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='polishcareers-pepsico.icims.com', port=443): Ma |
+| PepsiCo | `icims:https://pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='pepsico.icims.com', port=443): Max retries exce |
+| PepsiCo | `icims:https://pepjobs-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='pepjobs-pepsico.icims.com', port=443): Max retr |
+| AXA Investment Managers | `icims:https://move-en-axa.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='move-en-axa.icims.com', port=443): Max retries  |
+| Kingfisher | `icims:https://kingfisher2.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='kingfisher2.icims.com', port=443): Max retries  |
+| PepsiCo | `icims:https://italiancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='italiancareers-pepsico.icims.com', port=443): M |
+| Principal Asset Management | `icims:https://internalspanish-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='internalspanish-principal.icims.com', port=443) |
+| Principal Asset Management | `icims:https://internal-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='internal-principal.icims.com', port=443): Max r |
+| PepsiCo | `icims:https://hebrewcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='hebrewcareers-pepsico.icims.com', port=443): Ma |
+| PepsiCo | `icims:https://greekcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='greekcareers-pepsico.icims.com', port=443): Max |
+| PepsiCo | `icims:https://globalflcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalflcareers-pepsico.icims.com', port=443):  |
+| PepsiCo | `icims:https://globalcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalcareers-pepsico.icims.com', port=443): Ma |
+| PepsiCo | `icims:https://globalcampus-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='globalcampus-pepsico.icims.com', port=443): Max |
+| PepsiCo | `icims:https://germancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='germancareers-pepsico.icims.com', port=443): Ma |
+| Kingfisher | `icims:https://generalconsideration-bandq.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='generalconsideration-bandq.icims.com', port=443 |
+| PepsiCo | `icims:https://frenchcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frenchcareers-pepsico.icims.com', port=443): Ma |
+| PepsiCo | `icims:https://frenchcancareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frenchcancareers-pepsico.icims.com', port=443): |
+| Latham & Watkins | `icims:https://frcareers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='frcareers-lw.icims.com', port=443): Max retries |
+| Latham & Watkins | `icims:https://eumecareers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='eumecareers-lw.icims.com', port=443): Max retri |
+| Latham & Watkins | `icims:https://euascareers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='euascareers-lw.icims.com', port=443): Max retri |
+| Cooper Parry | `icims:https://ecrcareers-cooperparry.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='ecrcareers-cooperparry.icims.com', port=443): M |
+| PepsiCo | `icims:https://dutchcareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='dutchcareers-pepsico.icims.com', port=443): Max |
+| PepsiCo | `icims:https://chinesecareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='chinesecareers-pepsico.icims.com', port=443): M |
+| Principal Asset Management | `icims:https://careersthailandpam-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersthailandpam-principal.icims.com', port=4 |
+| Principal Asset Management | `icims:https://careerssingapore-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careerssingapore-principal.icims.com', port=443 |
+| Principal Asset Management | `icims:https://careersmalaysia-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersmalaysia-principal.icims.com', port=443) |
+| Principal Asset Management | `icims:https://careersindonesiapam-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careersindonesiapam-principal.icims.com', port= |
+| Principal Asset Management | `icims:https://careershk-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careershk-principal.icims.com', port=443): Max  |
+| ZS | `icims:https://careers-zs.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-zs.icims.com', port=443): Max retries e |
+| Stifel | `icims:https://careers-stifel.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retri |
+| Principal Asset Management | `icims:https://careers-principal.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-principal.icims.com', port=443): Max re |
+| Latham & Watkins | `icims:https://careers-lw.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-lw.icims.com', port=443): Max retries e |
+| IQT | `icims:https://careers-iqt.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-iqt.icims.com', port=443): Max retries  |
+| Hines | `icims:https://careers-hines.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-hines.icims.com', port=443): Max retrie |
+| Avison Young | `icims:https://careers-avisonyounguk.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-avisonyounguk.icims.com', port=443): Ma |
+| Affinius Capital | `icims:https://careers-affiniuscapital.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='careers-affiniuscapital.icims.com', port=443):  |
+| PepsiCo | `icims:https://arabiccareers-pepsico.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='arabiccareers-pepsico.icims.com', port=443): Ma |
+| Aon | `icims:https://aon.icims.com` | 44 | 2026-12-17 10:20 | ConnectionError: HTTPSConnectionPool(host='aon.icims.com', port=443): Max retries exceeded |
+| Ayvens | `workday:https://ayvens.wd3.myworkdayjobs.com/AyvensCareers` | 31 | 2026-12-01 16:45 | RuntimeError: workday api errors (7: 429×3, not sent (429)×4) |
 | Raymond James | `browser:https://www.raymondjames.com/careers/students-and-recent-grads` | 29 |  | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers/st |
 | Buro Happold | `browser:https://www.burohappold.com/careers/entry/` | 29 |  | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.burohappold.com/careers/ent |
 | Robey Warshaw | `browser:https://www.robeywarshaw.com/careers` | 28 |  | Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.robeywarshaw.com/careers
 Call |
-| Deutsche Numis | `browser:https://www.dbnumis.com/careers` | 27 |  | Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.dbnumis.com/careers
+| Deutsche Numis | `browser:https://www.dbnumis.com/careers` | 28 |  | Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.dbnumis.com/careers
 Cal |
-| MKI Global Partners | `browser:https://mkpadvisors.com/` | 27 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mkpadvisors.com/
+| MKI Global Partners | `browser:https://mkpadvisors.com/` | 28 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mkpadvisors.com/
 Call log:
 navigat |
-| Liberty Global | `browser:https://careers.libertyglobal.com/gb/en/home` | 27 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.libertyglobal.com/gb/en/ho |
+| Liberty Global | `browser:https://careers.libertyglobal.com/gb/en/home` | 28 |  | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.libertyglobal.com/gb/en/ho |
+| Waters Corporation | `browser:https://www.waters.com/nextgen/gb/en/about-waters/careers.html` | 25 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.waters.com/nextgen/gb/en/ab |
+| CME Group | `browser:https://www.cmegroup.com/careers.html` | 25 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cmegroup.com/careers.html
+C |
 | Qube RT | `page:https://www.qube-rt.com/careers/` | 24 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | Headford Group | `page:https://workforheadfordgroup.com/` | 24 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | Equitix | `page:https://equitix.com/about/careers/` | 24 | 2026-12-01 16:45 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | APR Actuarial Solutions | `page:https://aprllp.com/working-for-apr/` | 24 | 2026-12-01 16:45 | HTTPError: 520 Server Error: <none> for url: https://aprllp.com/working-for-apr/ |
-| Waters Corporation | `browser:https://www.waters.com/nextgen/gb/en/about-waters/careers.html` | 24 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.waters.com/nextgen/gb/en/ab |
 | McKinsey & Company | `browser:https://www.mckinsey.com/careers/students` | 24 | 2026-12-01 16:45 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/studen |
-| CME Group | `browser:https://www.cmegroup.com/careers.html` | 24 | 2026-12-01 16:23 | Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.cmegroup.com/careers.html
-C |
 | HSBC | `browser:https://mycareer.hsbc.com/en_GB/external/SearchJobs/?keyword=i` | 24 | 2026-12-01 16:39 | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://mycareer.hsbc.com/en_GB/external/S |
-| DealGlobe | `page:https://en.dealglobe.com/careers/` | 16 | 2026-12-14 00:10 | SSLError: HTTPSConnectionPool(host='en.dealglobe.com', port=443): Max retries exceeded wit |
-| Susquehanna International Group | `browser:https://careers.sig.com/jobs?locations=London,,United%20Kingdo` | 14 | 2026-12-17 03:16 | TimeoutError: Page.goto: Timeout 45000ms exceeded.
+| DealGlobe | `page:https://en.dealglobe.com/careers/` | 17 | 2026-12-14 00:10 | SSLError: HTTPSConnectionPool(host='en.dealglobe.com', port=443): Max retries exceeded wit |
+| Susquehanna International Group | `browser:https://careers.sig.com/jobs?locations=London,,United%20Kingdo` | 15 | 2026-12-17 03:16 | TimeoutError: Page.goto: Timeout 45000ms exceeded.
 Call log:
 navigating to "https://career |
-| J.P. Morgan | `oracle:jpmc.fa.oraclecloud.com/CX_1001` | 12 | 2026-12-24 02:19 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
-| Mercer & Hole | `page:https://www.mercerhole.co.uk/careers/` | 8 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Tenzing | `page:https://tenzing.pe/careers/` | 8 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
-| Alchemmy | `page:https://alchemmy.com/careers-2/#positions` | 8 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| J.P. Morgan | `oracle:jpmc.fa.oraclecloud.com/CX_1001` | 13 | 2026-12-24 02:19 | JSONDecodeError: Expecting value: line 1 column 1 (char 0) |
+| Mercer & Hole | `page:https://www.mercerhole.co.uk/careers/` | 9 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| Tenzing | `page:https://tenzing.pe/careers/` | 9 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
+| Alchemmy | `page:https://alchemmy.com/careers-2/#positions` | 9 | 2026-12-20 17:53 | ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection  |
 | BRG | `workday:https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Sit` | 4 | 2026-12-01 16:45 | RuntimeError: workday api errors (12: 429×12) |
 | Oliver Wyman | `workday:https://mmc.wd1.myworkdayjobs.com/MMC` | 4 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
 | Commonwealth Bank | `workday:https://cba.wd3.myworkdayjobs.com/CommBank_Careers` | 4 | 2026-12-01 16:45 | RuntimeError: workday api errors (12: 429×12) |
@@ -165,6 +165,7 @@ navigating to "https://career |
 | Barings | `workday:https://barings.wd1.myworkdayjobs.com/Barings` | 2 | 2026-12-01 16:45 | RuntimeError: workday partial failure (10 errors: 429×10; 1 items) |
 | Barclays | `workday:https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Ba` | 2 | 2026-12-01 16:45 | RuntimeError: workday api errors (12: 429×12) |
 | Columbia Threadneedle Investments | `workday:https://ameriprise.wd5.myworkdayjobs.com/Ameriprise` | 2 | 2026-12-01 16:45 | RuntimeError: workday partial failure (10 errors: 429×10; 20 items) |
+| Momentum Group | `page:https://www.momentumgroupltd.co.za/about-us/careers` | 2 | 2026-12-25 21:15 | ReadTimeout: HTTPSConnectionPool(host='www.momentumgroupltd.co.za', port=443): Read timed  |
 | McDonald's | `page:https://people.mcdonalds.co.uk/opportunities/early-careers` | 2 | 2026-12-25 08:40 | ConnectTimeout: HTTPSConnectionPool(host='people.mcdonalds.co.uk', port=443): Max retries  |
 | Wood Mackenzie | `workday:https://woodmac.wd3.myworkdayjobs.com/woodmaccareers` | 1 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
 | Wellington Management | `workday:https://wellington.wd5.myworkdayjobs.com/Campus` | 1 | 2026-12-01 16:45 | RuntimeError: workday api errors (12) |
@@ -256,7 +257,6 @@ navigating to "https://career |
 | Allied World | `workday:https://awac.wd108.myworkdayjobs.com/AlliedWorld_Careers` | 1 | 2026-12-05 01:20 | RuntimeError: workday partial failure (10 errors: 429×10; 20 items) |
 | AIG | `workday:https://aig.wd1.myworkdayjobs.com/early_careers` | 1 | 2026-12-05 01:20 | RuntimeError: workday api errors (12: 429×12) |
 | Acrisure | `workday:https://acrisure.wd1.myworkdayjobs.com/Acrisure` | 1 | 2026-12-05 01:20 | RuntimeError: workday api errors (12: 429×12) |
-| Momentum Group | `page:https://www.momentumgroupltd.co.za/about-us/careers` | 1 | 2026-12-25 21:15 | ReadTimeout: HTTPSConnectionPool(host='www.momentumgroupltd.co.za', port=443): Read timed  |
 | deVere Group | `page:https://www.devere-group.com/careers/` | 1 | 2026-12-26 01:29 | HTTPError: 520 Server Error: <none> for url: https://www.devere-group.com/careers/ |
 | Odicci | `page:https://odicci.com/` | 1 | 2026-12-26 01:29 | HTTPError: 520 Server Error: <none> for url: https://odicci.com/ |
 | DSW Ventures | `page:https://dswcareers.co.uk/join-us/` | 1 | 2026-12-26 01:29 | HTTPError: 520 Server Error: <none> for url: https://dswcareers.co.uk/join-us/ |
@@ -289,9 +289,11 @@ navigating to "https://career |
 - EFG International: `browser:https://www.efginternational.com/us/about/careers.html`
 - ExxonMobil: `browser:https://corporate.exxonmobil.com/locations/united-kingdom/fawley/em-fawley-people`
 - Frazer-Nash Consultancy: `browser:https://careers.fnc.co.uk/uk/en/early-careers`
+- GLG: `browser:https://glginsights.com/careers/`
 - Gaw Capital: `browser:https://www.gawcapital.com/`
 - HMRC: `page:https://www.civil-service-careers.gov.uk/departments/working-for-hm-revenue-and-custo`
 - Institute of Fiscal Studies: `browser:https://ifs.org.uk/jobs`
+- Insurance Advisory Partners: `page:https://www.insuranceap.com/`
 - Julius Baer: `browser:https://www.juliusbaer.com/en/careers`
 - MHA: `browser:https://www.mha.co.uk/careers`
 - Moat Homes: `browser:https://www.moat.co.uk/about-us/careers`
