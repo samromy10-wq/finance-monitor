@@ -1044,28 +1044,6 @@
 {
 "cat": "summer",
 "firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:c1113d2c0c8a",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "CA Intern",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=354906"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:edb03a18945c",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Share CA Intern",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/#0"
-},
-{
-"cat": "summer",
-"firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:51851ed51030",
 "location": "",
 "posted": "",
@@ -1194,6 +1172,40 @@
 "title": "Share Intern - Asset Management White Labelled Service Value Management",
 "uk": "unknown",
 "url": "https://jobs.ubs.com/#0"
+},
+{
+"_detail": {
+"individual": true,
+"location": "",
+"text": "2027 Internship - Internal Audit Compliance, Governance, Legal - ZH | UBS Job Board for Graduates Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously. We are not using any statistic cookies. http://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351263 Skip to main content Loading We're sorry, this link is no longer valid. Close Your session has expired due to inactivity. Close the session expired notification 0\"> {{bellNumber}} notifications and messages 0\" class=\"screenReaderText\">{{bellNumber}} new notifications or messages 0\" ng-show=\"workFlow != 'apply' && !applyPreLoad && workFlow!='ReferralDetails' && workFlow!='candidateZone' && workFlow != 'createNewAccount'\"> 0 \" tabindex=\"0\" role=\"menu\" aria-label=\"carousel\"> 1\"> ❮ ❯ 1 && welcomeState()\"> {{welcomeTitle.replace('[FIRSTNAME]',( !(ProfileDetails.PreferredName == '' || ProfileDetails.PreferredName == null) ? ProfileDetails.PreferredName : (ProfileDetails.FirstName!=null?ProfileDetails.FirstName:\"\"))).replace('[LASTNAME]',(ProfileDetails.LastName!=null?ProfileDetails.LastName:\"\"))}} {{nonLoggedInWelcomeTitle}} Welcome 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> Jobs Map 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer baseColorPalette\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{ dynamicStrings.Lbl_RefineSearch.replace('[jobcount]', JobListCount) }} 0\" class=\"sort\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Jump to selected job details 0 && !bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> {{oQ.Value}} --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Close Return to selected search result Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Recommended Jobs for You Featured Job Allows Referral View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Quick Apply Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs Featured Job Allows Referral 2027 Internship - Internal Audit Compliance, Governance, Legal - ZH | UBS Job Board for Graduates Quick Apply Close 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> 0 && tgSettings.IsSRCFlow=='no')\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} and matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{dynamicStrings.Lbl_RefineSearch.replace('[jobcount]',JobListCount)}} 0\" class=\"sort searchFilters\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading 0 && ! bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Back You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Featured Job Allows Referral Previous Job There are no previous jobs in this list. Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Featured Job Allows Referral Featured Job Allows Referral 2027 Internship - Internal Audit Compliance, Governance, Legal - ZH Switzerland - Zürich Sales Group Functions Job Reference # 343747BR City Zürich Your role Curious about how a global bank really works? Join the only function with a truly end-to-end view across UBS. In Group Internal Audit, you'll investigate complex challenges, uncover emerging risks and gain exposure to every corner of the bank. If you love asking questions, connecting dots and solving problems, this is where curiosity becomes impact. We're looking for ambitious students to join our 2027 Internship within our Internal Audit business in Switzerland. You’ll get to: • discover how different parts of UBS operate and identify the risks shaping a global financial institution • investigate how decisions, products and processes work in practice, uncovering insights others might miss • use data, technology and critical thinking to assess risks, evaluate whether controls are effective • challenge assumptions to help prevent errors, protect clients and support the firm's strategic goals • learn from experienced colleagues and gain a unique view while helping UBS stay resilient, safe and prepared for what's next Your team You'll be part of Group Internal Audit, the only function with a complete view across UBS. Reporting independently to the Board, we bring together specialists in business, risk, data analytics and AI to identify emerging risks, generate insight and drive change across the firm. Your expertise We’re looking for a candidate who: • has completed at least 4 semesters of a bachelor's degree, and graduated no longer than 12 months ago (bachelor's or master's degree) ideally in Business Administration, Economics, Finance, Law, or a related field • has a competitive minimum GPA of 4.5 according to the Swiss grading system • has values that align with ours: hard-working, trustworthy, dedicated and collaborative • is a strategic thinker with strong communication skills • is motivated to work in a business with high demands and tight deadline • has a passion for problem-solving and working in a dynamic, international environment • has an analytical mindset with attention to detail and ability to meet tight deadlines • can evidence how experimental and responsible use of AI can improve outcomes and efficiency • has excellent English skills, German is a plus • can explain ideas clearly, whether it’s summarizing findings, asking good questions, or sharing your thoughts in a way others understand • adapts easily to changing priorities and remains organized when allocated multiple tasks • acts with integrity, enjoys working with others, and shows curiosity, commitment, and a willingness to learn Start date: 1 July 2027 We’re looking for someone who’s curious and wants to thrive in a business that never stops moving. We welcome all majors, but it’s important to have an interest in the financial industry. We want to see what makes you unique and discover what you can bring to our team. Perhaps you’ve organized a fundraising event or taken part in team sports? Or stepped out of your comfort zone to learn about a subject you found challenging? Let us know how your achievements match the skills we’re after. Your program This paid internship will last 3 months. You’ll work with our experts and learn about the industry, our clients and our firm. You’ll be right at the heart of our business, learning from your colleagues, taking part in day-to-day operations. You'll be given mentors along the way and will have the chance to get to know some of the most senior members of our teams. You’ll have plenty of opportunities to develop new skills and make contacts along the way. If you like challenges, enjoy learning and want to work where no two days are the same, this program is for you. If you have a successful internship, you may get an offer to return for our Graduate Talent Program after you've completed your studies. About us UBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe. We know that great work is never done alone. That’s why we place collaboration at the heart of everything we do. Because together, we’re more than ourselves. Want to find out more? Visit ubs.com/careers . Join us At UBS, we know that it's our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We’re dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That’s why collaboration is at the heart of everything we do. Because together, we’re more than ourselves. We’re committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us. Disclaimer / Policy Statements UBS is an Equal Opportunity Employer. We respect and seek to empower each individual and support the diverse cultures, perspectives, skills and experiences within our workforce. 2027 Internship - Internal Audit Compliance, Governance, Legal - ZH | UBS Job Board for Graduates View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs The job posting you are looking for has expired or the position has already been filled. If you are interested in one of our other opportunities, please visit our career site. We are experiencing an issue with our job search. Please try again later. Featured Job Allows Referral Next Job There are no next jobs in this list. Quick Apply Quick Apply Close Back We're sorry ... We only allow one application for this job and you have already applied to: {{ErrorMessageJobTitle}} Application limit reached. {{LimitExceededMessage}} {{ErrorMessageJobTitle}} Scroll to top",
+"via": "vacancy page text"
+},
+"cat": "summer",
+"decision": "NEEDS_REVIEW",
+"decision_reasons": [
+"location not stated on the board or vacancy page"
+],
+"firm": "UBS",
+"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:09ea4be2af60",
+"location": "",
+"page_url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
+"posted": "",
+"reopened": true,
+"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
+"title": "2027 Internship - Internal Audit Compliance, Governance, Legal - ZH",
+"uk": "unknown",
+"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351263"
+},
+{
+"cat": "summer",
+"firm": "UBS",
+"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:1a5cc05ec354",
+"location": "",
+"posted": "",
+"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
+"title": "Share 2027 Internship - Internal Audit Compliance, Governance, Legal - ZH",
+"uk": "unknown",
+"url": "https://jobs.ubs.com/#0"
 }
 ],
 "browser:https://kae-marketing-intelligence-ltd.breezy.hr/": [],
@@ -1207,7 +1219,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Procurement Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-United-States-Procurement-Intern/190032"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-Estados-Unidos-Procurement-Intern/190032"
 },
 {
 "cat": "summer",
@@ -1218,7 +1230,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Mechanical Engineer Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Mechanical-Engineer-Intern-Rotating/192953"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Estados-Unidos-Mechanical-Engineer-Intern-Rotating/192953"
 },
 {
 "cat": "summer",
@@ -1229,7 +1241,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Process Engineering Internship",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-United-States-Process-Engineering-Internship/199423"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-Estados-Unidos-Process-Engineering-Internship/199423"
 },
 {
 "cat": "placement",
@@ -1240,7 +1252,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Fall 2027 Engineering Co-Op (Crossett, AR)",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-United-States-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-Estados-Unidos-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
 }
 ],
 "browser:https://koch.avature.net/en_US/careers/Login": [],
@@ -5235,6 +5247,28 @@
 {
 "cat": "placement",
 "firm": "Caterpillar",
+"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:faba2afa38d2",
+"location": "",
+"posted": "",
+"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
+"title": "Engineering and Project Management 12 Month Industrial Placement Scheme",
+"uk": "unknown",
+"url": "https://careers.caterpillar.com/en/jobs/r0000388704/engineering-and-project-management-12-month-industrial-placement-scheme/"
+},
+{
+"cat": "placement",
+"firm": "Caterpillar",
+"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:19577fd36e96",
+"location": "",
+"posted": "",
+"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
+"title": "Environmental Health & Safety (12 Month Placement Scheme)",
+"uk": "unknown",
+"url": "https://careers.caterpillar.com/en/jobs/r0000388337/environmental-health-safety-12-month-placement-scheme/"
+},
+{
+"cat": "placement",
+"firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:8df2da5f68ff",
 "location": "",
 "posted": "",
@@ -5264,17 +5298,6 @@
 "title": "Information Technology - 12 Month Placement Scheme",
 "uk": "unknown",
 "url": "https://careers.caterpillar.com/en/jobs/r0000395250/information-technology-12-month-placement-scheme/"
-},
-{
-"cat": "summer",
-"firm": "Caterpillar",
-"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:10584351c8b9",
-"location": "",
-"posted": "",
-"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
-"title": "Warehouse Intern",
-"uk": "unknown",
-"url": "https://careers.caterpillar.com/en/jobs/r0000409863/warehouse-intern/"
 }
 ],
 "page:https://careers.cboe.com/us/en/": [],
@@ -5366,25 +5389,14 @@
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
-"_detail": {
-"individual": true,
-"location": "Paris, Île-de-France, France",
-"text": "6-MONTH INTERNSHIP - Starting July 2027 – Marketing - Dermatological Beauty Division – Master's ½ - €1700/month         Life   is   too   short for a   boring   career!      At     L’Oréal Groupe    , work   doesn't   mute   you,   it amplifies you. We believe your career should give you the same thrill,   drive   and fulfillment as your personal interests. Here, creativity drives innovation and ideas   become   impact. Grow across brands, markets, and divisions, and take your career in any direction you choose. With the global scale of L’Oréal, your growth knows no boundaries.      At L'Oréal Dermatological Beauty, we continue to lead the dermocosmetics through cutting-edge, life-changing innovation and skin health advocacy & to set new standards of product performance while working to make skin health a right - not a privilege - for all.         Why join L’Oréal?      88%     of our interns are proud to work at L’Oréal.      87%     recommend L’Oréal for an internship.      (Internal Satisfaction Survey – June 2026)     At L'Oréal Dermatological Beauty, we are at the forefront of this evolution. We proudly have 3 brands in the top 4 most prescribed by dermatologists and reach over 320,000 global healthcare professionals every year. Our complementary portfolio lets us address every consumer need, from skin pathologies to aesthetics.  At its core, L’Oréal Dermatological Beauty was created to change lives. Our purpose-driven brands empower people by addressing skin health needs and promoting mental wellness and self-esteem.       Ready for an experience that makes a difference?          Your missions     As a Marketing intern within the Dermatological Beauty Division, you will have the opportunity to discover and focus on one of two key paths: Operational Marketing or Development Marketing. Your specific focus will be determined during the recruitment process based on your profile and preferences.    Product development  (also called International Project Manager): as an international project manager assistant, you are at the heart of creating concepts, starting with a blank piece of paper, imagining the next launches of innovative products and services that respond best to our consumer needs, while being the guardian of the brands’ DNA. You are also responsible for the analysis of the brands performance, competitors’ activities, and a partner in crime for the different markets all over the world.   Operational marketing  (also called Product Manager): who says operational marketing says business proximity, launch strategy and strong partnership with our sales forces. As an operational marketer assistant, you collaborate strongly with the international development teams, while adapting the assets to best fit to your market needs. You have the role of a business developer, responsible for your brands performance, trusted advisor to your stakeholders and creative mind, imagining the best solutions for your market.              Your profile      You are a Master's student, currently on a gap year or completing your end-of-studies internship    You are fluent in English or French (if required)    You have strong skills in marketing project management (including 360° activations and material development), content production (with agency management and pre/post-production follow-up, as well as writing and translating product pages), event organization, and you are comfortable with the Office Suite (especially Excel and PowerPoint).    You possess strong analytical and synthesis skills, are creative and resourceful, excellent in communication (briefing, relationship building, presentation), organized, meticulous, proactive, responsive, and autonomous.    A scientific background is a plus (pharma, skin biology, cosmetology).             AI Charter: Our Pact       At L’Oréal, innovation has been in our DNA for over 110 years. Today, AI accelerates this innovation—through skin biotech, the development of connected devices, or creation tools like   CreAItech  . As we invent the future of beauty, we see Artificial Intelligence as a powerful co-pilot, with the firm belief that technology must always serve people. Aware of the impacts of AI, L’Oréal carefully assesses the social, environmental, and societal impact of its AI systems and works to mitigate any potential or actual harm. This requirement is part of our broader conviction that economic and environmental performance are inseparable. If you would like to learn more about our use of AI,      click here     .         Your benefits       Remuneration: €1,700 per month      Transportation: 75% of public transport costs covered      Remote working: 1 day of remote working per week      Paid Leave: 1 day per month              The L’Oréal Groupe Perks       Access to the L’Oréal Learning Platform to develop your skills      Staff sales at preferential rates      Friends & Family sales          Depending on the campus: gym, concierge services, etc              The Recruitment Process       Recruiter interview - 30 min: To introduce yourself and discuss the position & the L'Oréal Group      Meeting with your potential future manager - 45 min: To discuss the missions of the role              L'Oréal Group      Join L'Oréal, the world leader in beauty,   present   in over 150 countries with a portfolio of 37 international brands across four divisions: Consumer Products, Professional Products, Dermatological Beauty, and Luxury.      At L'Oréal, we create beauty that moves, inspires, and unites. Our mission is to invent the future of beauty by combining the best of technology, science, and natural inspiration, and to offer everyone inclusive, responsible, and forward-looking beauty.      And because equal opportunities and diversity are strong values within the Group, as a beauty leader, we consider every application.      Whatever your gender identity, sexual orientation, visible and/or invisible disability(  ies  ), social or cultural origins, health status, age, religion, or any other element that makes you unique, our teams will carefully review your profile.",
-"via": "schema.org JobPosting"
-},
 "cat": "offcycle",
-"decision": "REJECTED",
-"decision_reasons": [
-"vacancy record location is outside the UK (Paris, Île-de-France, France)"
-],
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:42cdca8b093d",
 "location": "",
-"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
 "title": "6-MONTH INTERNSHIP - Starting July 2027 – Marketing – L'Oréal Dermatological Beauty – Master's ½ - €1700/month",
-"uk": "non-uk",
+"uk": "unknown",
 "url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-marketing-l-oreal-dermatological-beauty-master-s-1700-month/3456/47872557312"
 },
 {
