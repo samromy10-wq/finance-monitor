@@ -784,19 +784,7 @@
 "browser:https://alphafmc.com/careers-global-awm/graduates/": [],
 "browser:https://app.trading212.com/": [],
 "browser:https://apply.pkf-francisclark.co.uk/jobs/home/": [],
-"browser:https://apptrkr.io/ardea-partners-summer-internship-2027": [
-{
-"cat": "summer",
-"firm": "Ardea Partners",
-"id": "browser:https://apptrkr.io/ardea-partners-summer-internship-2027:588ca41980f6",
-"location": "",
-"posted": "",
-"src": "browser:https://apptrkr.io/ardea-partners-summer-internship-2027",
-"title": "Campus Opportunities - Ardea Partners - Summer Internship 2027",
-"uk": "unknown",
-"url": "https://apptrkr.io/ardea-partners-summer-internship-2027"
-}
-],
+"browser:https://apptrkr.io/ardea-partners-summer-internship-2027": [],
 "browser:https://apptrkr.io/ares-management": [],
 "browser:https://apptrkr.io/artemis": [],
 "browser:https://apptrkr.io/atlas-holdings": [],
@@ -1064,6 +1052,28 @@
 "url": "https://jobs.ubs.com/#0"
 },
 {
+"cat": "summer",
+"firm": "UBS",
+"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:2301fccfc54b",
+"location": "",
+"posted": "",
+"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
+"title": "2027 Internship – Private Wealth - Ticino",
+"uk": "unknown",
+"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=352351"
+},
+{
+"cat": "summer",
+"firm": "UBS",
+"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:5d47627c0350",
+"location": "",
+"posted": "",
+"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
+"title": "Share 2027 Internship – Private Wealth - Ticino",
+"uk": "unknown",
+"url": "https://jobs.ubs.com/#0"
+},
+{
 "cat": "offcycle",
 "firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:55e6a3516e8b",
@@ -1083,28 +1093,6 @@
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "Share 2027 Off-Cycle Internship - Global Banking PFG - London",
 "uk": "uk",
-"url": "https://jobs.ubs.com/#0"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:df513febb2ef",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "CA - Intern",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355732"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:fa6e19e841ab",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Share CA - Intern",
-"uk": "unknown",
 "url": "https://jobs.ubs.com/#0"
 },
 {
@@ -1172,28 +1160,6 @@
 "title": "Share Intern - Asset Management White Labelled Service Value Management",
 "uk": "unknown",
 "url": "https://jobs.ubs.com/#0"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:09ea4be2af60",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "2027 Internship - Internal Audit Compliance, Governance, Legal - ZH",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=351263"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:1a5cc05ec354",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Share 2027 Internship - Internal Audit Compliance, Governance, Legal - ZH",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/#0"
 }
 ],
 "browser:https://kae-marketing-intelligence-ltd.breezy.hr/": [],
@@ -1207,7 +1173,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Procurement Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-United-States-Procurement-Intern/190032"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-Vereinigte-Staaten-Procurement-Intern/190032"
 },
 {
 "cat": "summer",
@@ -1218,7 +1184,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Mechanical Engineer Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Mechanical-Engineer-Intern-Rotating/192953"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Vereinigte-Staaten-Mechanical-Engineer-Intern-Rotating/192953"
 },
 {
 "cat": "summer",
@@ -1229,7 +1195,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Process Engineering Internship",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-United-States-Process-Engineering-Internship/199423"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-Vereinigte-Staaten-Process-Engineering-Internship/199423"
 },
 {
 "cat": "placement",
@@ -1240,7 +1206,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Fall 2027 Engineering Co-Op (Crossett, AR)",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-United-States-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-Vereinigte-Staaten-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
 }
 ],
 "browser:https://koch.avature.net/en_US/careers/Login": [],
@@ -5233,21 +5199,10 @@
 "page:https://careers.bnpparibas.co.uk/": [],
 "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates": [
 {
-"_detail": {
-"individual": true,
-"location": "",
-"text": "Engineering and Project Management 12 Month Industrial Placement Scheme, Shrewsbury, Shropshire, United Kingdom | Caterpillar Careers Do you consent to cookies? Cookie Settings Skip to main content Home Jobs About About Caterpillar Dealer Jobs Career Areas Business Services Communications Engineering Enterprise Cross-Functional Environmental, Health & Safety Finance Human Resources Legal & Compliance Manufacturing Marketing Operations Procurement Product Support Sales Strategy Supply Chain & Logistics Technology, Digital, and Data Students & Graduates Professional Development Programs Interns and Graduates Life at Caterpillar Career blogs Meet team Caterpillar Total rewards Login Join Talent Community 0 Saved Jobs EN Deutsch English español français magyar italiano 日本語 한국어 Nederlands polski português 中文 Students and Graduates Engineering and Project Management 12 Month Industrial Placement Scheme Location Shrewsbury , Shropshire , United Kingdom Date Posted Sunday, December 27, 2026 Apply By Tuesday, January 26, 2027 Contract Type Full time Job Type Intern - Temporary Requisition ID R0000388704 Description Career Area: Students and Graduates Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it. Discipline: Engineering and Project Management 12 Month Industrial Placement Scheme Location: Shrewsbury Salary: £26,0000 Share Scheme, Pension and 25 days annual leave (plus bank holidays). We currently have some exciting opportunities for industrial placement students to join Caterpillar across several of our sites. You will have the opportunity to work with others across our organisation and you will be directly involved, and at the heart of our business, participating on strategic projects. *Please note that in order to be eligible to complete a 12 Month Industrial Placement commencing July 2027, you must be in your penultimate year of study unless enrolled in an integrated master’s program. At Caterpillar, you build what matters — whether it’s the career you want, crucial work skills, strong relationships, or new technologies. – Our work is powered by our people. Who is Caterpillar? We are the world's leading manufacturer of Construction and Mining Equipment, diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives. Operating from 50 countries around the globe, the Caterpillar brand has developed into a symbol of strength, respect, and integrity. The organisation has a clear vision to be the global leader in providing customer value in the markets in which it operates. Our core values (Safety, Integrity, Excellence, Teamwork and Commitment) are key to our success. What do we do? Caterpillar Shrewsbury have over 100 years of history of designing, developing, manufacturing, supporting and re-manufacturing engines, transmissions and powerpacks for defence applications around the world. A small but skilled and versatile team, the Engineering and Project Management team deliver innovative engineering solutions to our defence customers unique problems, levering technology and technical expertise from the wider Caterpillar Enterprise. The team additionally provides engineering support to the remanufacturing side of the Shrewsbury business, to ensure the factory can continue to deliver remanufactured engines and transmissions to our defence customers around the world. Diversity at Caterpillar When we leverage our people's experiences, backgrounds, and cultures in an inclusive environment, we enable every individual to achieve their full potential, which drives business success. Caterpillar is an equal opportunity employer, and we welcome applicants from diverse backgrounds. What experiences can we offer you? As an equal opportunity employer, we value diversity at Caterpillar and believe the more experience you can gain early in your career the further you can go. That’s why during our yearlong scheme we place an emphasis on multiple diverse projects. You will have the opportunity to work and collaborate with people in Caterpillar facilities worldwide and we are looking for you to bring fresh, innovative ideas to solve complex technical problems. You will be a fully involved team member with responsibility and accountability for key project deliverables. That said, you will be given all the support you require to be successful. Our placement roles have the additional benefit of a workplace mentor; this could be your manager or a technical expert who will support you throughout your time at Caterpillar and help you gain the professional development and skills you need to be set up for success! Our placement students can expect to return to university with further developed technical skills and experience of how University learning is applied to the workplace. We also operate a conditional offer process; our highest performing placement students are fast tracked to our graduate development scheme. This includes a financial incentive and the potential of a summer work placement. Offers will be made based on the condition that a graduate role is available at the time of your graduation and that you achieve a min of 2:2. Job duties and responsibilities may include but are not limited to: The successful Candidate will spend time in all three departments within Engineering: Design, Development and Programme Management. You will be working on real project work from day one and typical duties as an Engineering Placement Student at Caterpillar Shrewsbury involve: · Managing project plans, ensuring allocated resources are delivering the required tasks and that updated information on project status is available to all stakeholders. · Designing components and systems of components using CAD modelling and simulation tools to create innovative solutions to real world customer problems. · Supporting the build of prototype engines and transmissions in our dedicated Development Workshop by ensuring accurate build instructions are issued to the technicians in a timely manner. · Creating and executing validation and verification test plans to demonstrate that prototype Engines and Transmissions meet our customers’ requirements. · Supporting the manufacturing facility by updating and maintaining engineering documentation, solving technical issues with build and test, and participating in product and process improvement initiatives. Who are we looking for? As the type of roles within our business are becoming more diverse, we are looking for people who are open minded, excellent problem solvers and who have an ability to learn quickly. You will be motivated, hard-working, and will embrace change. In return for your dedication and hard work, you will be provided with excellent career opportunities and strong support for your personal and career development to pursue a career within Caterpillar. · Applicants will be on target to achieve a minimum of 2:2 honours degree level in a relevant discipline – Mechanical Engineering, Automotive Engineering, Design Engineering. Recruitment Process Guide We're excited that you're considering a career with Caterpillar. Below is an overview of our Early Careers recruitment process and what you can expect at each stage. Step 1: Online Application To apply, simply complete our online application form and upload your CV before the advertised closing date. Our team will review all submissions & we'll keep you updated and let you know as soon as possible if you've been selected to progress to the next stage. Step 2: Online Assessments & Video Interview If you are selected to move forward in the process, you'll be invited to complete some online assessments, followed by a user-friendly video interview. Your responses will be reviewed by the hiring team, and successful candidates will then be invited to attend an in-person Assessment Centre / Interview, which we anticipate will take place on 17th March 2027 at our Shrewsbury facility . If possible, we recommend keeping this date available. To ensure you don't miss any communications from us, please regularly check your text, email inbox (including your spam/junk folder) and your Workday account for updates. Step 3: In Person Assessment Centre Our Assessment Centre is designed to help you showcase your potential through a range of interactive activities focused on competencies such as teamwork, communication, problem-solving, and decision-making. We aim to make the experience engaging, inclusive, and relaxed, giving you the best opportunity to demonstrate your strengths and learn more about Caterpillar. Step 4: Offer Following the Assessment Centre, the Caterpillar team will review all feedback and make hiring decisions. We aim to communicate outcomes and extend offers to successful candidates as quickly as possible. Placement students will begin their placement on 5th July 2027 . We look forward to receiving your application and wish you the very best throughout the recruitment process. This position requires working onsite five days a week. Come join us! How do I apply? Go to catukgraduates.com for more information. NOTE: The panel cannot make assumptions when shortlisting therefore please demonstrate your qualifications and experience on your CV relevant to the criteria outlined. Pending the number of applications, the criteria for the position may be enhanced to facilitate shortlisting. Click the apply button today and one of our friendly recruiters will be in touch. This job is subject to U.S. and U.K. rules concerning the export and protection of controlled or protected technologies or information, including, but not limited to, U.S. State Department regulations at International Traffic in Arms (ITAR), 22 C.F.R. 120 et. seq.; the Export Administration Regulation, 15 C.F.R. 730-774; and the Foreign Assets Control Regulations, 31 C.F.R. 500-598, and the United Kingdom Official Secrets Act 1989 (collectively, “Export Control and Protection of Information Laws”), and you may be subjected to additional security screening / checking Posting Dates: December 27, 2026 - January 26, 2027 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply Not ready to apply? Join our Talent Community . Apply Now Save Saved Open sharing options Share Similar Jobs Electrical Systems Engineering - 12 Month Industrial Placement Scheme Save Saved Peterborough, Cambridgeshire, United Kingdom Electrical & Electronic Control Systems Engineering - 12 Month Industrial Placement Scheme Save Saved Peterborough, Cambridgeshire, United Kingdom 12 Month Placement Scheme Save Saved Belfast, United Kingdom STAY CONNECTED Keep up with the latest jobs and Caterpillar news. JOIN TALENT COMMUNITY Privacy Policy Sitemap Frequently Asked Questions Company Information Do Not Sell or Share My Personal Information Manage Preferences © 2026 Caterpillar. All rights reserved.",
-"via": "vacancy page text"
-},
 "cat": "placement",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"location not stated on the board or vacancy page"
-],
 "firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:faba2afa38d2",
 "location": "",
-"page_url": "https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "posted": "",
 "src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "title": "Engineering and Project Management 12 Month Industrial Placement Scheme",
@@ -5255,21 +5210,10 @@
 "url": "https://careers.caterpillar.com/en/jobs/r0000388704/engineering-and-project-management-12-month-industrial-placement-scheme/"
 },
 {
-"_detail": {
-"individual": true,
-"location": "",
-"text": "Environmental Health & Safety (12 Month Placement Scheme), Belfast, County Antrim, United Kingdom | Caterpillar Careers Do you consent to cookies? Cookie Settings Skip to main content Home Jobs About About Caterpillar Dealer Jobs Career Areas Business Services Communications Engineering Enterprise Cross-Functional Environmental, Health & Safety Finance Human Resources Legal & Compliance Manufacturing Marketing Operations Procurement Product Support Sales Strategy Supply Chain & Logistics Technology, Digital, and Data Students & Graduates Professional Development Programs Interns and Graduates Life at Caterpillar Career blogs Meet team Caterpillar Total rewards Login Join Talent Community 0 Saved Jobs EN Deutsch English español français magyar italiano 日本語 한국어 Nederlands polski português 中文 Students and Graduates Environmental Health & Safety (12 Month Placement Scheme) Location Belfast , County Antrim , United Kingdom Date Posted Sunday, December 27, 2026 Apply By Wednesday, January 27, 2027 Contract Type Full time Job Type Intern - Temporary Requisition ID R0000388337 Description Career Area: Students and Graduates Compensation Grade: 14 Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it. 12 Month Industrial Placement Scheme Discipline: Environmental, Health and Safety Location: Springvale, Northern Ireland Salary : £26,000, Share Scheme, Pension and 25 days annual leave (plus bank holidays). At Caterpillar, you build what matters—whether it’s the career you want, crucial work skills, strong relationships, or new technologies. Our work is powered by our people. *Please note that in order to be eligible to complete a 12-Month Industrial Placement commencing June 2027, you must be in your penultimate year of study unless enrolled in an integrated master’s program. What do we do? Caterpillar Inc. is the world’s leading manufacturer of construction and mining equipment, diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives. Since 1925, we’ve been driving sustainable progress and helping customers build a better world through innovative products and services. Throughout the product life cycle, we offer services built on cutting-edge technology and decades of product expertise. These products and services, backed by our global dealer network, provide exceptional value to help our customers succeed. We have a clear vision to be the global leader in providing customer value in the markets in which we operate. Our core values (Integrity, Excellence, Teamwork, Commitment and Sustainability) are key to our success. The Large Power Systems Division (LPSD) has 12 Manufacturing Facilities and 5 Engineering Facilities globally. We deliver operational excellence in manufacturing large power systems and drivetrain components. ​The Springvale Facility, Belfast supplies Axles and Transmissions through the support of Supply Chain, Manufacturing Engineering, Quality Engineering, EHS and Operations Teams who align to deliver superior safety, quality, velocity and cost to our business partners.​ Diversity at Caterpillar When we leverage our people's experiences, backgrounds, and cultures in an inclusive environment, we enable every individual to achieve their full potential, which drives business success. We are proud to be active partners with both the Society of Women Engineers (SWE) & Women's Engineering Society (WES). We also have numerous well supported employee resource groups. Caterpillar is an equal opportunity employer, and we welcome applicants from diverse backgrounds. What experiences can we offer you? As an equal opportunity employer, we value diversity at Caterpillar and believe the more experience you can gain early in your career the further you can go. That’s why during our yearlong scheme we place an emphasis on multiple diverse projects. You will have the opportunity to work and collaborate with people in Caterpillar facilities worldwide and we are looking for you to bring fresh, innovative ideas to solve complex technical problems. You will be a fully involved team member with responsibility and accountability for key project deliverables. That said, you will be given all the support you require to be successful. Our placement roles have the additional benefit of a workplace mentor; this could be your manager or a technical expert who will support you throughout your time at Caterpillar and help you gain the professional development and skills you need to be set up for success! Our placement students can expect to return to university with further developed technical skills and experience of how University learning is applied to the workplace. We also operate a conditional offer process; our highest performing placement students are fast tracked to our graduate development scheme. This includes a financial incentive and the potential of a summer work placement. Offers will be made based on the condition that a graduate role is available at the time of your graduation and that you achieve a min of 2:2. Job duties and responsibilities may include but are not limited to: The EHS Department is an exciting place to be in an organisation and provides an exceptional opportunity to see every part of a business and this role is no exception. You will be exposed to the inner workings of the Springvale Facility and have an opportunity to work with all the teams that support the production of a fantastic product. If you are passionate about people and the environment, believe everyone should go home safely and we should protect our planet and want to make a difference then this is the role for you. This opportunity will develop your technical, communication and leadership skills and provide an insight into the EHS function. Policy and Objective Supporting the EHS Team in developing policies that are easy to adopt by our workforce. Supporting the achievement of the Facility, Division and Corporate EHS Strategy. Risk Management Supporting EHS improvements projects with cross functional involvement. Building capability within our workforce by developing and delivering training. Supporting event investigations. Engagement and Comms Creating psychologically safe environments to encourage communication and improve performance. Communicating key messages in an innovative way to engage our workforce. Leading forums and gaining feedback to improve the EHS Function. Assurance Supporting assurance activity and understanding compliance. Supporting trend analysis, use of Power BI and legal compliance tracking. Engaging with local authorities and building relationships with interested parties. In addition to EHS, there will be opportunities to work with other departments to understand each function and contribute to their output. Who are we looking for? As the type of roles within our business are becoming more diverse, we are looking for people who are open minded, excellent problem solvers and who have an ability to learn quickly. You will be motivated, hard-working, and will embrace change. In return for your dedication and hard work, you will be provided with excellent career opportunities and strong support for your personal and career development to pursue a career within Caterpillar. Applicants must be studying a degree and on target to achieve at least a 2:2 classification from one of the following disciplines: Health & Safety, Environmental Science, Environmental Engineering, Occupational Safety and Health Recruitment Process Guidelines: We’re excited that you’re considering a career with Caterpillar. Below is an overview of our Early Careers recruitment process and what you can expect at each stage. Step 1 – Online Application: To apply, simply complete our online application form and upload your CV before the advertised closing date. Our team will review all submissions, and we’ll keep you updated and let you know as soon as possible if you’ve been selected to progress to the next stage. Step 2 – Online Assessments & Video Interview: If you are selected to move forward in the process, you’ll be invited to complete some online assessments, followed by a user-friendly video interview. Your responses will be reviewed by the hiring team, and successful candidates will then be invited to attend an in-person Assessment Centre, which we anticipate will take place on Thursday 18 th March at our Springvale facility. If possible, we recommend keeping this date available. To ensure you don’t miss any communications from us, please regularly check your text, email inbox (including your spam/junk folder) and your Workday account for updates. Step 3 – In Person Assessment Centre: Our Assessment Centre is designed to help you showcase your potential through a range of interactive activities focused on competencies such as teamwork, communication, problem-solving and decision-making. We aim to make the experience engaging, inclusive, and relaxed, giving you the best opportunity to demonstrate your strengths and learn more about Caterpillar. Step 4 – Offer: Following the Assessment Centre, the Caterpillar team will review all feedback to make hiring decisions. We aim to communicate outcomes and extend offers to successful candidates as quickly as possible. Placement students will begin their placement on 28 th June 2027 . NOTE : Criteria may be enhanced to facilitate shortlisting. The panel cannot make assumptions when shortlisting therefore please demonstrate your qualifications and experience on your CV relevant to the criteria outlined. Please note that this role requires being based onsite full-time. This position requires working onsite five days a week. Posting Dates: December 27, 2026 - January 27, 2027 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply. The panel cannot make assumptions when shortlisting therefore please demonstrate your qualifications and experience on your CV relevant to the criteria outlined. Pending the number of applications, the criteria for the position may be enhanced to facilitate shortlisting. Not ready to apply? Join our Talent Community . Apply Now Save Saved Open sharing options Share Similar Jobs 12 Month Placement Scheme Save Saved Belfast, United Kingdom Supply Chain (12 Month Placement Scheme) Save Saved Belfast, County Antrim, United Kingdom Finance 12 Month Placement Scheme Save Saved Solihull, United Kingdom STAY CONNECTED Keep up with the latest jobs and Caterpillar news. JOIN TALENT COMMUNITY Privacy Policy Sitemap Frequently Asked Questions Company Information Do Not Sell or Share My Personal Information Manage Preferences © 2026 Caterpillar. All rights reserved.",
-"via": "vacancy page text"
-},
 "cat": "placement",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"location not stated on the board or vacancy page"
-],
 "firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:19577fd36e96",
 "location": "",
-"page_url": "https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "posted": "",
 "src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
 "title": "Environmental Health & Safety (12 Month Placement Scheme)",
@@ -5399,37 +5343,38 @@
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
-"cat": "offcycle",
-"firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:42cdca8b093d",
-"location": "",
-"posted": "",
-"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "6-MONTH INTERNSHIP - Starting July 2027 – Marketing – L'Oréal Dermatological Beauty – Master's ½ - €1700/month",
-"uk": "unknown",
-"url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-marketing-l-oreal-dermatological-beauty-master-s-1700-month/3456/47872557312"
+"_detail": {
+"individual": true,
+"location": "Kyiv, Kyiv City, Ukraine",
+"text": "Hello, we’re L’Oréal!     We’re not just building brands— we’re shaping how the world experiences beauty and luxury  (and it takes sharp minds and builders to do it). Intrigued? Keep reading—this might be the launchpad you’ve been searching for.    You will join the  L’Oréal Luxe  marketing team in Kyiv, working on some of the most iconic  Couture Brands (YSL, Armani, Valentino and Prada Beauty)  in the beauty industry. As a Marketing Intern, you will be at the core of luxury brand building—working alongside brand managers to translate global couture aesthetics and brand strategy into flawless local campaigns, selective retail activations, and day-to-day marketing operations in a high-impact luxury environment.          What You’ll Own & Drive      Couture Launches & 360° Execution:  Support the rollout of flagship product launches and seasonal brand campaigns across selective retail, e-commerce, and digital touchpoints—ensuring every detail elevates brand desirability.   Visual Adaptation & Aesthetic Excellence:  Coordinate creative adaptations (digital banners, e-commerce assets, POS materials, and brand copy), acting as a guardian of global couture guidelines where every pixel, font, and word matters.   Advocacy, PR & Cultural Buzz:  Assist in influencer collaborations, VIP seedings, and brand events that keep our couture portfolio culturally relevant, aspirational, and impossible to scroll past.   Marketing Operations & Excellence:  Own the operational backbone of brand initiatives—managing briefs, approvals, timelines, budgets, and agency/vendor coordination so campaigns launch seamlessly and on time.   Market Intelligence & Performance Tracking:  Monitor campaign performance, track competitor launches, and spot emerging fashion, culture, and luxury consumer trends to turn observations into clear takeaways.        This Job Is For You If You…     Are a  final-year university student or recent graduate  in Marketing, Business, Communications, or a related field, eager to build real marketing muscle in the luxury beauty industry.  Have a refined aesthetic taste and cultural intuition: you naturally sense what looks elevated, modern, and 'couture,' follow fashion/beauty culture, and immediately notice when a visual, tone, or layout feels off.  Are  obsessively detail-oriented  with strong operational rigor: you catch the tiniest typo, formatting flaw, or timeline risk before anyone else—while keeping multiple moving parts organized under tight deadlines.  Are  analytical and structured : comfortable working with data and Excel, synthesizing insights, and presenting clear recommendations (English — Upper-Intermediate or higher).   Bring proactivity , curiosity, and ideally previous internship, PR/creative, or student-project experience in marketing, fashion, or digital (a strong plus!).        What’s In It For You     Join the leading Beauty Tech Company worldwide with  official employment for 6–12 months  on a full-time contract including salary and possible career promotion.  Embrace a dynamic environment where you can surpass your potential through  real responsibilities from day 1 within your internship  missions and projects.  Develop with unlimited access to learning platforms and development courses: Coursera, LinkedIn Learning, and Busuu.  Thrive in a collaborative space, realizing your ideas with professional Mentors and while collaborating with industry experts to elevate your professional expertise.  You will get:  exclusive discounts at L’Oréal's internal product store and partner beauty salons , technical equipment, and additional vacation support during challenging times.  Experience a  hybrid work schedule based in Kyiv , combining flexible remote days with regular on-site work at our office with a shelter (Business Center “Magnett”).          Who We Are     L’Oréal, the world’s #1 beauty company present in over 150 markets. For over a century, we have been transforming; fueled by data, tech, innovation, and science. Together, we tackle big challenges while making sure we stay committed to making the world a more inclusive and a better place for everyone & our planet.     We’re committed to guaranteeing inclusive recruitment processes and to advocating for hiring and promoting each candidate in an ethical and equitable way. The Group strictly prohibits discrimination against any applicant for employment because of the individual’s gender identity or expression, sexual orientation, visible and/or invisible disabilities, socio-economic and/or multicultural origins, health conditions, age, religion, or any other characteristics protected by law. Wondering how AI is integrated in our L'Oréal recruitment process? Find practical information and advice in our AI Charter. Ready to apply?  careers.loreal.com  is the official trusted website.             Want to discover more about L'Oréal Careers? Get the insider tips from L'Oréal recruiters on TikTok @LorealGroupe!",
+"via": "schema.org JobPosting"
 },
-{
-"cat": "offcycle",
+"cat": "summer",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Kyiv, Kyiv City, Ukraine)"
+],
 "firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:712145923ad6",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:16c29d8f1906",
 "location": "",
+"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
+"reopened": true,
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "6-MONTH INTERNSHIP - Starting July 2027 – SOURCING – Master's ½ - €1700/month",
-"uk": "unknown",
-"url": "https://careers.loreal.com/en/job/paris/6-month-internship-starting-july-2027-sourcing-master-s-1700-month/3456/48057484288"
+"title": "Marketing Intern — Couture Brands — L’Oréal Luxe",
+"uk": "non-uk",
+"url": "https://careers.loreal.com/en/job/kyiv/marketing-intern-couture-brands-l-oreal-luxe/3456/47497955200"
 },
 {
 "cat": "summer",
 "firm": "L'Oréal",
-"id": "page:https://careers.loreal.com/en/internship-apprenticeship:2fb3905191d7",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:e5f61ec83612",
 "location": "",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
-"title": "Commercial - L’Oréal Internship 2027",
+"title": "Education & Hairdressing Project Intern - Professional Products Division",
 "uk": "unknown",
-"url": "https://careers.loreal.com/en/job/jakarta/commercial-l-oreal-internship-2027/3456/48049060032"
+"url": "https://careers.loreal.com/en/job/milan/education-and-hairdressing-project-intern-professional-products-division/3456/47800062464"
 }
 ],
 "page:https://careers.mclaren.com/": [],
@@ -5621,13 +5566,13 @@
 {
 "cat": "summer",
 "firm": "Macquarie",
-"id": "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern:3bcf36a64bad",
+"id": "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern:2efc8e8a8da1",
 "location": "",
 "posted": "",
 "src": "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern",
-"title": "2027 People and Culture Summer Internship Program",
+"title": "Equities Data Analytics Intern – Client Strategy",
 "uk": "unknown",
-"url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25732"
+"url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25741"
 }
 ],
 "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/spring": [],
@@ -8821,678 +8766,6 @@
 "title": "MBO Assistant - Placement",
 "uk": "uk",
 "url": "https://targetjobs.co.uk/jobs/mbo-assistant-placement-263833",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "BDO",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265979",
-"location": "London, Reading, Southampton, Crawley, Ipswich",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Audit Industrial Placement programme",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-audit-industrial-placement-programme-265979",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "G-Research",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:248639",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "HR Placement Year",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/hr-placement-year-248639",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Lexisnexis Risk Solutions",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:255553",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Undergraduate Placement - Data Science & Fraud Analytics",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/undergraduate-placement-data-science-fraud-analytics-255553",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Lockheedmartin",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:251675",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Business Development - Aeronautics - 12 Month Placement",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/business-development-aeronautics-12-month-placement-251675",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "William Blair",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:266895",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "London Investment Banking Summer Analyst, Fund Placement",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/london-investment-banking-summer-analyst-fund-placement-266895",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "AECOM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:250643",
-"location": "London, Manchester, Newcastle upon Tyne, Cambridge, Basingstoke, St Albans",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Industrial Placement Student – Bridge Structures",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/industrial-placement-student-bridge-structures-250643",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "CFC",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265633",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "CFC Cyber Security Industrial Placement",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/cfc-cyber-security-industrial-placement-265633",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "RSM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:256199",
-"location": "London, Birmingham, Reading, Manchester, Guildford, Newcastle upon Tyne, Bristol, Southampton, Leeds, Nottingham, Milton Keynes, Newcastle, Preston, Aberdeen, Hull, Belfast, Stoke-on-Trent",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Audit Placement - September 2027",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/audit-placement-september-2027-256199",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "RSM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:240201",
-"location": "London, Birmingham, Manchester, Bristol, Leeds, Nottingham",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Tax Placement - September 2027",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/tax-placement-september-2027-240201",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "RSM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:256211",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Tax Placement - London - September 2027",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/tax-placement-london-september-2027-256211",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Marsh Mclennan",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:266987",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Marsh Risk Consulting Academy 1 Year Placement Programme 2027",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/marsh-risk-consulting-academy-1-year-placement-programme-2027-266987",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "JLL",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:261933",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Quantity Surveying Placement - London (July 2027 Start)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/quantity-surveying-placement-london-july-2027-start-261933",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "JLL",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:261965",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Residential Surveying Placement - London (July 2027 Start)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/residential-surveying-placement-london-july-2027-start-261965",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:263677",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-placement-year-internship-networks-site-reliability-engineer-263677",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265425",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-placement-year-internship-networks-site-reliability-engineer-265425",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "JLL",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:261929",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Building Surveying Placement - London (July 2027 Start)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/building-surveying-placement-london-july-2027-start-261929",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Deloitte",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:263235",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Enterprise Applications Consulting - Enterprise Resource Planning - Industrial Placement - London",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/enterprise-applications-consulting-enterprise-resource-planning-industrial-placement-london-263235",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Deloitte",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:263233",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Technology Strategy Consulting - Technology Strategy & Transformation - Industrial Placement - London",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/technology-strategy-consulting-technology-strategy-transformation-industrial-placement-london-263233",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Morgan Stanley",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:247575",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Technology Industrial Placement Programme",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-technology-industrial-placement-programme-247575",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "AECOM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:250645",
-"location": "London, Birmingham, St Albans",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Industrial Placement Student - Ground Engineering",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/industrial-placement-student-ground-engineering-250645",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "AECOM",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:250649",
-"location": "London, Birmingham, Manchester, Leeds, St Albans",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Summer Placement Student - Ground Engineering",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/summer-placement-student-ground-engineering-250649",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Morgan Stanley",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:247611",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Corporate Treasury Industrial Placement Programme",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-corporate-treasury-industrial-placement-programme-247611",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Currie & Brown Holdings",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265253",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Finance Assistant - Year in Industry placement",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/finance-assistant-year-industry-placement-265253",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "placement",
-"firm": "Currie & Brown",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265265",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Finance Assistant - Year in Industry placement",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/finance-assistant-year-industry-placement-265265",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "CRCC Global",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:198224",
-"location": "London, Paris, France, Hong Kong, Tokyo, Berlin, Bangkok, Osaka, Kyoto, Kobe, Mumbai, Madrid, Ho Chi Minh, Turin",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "International Business Internship - Finance, Entrepreneurship & Marketing",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/international-business-internship-finance-entrepreneurship-marketing-198224",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Deloitte",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:263253",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Technology (IT Audit) - Summer Vacation Scheme - London",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/technology-it-audit-summer-vacation-scheme-london-263253",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Tencent",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:247609",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Cyber Security Intern",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/cyber-security-intern-247609",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "FCA",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262409",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Economics Summer Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-economics-summer-internship-262409",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:257925",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Finance",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-finance-257925",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:259089",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Marketing",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-marketing-259089",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Tikehau Capital",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:236251",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Internship - Investment Specialist (Private Equity)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/internship-investment-specialist-private-equity-236251",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:257929",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Commercial",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-commercial-257929",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:259091",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Finance",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-finance-259091",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:259179",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Commercial",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-commercial-259179",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Hasbro",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:257927",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internships - Marketing",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internships-marketing-257927",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "spring",
-"firm": "AlphaSights",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:263027",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Insight Days, Client Service, 2027",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/insight-days-client-service-2027-263027",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "M&G PLC",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:258647",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Risk & Compliance Internship (London)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/risk-compliance-internship-london-258647",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Verisk",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262663",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internship Program - Integration Analyst Intern",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internship-program-integration-analyst-intern-262663",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "M&G",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:260327",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Technology Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/technology-internship-260327",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:241541",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Internship - Security Engineering",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-internship-security-engineering-241541",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:257431",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Internship, Surveillance",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/internship-surveillance-257431",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265419",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Internship – Security Engineer",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-internship-security-engineer-265419",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265543",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Internship, Surveillance",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/internship-surveillance-265543",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Ignite Insurance Systems",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262629",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Summer Internship Program - Integration Analyst Intern",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-summer-internship-program-integration-analyst-intern-262629",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Mgpru Mandgprudential",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:258095",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Asset Management: Client Group & Product Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/asset-management-client-group-product-internship-258095",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "API Intern Group",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:199010",
-"location": "London, Dublin, New York, Bangkok, Madrid, Melbourne",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Finance and Accounting Internships",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/finance-and-accounting-internships-199010",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "M&G Plc",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262555",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Life Investment Office Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/life-investment-office-internship-262555",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Mgpru Mandgprudential",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262581",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Life Investment Office Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/life-investment-office-internship-262581",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:241539",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Internship/Graduate - Infrastructure Engineering",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-internshipgraduate-infrastructure-engineering-241539",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:241545",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Internship, Software Engineering and Quantitative Development",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/internship-software-engineering-and-quantitative-development-241545",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Mgpru Mandgprudential",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:258093",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Asset Management: COO Internship",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/asset-management-coo-internship-258093",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Deloitte",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:252727",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Risk & Controls Consulting - Cyber - Summer Vacation Scheme - London",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/risk-controls-consulting-cyber-summer-vacation-scheme-london-252727",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Schroders",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:262363",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 Wealth Management (Transformation) Internship Programme",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-wealth-management-transformation-internship-programme-262363",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "Qube Research & Technologies",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:265423",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "2027 – Internship, Infrastructure Engineer",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/2027-internship-infrastructure-engineer-265423",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "M&G PLC",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:261465",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Life Investment Office Internship (London)",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/life-investment-office-internship-london-261465",
-"via_aggregator": "targetjobs"
-},
-{
-"cat": "summer",
-"firm": "RBB Economics LLP",
-"id": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London:237599",
-"location": "London",
-"posted": "",
-"src": "targetjobs:https://targetjobs.co.uk/search/jobs?search=placement&city=London",
-"title": "Graduate Economist & Summer Internship Programme 2026/27",
-"uk": "uk",
-"url": "https://targetjobs.co.uk/jobs/graduate-economist-summer-internship-programme-202627-237599",
 "via_aggregator": "targetjobs"
 }
 ],
