@@ -923,7 +923,7 @@
 "location": "",
 "posted": "",
 "src": "browser:https://careers.societegenerale.com/en/search?refinementList%5Bcountry%5D%5B0%5D=United%20Kingdom&refinementList%5BjobType%5D%5B0%5D=INTERNSHIP",
-"title": "International Internship Program (V.I.E)",
+"title": "International internship program (V.I.E)",
 "uk": "unknown",
 "url": "https://careers.societegenerale.com/en/vie"
 }
@@ -1072,7 +1072,7 @@
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "CA Intern",
 "uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355251"
+"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=354831"
 },
 {
 "cat": "summer",
@@ -1108,21 +1108,10 @@
 "url": "https://jobs.ubs.com/#0"
 },
 {
-"_detail": {
-"individual": true,
-"location": "",
-"text": "2027 Internship – Private Wealth - Ticino | UBS Job Board for Graduates Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously. We are not using any statistic cookies. http://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=352351 Skip to main content Loading We're sorry, this link is no longer valid. Close Your session has expired due to inactivity. Close the session expired notification 0\"> {{bellNumber}} notifications and messages 0\" class=\"screenReaderText\">{{bellNumber}} new notifications or messages 0\" ng-show=\"workFlow != 'apply' && !applyPreLoad && workFlow!='ReferralDetails' && workFlow!='candidateZone' && workFlow != 'createNewAccount'\"> 0 \" tabindex=\"0\" role=\"menu\" aria-label=\"carousel\"> 1\"> ❮ ❯ 1 && welcomeState()\"> {{welcomeTitle.replace('[FIRSTNAME]',( !(ProfileDetails.PreferredName == '' || ProfileDetails.PreferredName == null) ? ProfileDetails.PreferredName : (ProfileDetails.FirstName!=null?ProfileDetails.FirstName:\"\"))).replace('[LASTNAME]',(ProfileDetails.LastName!=null?ProfileDetails.LastName:\"\"))}} {{nonLoggedInWelcomeTitle}} Welcome 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> Jobs Map 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer baseColorPalette\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{ dynamicStrings.Lbl_RefineSearch.replace('[jobcount]', JobListCount) }} 0\" class=\"sort\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Jump to selected job details 0 && !bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> {{oQ.Value}} --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} 0 && tgSettings.IsSRCFlow=='no'))\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Close Return to selected search result Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Recommended Jobs for You Featured Job Allows Referral View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Quick Apply Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs Featured Job Allows Referral 2027 Internship – Private Wealth - Ticino | UBS Job Board for Graduates Quick Apply Close 0 || filterAppliedCount > 0\" ng-attr-aria-hidden=\"{{ jobsCount == 0 }}\"> 0\" ng-click=\"handlers.clearAllFacetOptions()\">{{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? 0))\" ng-click=\"searchResultsBackLink()\" class=\"SearchpageBack backLink\"> 0))\"> Back Save this search 0 || jobsCount > 0) && facets && facets.length > 0\"> 0 || jobsCount > 0)\">{{refineResultsText}} -1 && filterAppliedCount>0\" ng-click=\"handlers.clearAllFacetOptions()\" href=\"#0\" style=\"\">Clear 0 || jobsCount > 0)\" ng-include=\"'facetTemplate'\"> 0 && tgSettings.IsSRCFlow=='no')\" class=\"listContainer mainListContainer\" ng-class=\"{powerSearch: bPowerSearchVisible, desktopOnly: bHideMainJobList}\"> Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} and matched for resume {{selectedResume}} List Layout Card Layout Table Layout 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : 0\"> {{op}} None Location Criterion : 0\"> {{op}} None -1 && bSearchResults && jobsCount > 3\" class=\"refinesearch\" ng-init=\"filterJobSearchInit()\"> {{dynamicStrings.Lbl_RefineSearch.replace('[jobcount]',JobListCount)}} 0\" class=\"sort searchFilters\"> {{tgSettings.SortTextLabel}} {{option.LocalizedString}} 0\" ng-class=\"{shortCutNotVisible: !showShortCuts}\"> Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading 0 && ! bJobsLoadingState\" role=\"list\" aria-label=\"Job List\"> --> --> Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} 0\" fixed-position-hack confirm-nav-in-config-mode role=\"navigation\" aria-label=\"Actions\"> {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer 0\"> {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Back You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Featured Job Allows Referral Previous Job There are no previous jobs in this list. Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Featured Job Allows Referral Featured Job Allows Referral 2027 Internship – Private Wealth - Ticino Switzerland - Ticino Client advisory / Relationship management Global Wealth Management Job Reference # 344788BR City Lugano Your role Interested in working in finance, specifically with private, corporate and institutional clients, but not sure where to start? Do you want to work for a firm with a truly global footprint? We're looking for ambitious students to join our 2027 Internship Program within our Wealth Management Switzerland team. You’ll get to: • build an understanding of the wealth management industry as well as our culture and strategy • support our client advisors in their day-to-day work with a goal of increasing client satisfaction • coordinate projects with various stakeholders and acquire know-how in project management and business development Your team You’ll be working in our Wealth Management team. We’re responsible for advising wealthy high net worth private individuals and international clients. Your expertise We’re looking for a candidate who: • has completed at least 4 semesters of a bachelor's degree, and graduated no longer than 12 months ago (bachelor's or master's degree) • has a competitive minimum GPA of 4.5 according to the Swiss grading system • has values that align with ours: hard-working, trustworthy, dedicated and collaborative • is a strategic thinker with strong communication skills • is motivated to work in a business with high demands and tight deadlines • can evidence how experimental and responsible use of AI can improve outcomes and efficiency • has language skills in Italian, German and English We’re looking for someone who’s curious and wants to thrive in a business that never stops moving. We welcome all majors, but it’s important to have an interest in the financial industry. We want to see what makes you unique and discover what you can bring to our team. Perhaps you’ve organized a fundraising event or taken part in team sports? Or stepped out of your comfort zone to learn about a subject you found challenging? Let us know how your achievements match the skills we’re after. Start date: July 1st, 2027 Your program This paid internship will last six months. You’ll work with our experts and learn about the industry, our clients and our firm. You’ll be right at the heart of our business, learning from your colleagues, taking part in day-to-day operations. You'll be given mentors along the way and will have the chance to get to know some of the most senior members of our teams. You’ll have plenty of opportunities to develop new skills and make contacts along the way. If you like challenges, enjoy learning and want to work where no two days are the same, this program is for you. If you have a successful internship, you may get an offer to return for our Graduate Talent Program after you've completed your studies. About us UBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe. We know that great work is never done alone. That’s why we place collaboration at the heart of everything we do. Because together, we’re more than ourselves. Want to find out more? Visit ubs.com/careers . Join us At UBS, we know that it's our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We’re dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That’s why collaboration is at the heart of everything we do. Because together, we’re more than ourselves. We’re committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us. Disclaimer / Policy Statements UBS is an Equal Opportunity Employer. We respect and seek to empower each individual and support the diverse cultures, perspectives, skills and experiences within our workforce. 2027 Internship – Private Wealth - Ticino | UBS Job Board for Graduates View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs The job posting you are looking for has expired or the position has already been filled. If you are interested in one of our other opportunities, please visit our career site. We are experiencing an issue with our job search. Please try again later. Featured Job Allows Referral Next Job There are no next jobs in this list. Quick Apply Quick Apply Close Back We're sorry ... We only allow one application for this job and you have already applied to: {{ErrorMessageJobTitle}} Application limit reached. {{LimitExceededMessage}} {{ErrorMessageJobTitle}} Scroll to top",
-"via": "vacancy page text"
-},
 "cat": "summer",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"location not stated on the board or vacancy page"
-],
 "firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:2301fccfc54b",
 "location": "",
-"page_url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "posted": "",
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "2027 Internship – Private Wealth - Ticino",
@@ -1130,20 +1119,10 @@
 "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=352351"
 },
 {
-"_detail": {
-"error": true,
-"individual": false,
-"via": "page HTTP 403"
-},
 "cat": "summer",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"careers-page text, not a confirmed individual vacancy"
-],
 "firm": "UBS",
 "id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:5d47627c0350",
 "location": "",
-"page_url": "https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "posted": "",
 "src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
 "title": "Share 2027 Internship – Private Wealth - Ticino",
@@ -1193,50 +1172,6 @@
 "title": "Share Business Management internship (6 months)",
 "uk": "unknown",
 "url": "https://jobs.ubs.com/#0"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:7b212c532541",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Intern - Asset Servicing (6 months)",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355436"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:b63df2f36b73",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Share Intern - Asset Servicing (6 months)",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/#0"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:3afd9e67fb8c",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Intern - Asset Management White Labelled Service Value Management",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355420"
-},
-{
-"cat": "summer",
-"firm": "UBS",
-"id": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom:69d76b5d1b46",
-"location": "",
-"posted": "",
-"src": "browser:https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131#keyWordSearch=intern&locationSearch=united%20kingdom",
-"title": "Share Intern - Asset Management White Labelled Service Value Management",
-"uk": "unknown",
-"url": "https://jobs.ubs.com/#0"
 }
 ],
 "browser:https://kae-marketing-intelligence-ltd.breezy.hr/": [],
@@ -1250,7 +1185,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Procurement Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-United-States-Procurement-Intern/190032"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Wichita-Kansas-Estados-Unidos-Procurement-Intern/190032"
 },
 {
 "cat": "summer",
@@ -1261,7 +1196,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Mechanical Engineer Intern",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/United-States-Mechanical-Engineer-Intern-Rotating/192953"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Estados-Unidos-Mechanical-Engineer-Intern-Rotating/192953"
 },
 {
 "cat": "summer",
@@ -1272,7 +1207,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Process Engineering Internship",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-United-States-Process-Engineering-Internship/199423"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Enid-Oklahoma-Estados-Unidos-Process-Engineering-Internship/199423"
 },
 {
 "cat": "placement",
@@ -1283,7 +1218,7 @@
 "src": "browser:https://koch.avature.net/en_US/CollegeRecruiting/SearchJobs",
 "title": "Fall 2027 Engineering Co-Op (Crossett, AR)",
 "uk": "unknown",
-"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-United-States-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
+"url": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Crossett-Arkansas-Estados-Unidos-Fall-2027-Engineering-Co-Op-Crossett-AR/199336"
 }
 ],
 "browser:https://koch.avature.net/en_US/careers/Login": [],
@@ -5217,6 +5152,17 @@
 "page:https://careers.bnpparibas.co.uk/": [],
 "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates": [
 {
+"cat": "summer",
+"firm": "Caterpillar",
+"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:37abe2c36cf4",
+"location": "",
+"posted": "",
+"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
+"title": "Data Engine Intern",
+"uk": "unknown",
+"url": "https://careers.caterpillar.com/en/jobs/r0000410656/data-engine-intern/"
+},
+{
 "cat": "placement",
 "firm": "Caterpillar",
 "id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:faba2afa38d2",
@@ -5259,17 +5205,6 @@
 "title": "Finance - 12 Month Placement Student",
 "uk": "unknown",
 "url": "https://careers.caterpillar.com/en/jobs/r0000405081/finance-12-month-placement-student/"
-},
-{
-"cat": "placement",
-"firm": "Caterpillar",
-"id": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates:19b04b1ff1a9",
-"location": "",
-"posted": "",
-"src": "page:https://careers.caterpillar.com/en/students-graduates/interns-and-graduates",
-"title": "Information Technology - 12 Month Placement Scheme",
-"uk": "unknown",
-"url": "https://careers.caterpillar.com/en/jobs/r0000395250/information-technology-12-month-placement-scheme/"
 }
 ],
 "page:https://careers.cboe.com/us/en/": [],
@@ -5337,36 +5272,80 @@
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
+"cat": "summer",
+"firm": "L'Oréal",
+"id": "page:https://careers.loreal.com/en/internship-apprenticeship:76bfafc9c004",
+"location": "",
+"posted": "",
+"src": "page:https://careers.loreal.com/en/internship-apprenticeship",
+"title": "Intern- Scientific Product Valorisation",
+"uk": "unknown",
+"url": "https://careers.loreal.com/en/job/mumbai/intern-scientific-product-valorisation/3456/48212114112"
+},
+{
+"_detail": {
+"individual": true,
+"location": "Cairo, Cairo Governorate, Egypt",
+"text": "Marketing Winter Intern     Hello, we're L'Oréal. We're not just building brands, we're shaping how the world experiences beauty (and it takes a lot of cool jobs to do it).  Intrigued? Keep reading, this might be the opportunity you've been searching for.    A Day in the Life   You will join our marketing community in Cairo for a 6-month winter internship starting in February 2027, reporting directly to a Product Manager. You will get hands-on exposure to how global beauty brands connect with local consumers.  • Assist product managers with campaign execution, product launches, and promotional activations across online and offline channels.  • Contribute to market and competitor tracking, analysing local beauty trends and consumer feedback to help shape marketing recommendations.  • Support the coordination of creative assets, working alongside agency partners and brand teams to ensure timely delivery of brand content.  • Help monitor marketing performance by gathering data on campaign reach, engagement, and sell-out indicators.  • Participate in preparing presentations, local event activations, and brand animations for internal and external stakeholders.   We Are Looking For   You are curious about the beauty sector and eager to learn by doing from day one. You bring:  •  Market Data Analysis : Ability to collect, organise, and interpret market and consumer data to uncover actionable insights.  •  Content Creation : An eye for engaging storytelling and messaging adapted to diverse touchpoints.  •  Cooperation : A team mindset that values active listening, shared goals, and constructive collaboration.  •  Creative Thinking : Readiness to explore untried ideas and suggest fresh solutions for brand initiatives.  •  Prioritization : Strong personal organisation to manage multiple timelines, project deliverables, and shifting priorities.   What's In It For You   • A place for you to leave your comfort zone and grow beyond your potential (here, you'll be encouraged to try new things and take risks!)  • Real responsibility from day 1, there's no sitting on the sidelines at L'Oréal  • An environment where people of every ethnicity, social background, age, religion, gender and sexual orientation as well as people with disabilities are accepted, can speak up, will thrive and are celebrated!  • A place where you can contribute to something bigger! Many of our brands have societal/environmental causes to make a concrete difference   Who We Are   At L'Oréal, early career talent drives innovation and brings fresh perspectives to our teams. You will have the opportunity to discover our work environment, develop critical capabilities, and contribute directly to meaningful business projects from day one.  As part of our marketing teams across divisions in Cairo, you will collaborate with diverse talents dedicated to shaping consumer experiences and inventing the future of beauty.   We’re committed to guaranteeing inclusive recruitment processes and to advocating for hiring and promoting each candidate in an ethical and equitable way. The Group strictly prohibits discrimination against any applicant for employment because of the individual’s gender identity or expression, sexual orientation, visible and/or invisible disabilities, socio-economic and/or multicultural origins, health conditions, age, religion, or any other characteristics protected by law.   Wondering how AI is integrated in our L'Oréal recruitment process? Find practical information and advice in our AI Charter.  Ready to apply? careers.loreal.com is the official trusted website.  Want to discover more about L'Oréal Careers? Get the insider tips from L'Oréal recruiters on TikTok @LorealGroupe!",
+"via": "schema.org JobPosting"
+},
 "cat": "offcycle",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Cairo, Cairo Governorate, Egypt)"
+],
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:7a8f998ba081",
 "location": "",
+"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
 "title": "Marketing Winter Internship",
-"uk": "unknown",
+"uk": "non-uk",
 "url": "https://careers.loreal.com/en/job/cairo/marketing-winter-internship/3456/47998774464"
 },
 {
+"_detail": {
+"individual": true,
+"location": "Lisbon, Lisbon, Portugal",
+"text": "An internship lasting 1 year awaits you in Lisbon!                      Calling all innovators, disruptors, and dreamers!    Join L'Oréal, the world's #1 beauty company, present in over 150 markets. For over 100 years, we've been transforming, fueled by data, tech, innovation, and science. Together, we solve complex challenges at scale, while staying true to our commitments to society and the planet.    This could be the beginning of an unbelievable journey. Career possibilities are endless, and YOU are in the driving seat.       What's in it for you?     At L'Oréal, you won't spend your internship observing from the sidelines. From day one, you'll be trusted with real responsibilities, work on business-critical projects and collaborate with teams across different functions and brands.    Whether your interest lies in data, marketing, supply chain or commercial roles, you'll gain hands-on experience, learn from experienced professionals and build skills that will accelerate your career.       We have new opportunities open in Lisbon!      We are opening several internship positions starting between  February and March 2027 :      Business Intelligence Intern:    turn data into business insights. You will build and maintain dashboards, analyse sell-in and sell-out performance, and support commercial and marketing decisions, working closely with business stakeholders.     7 internship positions across key business areas:    Brand Activation, Key Account Management, Supply Chain, Customer Facing and Business Partner. Depending on your profile and interests, you will support commercial operations, brand activation plans, supply planning or client partnerships.      Tell us where your interests lie during the application, and we will match your profile to the right team.       Calling all curious minds.     At L'Oréal, we believe internships should be more than a learning experience. They should be an opportunity to contribute, take ownership and make an impact from day one.       What do we expect from you?    We are looking for curious and proactive individuals who enjoy learning, taking initiative and working collaboratively. You don't need to know everything from day one. What matters most is your willingness to challenge yourself, contribute with fresh ideas and continuously develop throughout the experience.       REQUIREMENTS:        Bachelor's degree (final-year students and recent graduates are welcome);    Communication, analytical and computer skills (i.e. Microsoft Office, in particular Excel and PowerPoint; Power BI is a plus for Business Intelligence);    An entrepreneurial approach and the energy to carry out projects with agility, achieving challenging business objectives;    An international mindset, enthusiasm, curiosity, and willingness to learn and grow;    Advanced knowledge of Portuguese and English. Spanish is a plus!        REWARDS AND PERKS        Monthly €1000 gross allowance & food allowance;    Friendly and dynamic work atmosphere in the diverse environment of the market beauty leader;    Unlimited access to the L'Oréal 'MyLearning Platform' to boost your competencies;    Smartworking: up to 1 day of remote working per week;    Access to the L'Oréal Share & Care package for interns;    Cherry on the cake: discounts on products from our brands' portfolio!        Ready to start your journey with L'Oréal?     If you're looking for an internship where you'll learn quickly, take ownership and work alongside passionate teams, we'd love to hear from you. Apply now and tell us which area interests you most.       How the recruitment process looks:        Online application through our recruitment partner,  Magma Talent Studio  (we advise you to upload an updated CV and indicate when you would be available to start).    Interview with  Magma Talent Studio  to understand your profile and your expectations.    Selection by our Talent Acquisition team and, depending on the role:     Business Intelligence:    individual interview with the business at our Lisbon headquarters.     Other areas:    Assessment Day in Lisbon on  13 January 2027 .      Meeting with the business and your potential future manager to discover in detail the mission designed for you!                           #freedomtogobeyond #weareloreal #beautythatmovestheword                   Do you think you are the profile that we are looking for?               APPLY NOW TO INTERNSHIP PROGRAM!          Facebook       -       LinkedIn       -       Instagram             #freedomtogobeyond #weareloreal #beautythatmovestheword           Apply now and we are looking forward to see your profile    ⬅           L’Oréal is committed to building a diverse environment, and is proud to offer equal opportunities for all candidates. L’Oréal is against discrimination against discrimination to any employee or applicant to a position based on race, color, religion, sexual orientation, sexual identity, freedom of speech, place of birth, functional diversity or any other freedom protected by the law.",
+"via": "schema.org JobPosting"
+},
 "cat": "summer",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Lisbon, Lisbon, Portugal)"
+],
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:e7140944109f",
 "location": "",
+"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
 "title": "L' Internship Program 2027 - January wave✨",
-"uk": "unknown",
+"uk": "non-uk",
 "url": "https://careers.loreal.com/en/job/lisbon/l-internship-program-2027-january-wave/3456/47263126912"
 },
 {
+"_detail": {
+"individual": true,
+"location": "Kyiv, Kyiv City, Ukraine",
+"text": "Hello, we’re  L’Oréal !    We’re not just building brands—we’re shaping how the world experiences beauty (and it takes a lot of sharp minds to do it). Intrigued? Keep reading—this might be the launchpad you’ve been searching for.    You will join the  L’Oréal Luxe  commercial team in Kyiv, working directly with the Key Account Managers across Ukraine’s leading selective retail, boutique, and e-commerce partners. As a Commercial Intern, you sit right where iconic luxury brands meet hard business numbers— getting hands-on experience in commercial analytics, pricing, promo strategy, and partner management.         What You’ll Own & Drive      Sell-In & Sell-Out Analytics:  Dive into sell-in and sell-out data across selective retailers and e-commerce platforms to spot sales trends, stock opportunities, and real commercial growth drivers.   New Launch Reporting:  Track how flagship luxury launches perform from week one—preparing structured launch reports that help the team evaluate results and adjust commercial actions fast.   Pricing & Promo Execution:  Support pricing reviews, promotional planning, and post-promo evaluations to ensure every offer drives revenue while protecting luxury brand equity.   Retailer Coordination:  Partner with Key Account Managers on day-to-day coordination with key retail accounts—aligning promo calendars, commercial terms, and operational requests so plans run without friction.        This Job Is For You If You…     Are a  final-year university student or recent graduate  in Economics, Business, Finance, or Management, eager to understand how commercial decisions are made in luxury beauty.  Are  confident in Excel  (pivot tables, analytical formulas, working with large data sets) and genuinely enjoy turning messy numbers into clear, structured insights.  Are comfortable building crisp reports and presenting your findings;  English — Upper-Intermediate or higher.   Combine  attention to detail with ownership:  you meet deadlines, spot discrepancies early, and communicate clearly with both internal teams and external retail partners.  Have previous internship, business case-championship, or analytical project experience (a strong plus, though not mandatory).        What’s In It For You     Join the leading Beauty Tech Company worldwide with  official employment for 6–12 months on a full-time contract  including salary and possible career promotion.  Embrace a dynamic environment where you can surpass your potential through  real responsibilities from day 1  within your internship missions and projects.  Develop with unlimited access to learning platforms and development courses: Coursera, LinkedIn Learning, and Busuu.  Thrive in a collaborative space, realizing your ideas with professional Mentors and while  collaborating with industry experts to elevate your professional expertise .  You will get:  exclusive discounts at L’Oréal's internal product store and partner beauty salons , technical equipment, and additional vacation support during challenging times.  Experience a  hybrid work schedule based in Kyiv , combining flexible remote days with regular on-site work at our office with a shelter (Business Center “Magnett”).        Who We Are     L’Oréal, the world’s #1 beauty company present in over 150 markets. For over a century, we have been transforming; fueled by data, tech, innovation, and science. Together, we tackle big challenges while making sure we stay committed to making the world a more inclusive and a better place for everyone & our planet.     We’re committed to guaranteeing inclusive recruitment processes and to advocating for hiring and promoting each candidate in an ethical and equitable way. The Group strictly prohibits discrimination against any applicant for employment because of the individual’s gender identity or expression, sexual orientation, visible and/or invisible disabilities, socio-economic and/or multicultural origins, health conditions, age, religion, or any other characteristics protected by law. Wondering how AI is integrated in our L'Oréal recruitment process? Find practical information and advice in our AI Charter. Ready to apply?  careers.loreal.com  is the official trusted website.             Want to discover more about L'Oréal Careers? Get the insider tips from L'Oréal recruiters on TikTok @LorealGroupe!",
+"via": "schema.org JobPosting"
+},
 "cat": "summer",
+"decision": "REJECTED",
+"decision_reasons": [
+"vacancy record location is outside the UK (Kyiv, Kyiv City, Ukraine)"
+],
 "firm": "L'Oréal",
 "id": "page:https://careers.loreal.com/en/internship-apprenticeship:eac7ea54b945",
 "location": "",
+"page_url": "https://careers.loreal.com/en/internship-apprenticeship",
 "posted": "",
 "src": "page:https://careers.loreal.com/en/internship-apprenticeship",
 "title": "Commercial Intern — L’Oréal Luxe Division",
-"uk": "unknown",
+"uk": "non-uk",
 "url": "https://careers.loreal.com/en/job/kyiv/commercial-intern-l-oreal-luxe-division/3456/47427430080"
 }
 ],
@@ -5557,21 +5536,10 @@
 "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=24886"
 },
 {
-"_detail": {
-"individual": true,
-"location": "",
-"text": "Equities Data Analytics Intern – Client Strategy - - 25741 - Macquarie Group Skip to content Macquarie Group Home Page Main menu. Press enter or space keys to expands and escape key to collapse Login Where will a career at Macquarie take you? Find out more Jobs Featured jobs Back to search Equities Data Analytics Intern – Client Strategy Additional office locations Hong Kong Job ID 25741 Date 29-Dec-2026 Fixed term, Entry level Job category Equities, Technology - Data Analytics Apply now Share Email Join our Equities Client Strategy team for a six-month internship, where you will gain hands-on experience applying data analytics to real business challenges. Working in a collaborative environment, you will help turn client, revenue and activity data into meaningful insights while developing your technical skills and understanding of financial markets. We are a global financial services group operating in 31 markets with 57 years of unbroken profitability. At Macquarie, you’re empowered to shape a career that is fulfilling and creates value. You will bring your insights and expertise to the task at hand and feel supported as you make your own kind of impact for a better future. What role will you play? Press space or enter keys to toggle section visibility Working closely within the Equities Client Strategy team, you will support the collection, cleaning and analysis of data from multiple sources to identify trends, patterns and business opportunities. You will help develop dashboards and reporting tools to monitor client engagement, revenue and business performance, while gaining experience working with both structured and unstructured datasets. You will also explore opportunities to automate data processing and improve existing reporting processes. Collaborating with colleagues across the business, you will help translate business requirements into practical analytical solutions and contribute to projects that support commercial decision-making and improve how the team uses data. What you offer Press space or enter keys to toggle section visibility Currently pursuing a degree in Data Science, Computer Science, Statistics, Mathematics, Engineering or a related discipline with the ability to commit to full-time internship of 6 months, ideally from February to July/August 2027 Foundational knowledge of data analytics, with exposure to Python, SQL or similar programming tools Experience working with unstructured data through academic projects, internships or personal projects, including data cleaning, analysis or visualisation Strong analytical and problem-solving skills, with an interest in applying AI and emerging technologies to real-world challenges A curious, proactive and collaborative mindset, with good communication skills, attention to detail and a willingness to learn. We love hearing from anyone inspired to build a better future with us, if you're excited about the role or working at Macquarie we encourage you to apply. Inclusion at Macquarie Press space or enter keys to toggle section visibility We are committed to providing an inclusive environment for all, where different experiences, skills and perspectives are valued and respected. Macquarie provides access to opportunities for all individuals regardless of race, colour, religion, sex, sexual orientation, national origin, age, disability, protected veteran status, genetic information, marital status, gender identity or any other characteristic or circumstance. We provide reasonable adjustments to individuals who may need support during the recruitment process and employment. If you require an adjustment, please let us know during the application process. Learn more about Macquarie Our people blog Our inclusive workplace Benefits and wellbeing Recruitment process Follow us Follow us Contact © Macquarie Group Limited Important information Careers privacy policy Disclosures Privacy and cookies Manage cookie settings",
-"via": "vacancy page text"
-},
 "cat": "summer",
-"decision": "NEEDS_REVIEW",
-"decision_reasons": [
-"location not stated on the board or vacancy page"
-],
 "firm": "Macquarie",
 "id": "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern:2efc8e8a8da1",
 "location": "",
-"page_url": "https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern",
 "posted": "",
 "src": "page:https://recruitment.macquarie.com/en_GB/careers/SearchJobs/intern",
 "title": "Equities Data Analytics Intern – Client Strategy",
