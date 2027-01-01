@@ -2559,7 +2559,7 @@
 "firm": "Hasbro",
 "id": "gh:hasbro:4479105009",
 "location": "London, England, United Kingdom",
-"posted": "2026-12-31T03:39:23-05:00",
+"posted": "2026-12-31T23:43:57-05:00",
 "src": "greenhouse:hasbro",
 "title": "2027 Summer Internships - Commercial - [LONDON, UK]",
 "uk": "uk",
@@ -2570,7 +2570,7 @@
 "firm": "Hasbro",
 "id": "gh:hasbro:4476505009",
 "location": "London, England, United Kingdom",
-"posted": "2026-12-31T03:39:22-05:00",
+"posted": "2026-12-31T23:43:57-05:00",
 "src": "greenhouse:hasbro",
 "title": "2027 Summer Internships - Finance - [LONDON, UK]",
 "uk": "uk",
@@ -2581,7 +2581,7 @@
 "firm": "Hasbro",
 "id": "gh:hasbro:4476558009",
 "location": "London, England, United Kingdom",
-"posted": "2026-12-31T03:39:22-05:00",
+"posted": "2026-12-31T23:43:57-05:00",
 "src": "greenhouse:hasbro",
 "title": "2027 Summer Internships - Marketing - [LONDON, UK]",
 "uk": "uk",
@@ -5157,30 +5157,7 @@
 "url": "https://careers.lcp.com/early-careers/health-postgraduate-internship"
 }
 ],
-"page:https://careers.legalandgeneral.com/": [
-{
-"cat": "summer",
-"firm": "Legal & General",
-"id": "page:https://careers.legalandgeneral.com/:52706ac69f1b",
-"location": "",
-"posted": "",
-"src": "page:https://careers.legalandgeneral.com/",
-"title": "Intern - Finance - London - 2027",
-"uk": "uk",
-"url": "https://careers.legalandgeneral.com/job/intern-finance-london-2027-in-london-jid-9916"
-},
-{
-"cat": "summer",
-"firm": "Legal & General",
-"id": "page:https://careers.legalandgeneral.com/:ed795083d048",
-"location": "",
-"posted": "",
-"src": "page:https://careers.legalandgeneral.com/",
-"title": "Intern - Finance - Cardiff - 2027",
-"uk": "uk",
-"url": "https://careers.legalandgeneral.com/job/intern-finance-cardiff-2027-in-cardiff-jid-9915"
-}
-],
+"page:https://careers.legalandgeneral.com/": [],
 "page:https://careers.lockton.com/gb/en/early-careers": [],
 "page:https://careers.loreal.com/en/internship-apprenticeship": [
 {
